@@ -278,7 +278,9 @@ describe('BackgroundAudioService', () => {
     // cancellation must keep reading as one, so callers still stay silent for it.
     expect(isAbortError(error)).toBe(true);
     expect(isPlaybackTimeoutError(error)).toBe(false);
-    expect(fetchMock).toHaveBeenCalledTimes(1);
+    // Never retried. An abort that lands while the auth token is being read
+    // stops before any request is sent, so zero requests is also correct.
+    expect(fetchMock.mock.calls.length).toBeLessThanOrEqual(1);
   });
 
   // ---- pause / resume / stop ----

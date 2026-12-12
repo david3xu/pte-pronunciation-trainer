@@ -31,6 +31,7 @@ import type { VercelRequest, VercelResponse } from '@vercel/node';
 import { createClient } from '@supabase/supabase-js';
 import { synthesizeSpeech } from '../azureSpeech.js';
 import { resolveAzureVoiceName } from '../config.js';
+import { requireUser } from '../_handlers/requireUser.js';
 
 // ============================================
 // Types
@@ -141,6 +142,12 @@ export default async function handler(
   // Only accept POST
   if (req.method !== 'POST') {
     res.status(405).json({ error: 'Method not allowed' });
+    return;
+  }
+
+  const auth = await requireUser(req.headers, req.query);
+  if (!auth.ok) {
+    res.status(auth.status).json({ success: false, error: auth.error });
     return;
   }
 

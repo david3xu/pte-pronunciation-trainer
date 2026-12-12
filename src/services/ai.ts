@@ -14,6 +14,7 @@ interface AIResponse<T> {
 }
 
 import { appConfig } from '../config/AppConfig';
+import { getAuthHeaders } from './supabase/authToken';
 
 
 
@@ -73,6 +74,7 @@ export async function askAITutorStream(
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
+        ...(await getAuthHeaders()),
       },
       body: JSON.stringify(request),
     });
@@ -179,6 +181,7 @@ export async function getPronunciationScore(
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
+        ...(await getAuthHeaders()),
       },
       body: JSON.stringify(request),
     });

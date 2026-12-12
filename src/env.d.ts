@@ -18,7 +18,8 @@ interface ImportMetaEnv {
    * Supabase Anonymous Key (Public Key)
    * Safe to expose in client-side code
    */
-  readonly VITE_SUPABASE_ANON_KEY: string;
+  readonly VITE_SUPABASE_ANON_KEY?: string;
+  readonly VITE_SUPABASE_PUBLISHABLE_KEY?: string;
 
   /**
    * PostHog Project API Key (Optional)

@@ -10,6 +10,7 @@
 
 import { appConfig } from '../../config/AppConfig';
 import { useAppStore } from '../../stores';
+import { getAuthHeaders } from '../supabase/authToken';
 
 /** Shape returned by the /api/ai-recommendations serverless function. */
 interface ServerRecommendation {
@@ -82,7 +83,7 @@ export async function requestAIRecommendations(
 
     const response = await fetch(`${baseUrl}${endpoint}`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', ...(await getAuthHeaders()) },
       body: JSON.stringify({
         userId,
         currentAccuracy: userProgress.accuracy,

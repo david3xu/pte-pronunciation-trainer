@@ -237,7 +237,8 @@ export interface AuthState {
   setSession: (session: any | null) => void;
   setLoading: (isLoading: boolean) => void;
   setError: (error: string | null) => void;
-  signOut: () => void;
+  signIn: (email: string, password: string) => Promise<{ success: boolean; error?: string }>;
+  signOut: () => Promise<void>;
   initialize: () => Promise<void>;
 }
 

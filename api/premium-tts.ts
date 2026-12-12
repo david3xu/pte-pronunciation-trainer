@@ -10,6 +10,7 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 import { PREMIUM_VOICES } from './config.js';
 import { synthesizeSpeech } from './azureSpeech.js';
+import { requireUser } from './_handlers/requireUser.js';
 
 interface RequestBody {
   text: string;
@@ -27,7 +28,7 @@ export default async function handler(
 ) {
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
 
   if (req.method === 'OPTIONS') {
     return res.status(200).end();
@@ -38,6 +39,11 @@ export default async function handler(
       success: false,
       error: 'Method not allowed',
     });
+  }
+
+  const auth = await requireUser(req.headers, req.query);
+  if (!auth.ok) {
+    return res.status(auth.status).json({ success: false, error: auth.error });
   }
 
   try {

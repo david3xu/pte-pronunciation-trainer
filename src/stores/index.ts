@@ -24,7 +24,9 @@
 import { create } from 'zustand';
 import { devtools, persist, subscribeWithSelector } from 'zustand/middleware';
 
+import type { Session, User as SupabaseUser } from '@supabase/supabase-js';
 import { authService } from '../services/supabase/authService';
+import { supabase } from '../services/supabase/supabaseClient';
 import { syncService } from '../services/supabase/syncService';
 import { appConfig } from '../config/AppConfig';
 import { TYPING_TASKS, type TypingMode } from '../config/typingTasks';
@@ -37,6 +39,7 @@ import type {
     SettingsState,
     TTSState,
     UIState,
+    User,
     VocabularyState,
 } from './types';
 
@@ -128,6 +131,39 @@ export interface AppState {
  * - devtools: Redux DevTools integration (development only)
  * - persist: LocalStorage persistence for settings and progress
  */
+/**
+ * Map a Supabase user onto the store's user shape.
+ */
+function toAppUser(user: SupabaseUser): User {
+  return {
+    id: user.id,
+    email: user.email ?? '',
+    full_name: user.user_metadata?.['full_name'],
+    avatar_url: user.user_metadata?.['avatar_url'],
+    created_at: user.created_at,
+  };
+}
+
+let authSubscriptionActive = false;
+
+/**
+ * Keep the store in step with Supabase (token refresh, sign-out in another tab,
+ * an expired session). Subscribes once per page, however often initialize runs.
+ */
+function subscribeToAuthChanges(onChange: (session: Session | null) => void): void {
+  if (authSubscriptionActive) {
+    return;
+  }
+  authSubscriptionActive = true;
+  supabase.auth.onAuthStateChange((event, session) => {
+    // INITIAL_SESSION duplicates what initialize() reads itself.
+    if (event === 'INITIAL_SESSION') {
+      return;
+    }
+    onChange(session);
+  });
+}
+
 export const useAppStore = create<AppState>()(
   subscribeWithSelector(
     devtools(
@@ -676,8 +712,44 @@ export const useAppStore = create<AppState>()(
               }
             },
 
+            signIn: async (email, password) => {
+              set((state) => ({ auth: { ...state.auth, isLoading: true, error: null } }));
+              const result = await authService.signIn({ email, password });
+              if (!result.success || !result.user || !result.session) {
+                const message = result.message || 'Sign in failed';
+                set((state) => ({ auth: { ...state.auth, isLoading: false, error: message } }));
+                return { success: false, error: message };
+              }
+              set((state) => ({
+                auth: {
+                  ...state.auth,
+                  user: toAppUser(result.user!),
+                  session: result.session,
+                  isAuthenticated: true,
+                  isLoading: false,
+                  error: null,
+                },
+              }));
+              if ((window as any).analyticsService) {
+                (window as any).analyticsService.identify(result.user.id, { email: result.user.email });
+                (window as any).analyticsService.trackAuth('signin');
+              }
+              void syncService.initialize();
+              return { success: true };
+            },
+
             initialize: async () => {
               set((state) => ({ auth: { ...state.auth, isLoading: true, error: null } }));
+              subscribeToAuthChanges((session) => {
+                set((state) => ({
+                  auth: {
+                    ...state.auth,
+                    user: session ? toAppUser(session.user) : null,
+                    session,
+                    isAuthenticated: !!session,
+                  },
+                }));
+              });
               try {
                 const user = await authService.getUser();
                 const session = await authService.getSession();
@@ -686,13 +758,7 @@ export const useAppStore = create<AppState>()(
                   set((state) => ({
                     auth: {
                       ...state.auth,
-                      user: {
-                        id: user.id,
-                        email: user.email!,
-                        full_name: user.user_metadata?.['full_name'],
-                        avatar_url: user.user_metadata?.['avatar_url'],
-                        created_at: user.created_at,
-                      },
+                      user: toAppUser(user),
                       session,
                       isAuthenticated: true,
                       isLoading: false,

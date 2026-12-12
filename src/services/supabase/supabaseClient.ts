@@ -22,7 +22,13 @@ const getEnvVar = (key: string): string => {
 };
 
 const supabaseUrl = getEnvVar('VITE_SUPABASE_URL');
-const supabaseAnonKey = getEnvVar('VITE_SUPABASE_ANON_KEY');
+// Prefer the publishable browser key (sb_publishable_...); the legacy anon JWT
+// is still accepted so existing environments keep working.
+const supabaseAnonKey =
+  getEnvVar('VITE_SUPABASE_PUBLISHABLE_KEY') || getEnvVar('VITE_SUPABASE_ANON_KEY');
+
+/** True when the browser bundle was built with Supabase credentials. */
+export const isSupabaseConfigured = Boolean(supabaseUrl && supabaseAnonKey);
 
 // Create a dummy client if configuration is missing
 let supabaseInstance: SupabaseClient | null = null;
@@ -34,7 +40,8 @@ if (!supabaseUrl || !supabaseAnonKey) {
 Authentication features will be disabled.
 To enable auth, set these environment variables in Vercel:
 - VITE_SUPABASE_URL: Your Supabase project URL
-- VITE_SUPABASE_ANON_KEY: Your Supabase anonymous key
+- VITE_SUPABASE_PUBLISHABLE_KEY: Your Supabase publishable key
+  (legacy VITE_SUPABASE_ANON_KEY is also accepted)
   `.trim());
 
   // Create a placeholder object that won't crash the app

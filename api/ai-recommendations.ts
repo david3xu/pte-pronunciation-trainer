@@ -11,6 +11,7 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 import { GoogleGenAI } from '@google/genai';
 import { AI_CONFIG, LIMITS, getGeminiApiKey } from './config.js';
+import { requireUser } from './_handlers/requireUser.js';
 
 // Initialize Gemini client using centralized config
 const getGeminiClient = () => {
@@ -48,6 +49,11 @@ export default async function handler(
       success: false,
       error: 'Method not allowed',
     });
+  }
+
+  const auth = await requireUser(req.headers, req.query);
+  if (!auth.ok) {
+    return res.status(auth.status).json({ success: false, error: auth.error });
   }
 
   try {

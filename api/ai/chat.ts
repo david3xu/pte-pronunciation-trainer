@@ -45,6 +45,7 @@ import { GoogleGenAI } from '@google/genai';
 import { createClient } from '@supabase/supabase-js';
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 import { getGeminiApiKey } from '../config.js';
+import { requireUser } from '../_handlers/requireUser.js';
 
 // ============================================
 // Types
@@ -557,6 +558,12 @@ export default async function handler(
       success: false,
       error: 'Method not allowed'
     });
+    return;
+  }
+
+  const auth = await requireUser(req.headers, req.query);
+  if (!auth.ok) {
+    res.status(auth.status).json({ success: false, error: auth.error });
     return;
   }
 

@@ -1,6 +1,7 @@
 import {
   BarChartIcon,
   ChatBubbleIcon,
+  ExitIcon,
   GearIcon,
   LightningBoltIcon,
   SpeakerLoudIcon,
@@ -367,6 +368,18 @@ export const AppContent: React.FC = () => {
                   <GearIcon width="16" height="16" />
                   <span className="ml-1 hidden md:inline">Settings</span>
                 </Button>
+                {auth.isAuthenticated && (
+                  <Button
+                    variant="soft"
+                    color="gray"
+                    size="2"
+                    onClick={() => void auth.signOut()}
+                    title={auth.user?.email ? `Sign out ${auth.user.email}` : 'Sign out'}
+                  >
+                    <ExitIcon width="16" height="16" />
+                    <span className="ml-1 hidden md:inline">Sign out</span>
+                  </Button>
+                )}
               </Flex>
             </Flex>
           </header>

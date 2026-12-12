@@ -18,6 +18,7 @@ import {
   createUnplayableAudioError,
   isAbortError,
 } from './playbackErrors';
+import { getAuthHeaders, getCachedAccessToken } from '../supabase/authToken';
 
 // A short silent WAV loop. It is started synchronously inside a user gesture and
 // kept muted until the real Azure MP3 is ready. Mobile browsers, especially iOS
@@ -593,6 +594,13 @@ export class BackgroundAudioService {
     // caller waiting on a promise that may never settle. The caller's own
     // signal, when it aborts, also aborts this attempt immediately.
     const requestOnce = async (): Promise<{ audioBase64: string; contentType: string }> => {
+      // Read the token before the abort wiring below: a caller that cancels
+      // while this await is pending must surface as a cancellation now, not
+      // as a fetch started with a signal that already fired.
+      const authHeaders = await getAuthHeaders();
+      if (signal?.aborted) {
+        throw new DOMException('The operation was aborted.', 'AbortError');
+      }
       const timeoutController = new AbortController();
       // Which side aborted has to be recorded here, because both sides abort the
       // same controller and the DOMException fetch produces is identical either
@@ -609,7 +617,7 @@ export class BackgroundAudioService {
       try {
         const response = await fetch(`${baseUrl}${endpoint}`, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json', ...authHeaders },
           body: JSON.stringify({ text, voiceId, engine, languageCode, outputFormat }),
           signal: timeoutController.signal,
         });
@@ -702,6 +710,12 @@ export class BackgroundAudioService {
       voiceId,
       languageCode,
     });
+    // This URL is assigned synchronously inside the user's tap, so it cannot
+    // await a fresh token or carry a header; the cached token goes in the query.
+    const accessToken = getCachedAccessToken();
+    if (accessToken) {
+      params.set('access_token', accessToken);
+    }
     return `${baseUrl}${endpoint}?${params.toString()}`;
   }
 

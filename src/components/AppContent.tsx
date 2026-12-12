@@ -11,8 +11,6 @@ import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { appConfig } from '../config/AppConfig';
 import { TYPING_TASKS } from '../config/typingTasks';
 import { loadDataset } from '../services/dataset/datasetLoader';
-import { useMigration } from '../hooks/useMigration';
-import { useOnboarding } from '../hooks/useOnboarding';
 import { useSwipeGesture } from '../hooks/useSwipeGesture';
 import { logIntervention, monitorSession, type Intervention } from '../services/ai/interventionEngine';
 import { wakeLockService } from '../services/device/WakeLockService';
@@ -25,12 +23,10 @@ import InterventionModal from './ai/InterventionModal';
 import PronunciationScoring from './ai/PronunciationScoring';
 import WeakAreasDashboard from './ai/WeakAreasDashboard';
 import AudioControls from './audio/AudioControls';
-import DataMigrationModal from './migration/DataMigrationModal';
 import {
   ProgressDashboard,
   WordCard,
 } from './practice';
-import LearnerProfileModal from './profile/LearnerProfileModal';
 import SettingsPanel from './settings/SettingsPanel';
 import { ComponentSkeleton } from './shared/ComponentSkeleton';
 import { WordCardSkeleton } from './shared/Skeleton';
@@ -56,8 +52,6 @@ export const AppContent: React.FC = () => {
   const [showWeakAreas, setShowWeakAreas] = useState(false);
 
   // Custom hooks for migration and onboarding
-  const { showMigration, setShowMigration } = useMigration();
-  const { showProfileOnboarding, setShowProfileOnboarding } = useOnboarding();
 
   // Session tracking
   const [sessionManager] = useState(() => getSessionManager());
@@ -385,26 +379,6 @@ export const AppContent: React.FC = () => {
           </header>
 
           {/* Modals/Panels - Render as overlays, not inline */}
-          <DataMigrationModal
-            isOpen={showMigration}
-            onClose={() => setShowMigration(false)}
-            onComplete={() => {
-              setShowMigration(false);
-              console.log('Migration completed successfully');
-            }}
-          />
-          <LearnerProfileModal
-            isOpen={showProfileOnboarding}
-            userId={auth.user?.id || ''}
-            onComplete={() => {
-              setShowProfileOnboarding(false);
-              console.log('[App] Profile onboarding completed');
-            }}
-            onSkip={() => {
-              setShowProfileOnboarding(false);
-              console.log('[App] Profile onboarding skipped');
-            }}
-          />
           <SettingsPanel isOpen={showSettings} onClose={() => setShowSettings(false)} />
           <AITutorChat
             isOpen={showAITutor}

@@ -3,6 +3,12 @@ import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
 import TypingInterface from './SWTInterface';
 
+const tts = vi.hoisted(() => ({
+  pronounceText: vi.fn(async () => {}),
+  stopSpeaking: vi.fn(async () => {}),
+}));
+vi.mock('../../services/audio/TTSEngine', () => ({ ttsEngine: tts }));
+
 // The interface takes its writing task explicitly, so bind the task once here
 // instead of repeating it at every render call. The behaviour under test is
 // task-neutral; the fixture below is a synthetic answer-typing item.
@@ -188,5 +194,55 @@ describe('SWTInterface', () => {
         feedback: expect.stringContaining('incomplete'),
       })
     );
+  });
+
+  describe('speaking terms at the cursor', () => {
+    const termItem = { ...sampleItem, id: 'terms-1', answer: 'climate change, people, global warming' };
+
+    it('speaks the first term as soon as the item loads', () => {
+      tts.pronounceText.mockClear();
+      /* eslint-disable-next-line @typescript-eslint/no-explicit-any */
+      render(<SWTInterface item={termItem as any} />);
+      expect(tts.pronounceText).toHaveBeenCalledTimes(1);
+      expect(tts.pronounceText).toHaveBeenLastCalledWith('climate change', 'en-US', expect.any(Number));
+    });
+
+    it('speaks the next term only when the cursor reaches its first letter', async () => {
+      const user = userEvent.setup();
+      /* eslint-disable-next-line @typescript-eslint/no-explicit-any */
+      render(<SWTInterface item={termItem as any} />);
+      tts.pronounceText.mockClear();
+
+      await user.type(getTypingInput(), 'climate change,');
+      expect(tts.pronounceText).not.toHaveBeenCalled();
+
+      await user.type(getTypingInput(), ' ');
+      expect(tts.pronounceText).toHaveBeenCalledTimes(1);
+      expect(tts.pronounceText).toHaveBeenLastCalledWith('people', 'en-US', expect.any(Number));
+
+      await user.type(getTypingInput(), 'people, ');
+      expect(tts.pronounceText).toHaveBeenCalledTimes(2);
+      expect(tts.pronounceText).toHaveBeenLastCalledWith('global warming', 'en-US', expect.any(Number));
+    });
+
+    it('holds the first term until the first keystroke when the page has had no interaction', async () => {
+      const user = userEvent.setup();
+      Object.defineProperty(navigator, 'userActivation', {
+        configurable: true,
+        value: { hasBeenActive: false, isActive: false },
+      });
+      try {
+        tts.pronounceText.mockClear();
+        /* eslint-disable-next-line @typescript-eslint/no-explicit-any */
+        render(<SWTInterface item={termItem as any} />);
+        expect(tts.pronounceText).not.toHaveBeenCalled();
+
+        await user.type(getTypingInput(), 'c');
+        expect(tts.pronounceText).toHaveBeenCalledTimes(1);
+        expect(tts.pronounceText).toHaveBeenLastCalledWith('climate change', 'en-US', expect.any(Number));
+      } finally {
+        delete (navigator as { userActivation?: unknown }).userActivation;
+      }
+    });
   });
 });

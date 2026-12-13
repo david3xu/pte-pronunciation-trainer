@@ -1,10 +1,13 @@
 name: Release
 
-# Creates a tag and GitHub release for the version in package.json, once per
-# version. It never commits: main is protected by a ruleset that only accepts
-# pull requests, so the version is bumped inside a PR with
-# `pnpm run version:bump`, and merging that PR publishes the release.
-# Merges that do not change the version find the tag already present and skip.
+# Publishes a tag and GitHub release automatically on every merge to main.
+#
+# It never commits: main is protected by a ruleset that only accepts pull
+# requests, so a pushed version-bump commit would be rejected. The next
+# version is worked out here instead:
+#   - if package.json carries a version that has no tag yet (bumped by hand in
+#     a PR, e.g. for a minor or major release), that version is used;
+#   - otherwise the latest vX.Y.Z tag gets its patch number incremented.
 
 on:
   push:
@@ -13,6 +16,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
 
 jobs:
   release:
@@ -24,20 +31,23 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Read version
+      - name: Work out the next version
         id: version
         run: |
-          VERSION=$(node -p "require('./package.json').version")
-          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
-          if git rev-parse -q --verify "refs/tags/v$VERSION" >/dev/null; then
-            echo "exists=true" >> "$GITHUB_OUTPUT"
-            echo "v$VERSION is already released; nothing to do."
+          PKG=$(node -p "require('./package.json').version")
+          LATEST=$(git tag --list 'v[0-9]*.[0-9]*.[0-9]*' --sort=-v:refname | head -n1)
+          if ! git rev-parse -q --verify "refs/tags/v$PKG" >/dev/null; then
+            NEXT="$PKG"
+          elif [ -n "$LATEST" ]; then
+            IFS=. read -r MAJOR MINOR PATCH <<< "${LATEST#v}"
+            NEXT="$MAJOR.$MINOR.$((PATCH + 1))"
           else
-            echo "exists=false" >> "$GITHUB_OUTPUT"
+            NEXT="$PKG"
           fi
+          echo "Latest tag: ${LATEST:-none}; package.json: $PKG; releasing v$NEXT"
+          echo "version=$NEXT" >> "$GITHUB_OUTPUT"
 
       - name: Create Release
-        if: steps.version.outputs.exists == 'false'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

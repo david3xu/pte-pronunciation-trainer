@@ -10,12 +10,15 @@
  * as a small, collapsed reference, never the typing target.
  */
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { TYPING_TASKS, type TypingMode } from '../../config/typingTasks';
+import { ttsEngine } from '../../services/audio/TTSEngine';
 import type { SessionManager } from '../../services/session/sessionManager';
+import { useSettings } from '../../stores';
 import type { ItemType } from '../../types/database';
 import type { PracticeItem } from '../../types/dataset.types';
 import { getTypingProgress, getWordsPerMinute, type TypingProgress } from '../../utils/typingPracticeMetrics';
+import { getTypingTerms } from '../../utils/typingTerms';
 import { formatTimer } from '../../utils/writingTaskValidation';
 
 interface SWTInterfaceProps {
@@ -35,6 +38,17 @@ const monkeytypeColors = {
   current: '#4f46e5',
   untyped: '#475569',
 };
+
+/**
+ * Whether the user has interacted with the page yet. Browsers block audio
+ * until they have; where the API is missing, assume they have.
+ */
+function pageHasUserActivation(): boolean {
+  if (typeof navigator === 'undefined' || !('userActivation' in navigator)) {
+    return true;
+  }
+  return navigator.userActivation.hasBeenActive;
+}
 
 const SWTInterface: React.FC<SWTInterfaceProps> = ({
   item,
@@ -59,6 +73,14 @@ const SWTInterface: React.FC<SWTInterfaceProps> = ({
   const [finished, setFinished] = useState(false);
   const [showPassage, setShowPassage] = useState(false);
   const hasRecordedRef = useRef(false);
+  // Start index of the term spoken most recently, so each term is spoken once
+  // when the cursor reaches it rather than on every re-render.
+  const lastSpokenTermStartRef = useRef<number | null>(null);
+  // A term held back because the page had no user interaction yet, when the
+  // browser would block the audio. Spoken on the first keystroke instead.
+  const pendingTermRef = useRef<string | null>(null);
+  const settings = useSettings();
+  const terms = useMemo(() => getTypingTerms(targetText), [targetText]);
 
   const inputRef = useRef<HTMLTextAreaElement>(null);
 
@@ -75,12 +97,37 @@ const SWTInterface: React.FC<SWTInterfaceProps> = ({
     setFinished(false);
     setShowPassage(false);
     hasRecordedRef.current = false;
+    lastSpokenTermStartRef.current = null;
+    pendingTermRef.current = null;
   };
 
   useEffect(() => {
     resetLocalState();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [item]);
+
+  // Speak each term when the cursor reaches its first letter: the first term
+  // as soon as the item loads, then "people" once "climate change, " is typed,
+  // and so on. Backspacing onto a term start that was not the last one spoken
+  // speaks it again.
+  const cursorIndex = typed.length;
+  useEffect(() => {
+    if (finished) return;
+    const term = terms.find((candidate) => candidate.start === cursorIndex);
+    if (!term || lastSpokenTermStartRef.current === term.start) return;
+    lastSpokenTermStartRef.current = term.start;
+    if (!pageHasUserActivation()) {
+      pendingTermRef.current = term.text;
+      return;
+    }
+    pendingTermRef.current = null;
+    void ttsEngine.pronounceText(term.text, 'en-US', settings.ttsRate);
+  }, [cursorIndex, terms, finished, settings.ttsRate]);
+
+  // Stop any term still being spoken when leaving typing practice.
+  useEffect(() => () => {
+    void ttsEngine.stopSpeaking();
+  }, []);
 
   // Auto-focus the typing capture input on load and whenever a new item arrives.
   useEffect(() => {
@@ -142,6 +189,11 @@ const SWTInterface: React.FC<SWTInterfaceProps> = ({
 
   const handleChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
     if (finished) return;
+    if (pendingTermRef.current) {
+      const pendingTerm = pendingTermRef.current;
+      pendingTermRef.current = null;
+      void ttsEngine.pronounceText(pendingTerm, 'en-US', settings.ttsRate);
+    }
     const nextTyped = e.target.value.slice(0, targetText.length);
     const now = Date.now();
     const effectiveStartedAt = startedAt ?? now;

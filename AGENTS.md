@@ -130,7 +130,7 @@ Vitest uses `happy-dom` + `src/test/setup.ts` for `src/**/*.{test,spec}.*` and N
 
 ## Commit & Pull Request Guidelines
 
-Prefer Conventional Commit subjects used in recent history, such as `fix(audio): ...`, `feat(azure): ...`, and `docs: ...`. Keep each commit focused and imperative. Pull requests should explain the problem and solution, link relevant issues, list validation performed, and include screenshots or recordings for visible UI changes. Call out generated-data, migration, configuration, or deployment effects explicitly.
+Releases: run `pnpm run version:bump` inside the PR that should ship as a new version; after merge, `.github/workflows/release.yml` tags that version and creates the GitHub release. The workflow never pushes to `main` (the `protect-main` ruleset only accepts PRs). Prefer Conventional Commit subjects used in recent history, such as `fix(audio): ...`, `feat(azure): ...`, and `docs: ...`. Keep each commit focused and imperative. Pull requests should explain the problem and solution, link relevant issues, list validation performed, and include screenshots or recordings for visible UI changes. Call out generated-data, migration, configuration, or deployment effects explicitly.
 
 ## Security & Configuration
 

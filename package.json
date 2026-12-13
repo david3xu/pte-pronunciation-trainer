@@ -5,6 +5,7 @@
   "type": "module",
   "main": "index.html",
   "scripts": {
+    "version:bump": "node scripts/bump-version.js",
     "dev": "vite",
     "cap:sync:ios": "vite build && npx cap sync ios",
     "cap:sync:ios:prod": "VITE_API_BASE_URL=${VITE_API_BASE_URL:-https://your-production-domain.example.com} vite build && npx cap sync ios",

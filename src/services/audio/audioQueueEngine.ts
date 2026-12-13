@@ -488,12 +488,14 @@ export class AudioQueueEngine {
   }
 
   private buildCacheKeyForItem(item: QueueItem): string {
-    const { rate, voiceId, languageCode, engine } = this.playbackOptions as PlayTextOptions;
+    // Rate is applied by the audio element at playback, not by synthesis, so
+    // it stays out of the key: a speed change must still hit audio that was
+    // downloaded for offline use (see offlineAudio.ts).
+    const { voiceId, languageCode, engine } = this.playbackOptions as PlayTextOptions;
     return buildAudioCacheKey({
       text: item.text,
       voiceId,
       languageCode,
-      rate,
       engine,
     });
   }

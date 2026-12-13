@@ -12,9 +12,11 @@
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { TYPING_TASKS, type TypingMode } from '../../config/typingTasks';
+import { isAutoplayBlockedError } from '../../services/audio/playbackErrors';
+import { playTermAudio, prefetchTermAudio } from '../../services/audio/termAudio';
 import { ttsEngine } from '../../services/audio/TTSEngine';
 import type { SessionManager } from '../../services/session/sessionManager';
-import { useSettings } from '../../stores';
+import { useAudioState, useSettings } from '../../stores';
 import type { ItemType } from '../../types/database';
 import type { PracticeItem } from '../../types/dataset.types';
 import { getTypingProgress, getWordsPerMinute, type TypingProgress } from '../../utils/typingPracticeMetrics';
@@ -80,6 +82,7 @@ const SWTInterface: React.FC<SWTInterfaceProps> = ({
   // browser would block the audio. Spoken on the first keystroke instead.
   const pendingTermRef = useRef<string | null>(null);
   const settings = useSettings();
+  const audioState = useAudioState();
   const terms = useMemo(() => getTypingTerms(targetText), [targetText]);
 
   const inputRef = useRef<HTMLTextAreaElement>(null);
@@ -110,6 +113,22 @@ const SWTInterface: React.FC<SWTInterfaceProps> = ({
   // as soon as the item loads, then "people" once "climate change, " is typed,
   // and so on. Backspacing onto a term start that was not the last one spoken
   // speaks it again.
+  const speakTerm = (text: string) => {
+    playTermAudio(text, { rate: settings.ttsRate, volume: audioState.volume }).catch((error: unknown) => {
+      // The browser refused sound: a second source would be refused too.
+      if (isAutoplayBlockedError(error)) return;
+      void ttsEngine.pronounceText(text, 'en-US', settings.ttsRate);
+    });
+  };
+
+  // The terms are known up front, so prepare their audio as soon as the item
+  // opens; by the time the cursor reaches a term it is usually ready to play.
+  useEffect(() => {
+    const controller = new AbortController();
+    void prefetchTermAudio(terms.map((term) => term.text), controller.signal);
+    return () => controller.abort();
+  }, [terms]);
+
   const cursorIndex = typed.length;
   useEffect(() => {
     if (finished) return;
@@ -121,8 +140,9 @@ const SWTInterface: React.FC<SWTInterfaceProps> = ({
       return;
     }
     pendingTermRef.current = null;
-    void ttsEngine.pronounceText(term.text, 'en-US', settings.ttsRate);
-  }, [cursorIndex, terms, finished, settings.ttsRate]);
+    speakTerm(term.text);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [cursorIndex, terms, finished]);
 
   // Stop any term still being spoken when leaving typing practice.
   useEffect(() => () => {
@@ -192,7 +212,7 @@ const SWTInterface: React.FC<SWTInterfaceProps> = ({
     if (pendingTermRef.current) {
       const pendingTerm = pendingTermRef.current;
       pendingTermRef.current = null;
-      void ttsEngine.pronounceText(pendingTerm, 'en-US', settings.ttsRate);
+      speakTerm(pendingTerm);
     }
     const nextTyped = e.target.value.slice(0, targetText.length);
     const now = Date.now();

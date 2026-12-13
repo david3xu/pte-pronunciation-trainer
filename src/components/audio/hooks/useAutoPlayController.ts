@@ -7,6 +7,7 @@ import { backgroundAudioService } from '../../../services/audio/backgroundAudioS
 import { loadDataset } from '../../../services/dataset/datasetLoader';
 import { useAppStore, useAudioState, useSettings, useVocabulary } from '../../../stores';
 import type { Difficulty, PracticeItem, VocabularyItem } from '../../../types/dataset.types';
+import { getItemText as getSharedItemText } from '../../../utils/spokenText';
 import { cleanText } from '../../../utils/textUtils';
 
 type LearningItem = (VocabularyItem | PracticeItem) & Partial<{
@@ -21,14 +22,7 @@ type LearningItem = (VocabularyItem | PracticeItem) & Partial<{
 
 const sleep = (ms: number): Promise<void> => new Promise((resolve) => window.setTimeout(resolve, ms));
 
-const getItemText = (item: LearningItem): string | undefined => {
-  if (item.fullText) return item.fullText.replace(/\|/g, ' ');
-  if ('word' in item) return item.word;
-  if (item.english) return item.english;
-  if ('sentence' in item) return item.sentence;
-  if ('question' in item) return item.question;
-  return undefined;
-};
+const getItemText = (item: LearningItem): string | undefined => getSharedItemText(item);
 
 const getBritishSoundsLike = (item: LearningItem): string | undefined => {
   if ('phonetic' in item) {

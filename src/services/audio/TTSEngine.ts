@@ -22,6 +22,7 @@ import { backgroundAudioService } from './backgroundAudioService';
 import { audioServiceForPlatform } from './audioServiceForPlatform';
 import { IOSBackgroundAudio } from './iosBackgroundAudio';
 import { isAbortError, isAutoplayBlockedError } from './playbackErrors';
+import { getCachedAudio } from './termAudio';
 
 /**
  * Vocabulary word structure
@@ -480,8 +481,7 @@ export class TTSEngine {
       if (!Capacitor.isNativePlatform()) {
         backgroundAudioService.primeForUserGesture();
       }
-      audioServiceForPlatform
-        .playText(text, {
+      this.playSavedOrStreamed(text, {
           rate: customRate ?? this.getCurrentSpeechRate(),
           volume: useAppStore.getState().audio.volume,
         })
@@ -489,6 +489,21 @@ export class TTSEngine {
           settle(error instanceof Error ? error : new Error('Real audio playback failed'));
         });
     });
+  }
+
+  /**
+   * Plays audio already saved on the device (downloaded for offline use) when
+   * there is some, and otherwise streams it from the server as before.
+   */
+  private async playSavedOrStreamed(
+    text: string,
+    options: { rate: number; volume: number },
+  ): Promise<void> {
+    const saved = await getCachedAudio(text);
+    if (saved) {
+      return audioServiceForPlatform.playBlob(text, saved, options);
+    }
+    return audioServiceForPlatform.playText(text, options);
   }
 
   /**

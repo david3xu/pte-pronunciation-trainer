@@ -5,8 +5,8 @@
  * Handles sign up, sign in, password reset, and session management
  */
 
-import { supabase } from './supabaseClient';
-import type { User, Session, AuthError } from '@supabase/supabase-js';
+import { readStoredSession, supabase } from './supabaseClient';
+import { isAuthRetryableFetchError, type User, type Session, type AuthError } from '@supabase/supabase-js';
 
 /**
  * Authentication result type
@@ -211,6 +211,26 @@ export class AuthService {
         error: error as Error,
         message: 'An unexpected error occurred while updating password.',
       };
+    }
+  }
+
+  /**
+   * Restore the signed-in session on app start without requiring internet.
+   *
+   * Online, this is getSession(), which also refreshes an expired token.
+   * Offline, a refresh fails with a retryable network error; the stored
+   * session is then used as is so the app keeps working, and the token is
+   * refreshed once the connection returns. A session the server actually
+   * rejects (revoked refresh token) still signs the user out.
+   */
+  async restoreSession(): Promise<Session | null> {
+    try {
+      const { data, error } = await supabase.auth.getSession();
+      if (data.session) return data.session;
+      if (error && isAuthRetryableFetchError(error)) return readStoredSession();
+      return null;
+    } catch {
+      return readStoredSession();
     }
   }
 

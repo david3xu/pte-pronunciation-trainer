@@ -5,7 +5,7 @@
  * Configured with project credentials from environment variables
  */
 
-import { createClient, SupabaseClient } from '@supabase/supabase-js';
+import { createClient, type Session, SupabaseClient } from '@supabase/supabase-js';
 
 /**
  * Supabase configuration
@@ -86,6 +86,27 @@ export const supabase: SupabaseClient = supabaseInstance as SupabaseClient;
  * Export singleton instance
  */
 export default supabase;
+
+/**
+ * The session Supabase keeps in localStorage, read directly without any
+ * network call. Used to stay signed in offline: when the access token has
+ * expired and there is no internet to refresh it, getSession() reports no
+ * session even though this stored copy (and its refresh token) is intact.
+ */
+export function readStoredSession(): Session | null {
+  if (!isSupabaseConfigured || typeof window === 'undefined') return null;
+  try {
+    // supabase-js's default storage key: sb-<project ref>-auth-token
+    const projectRef = new URL(supabaseUrl).hostname.split('.')[0];
+    const raw = window.localStorage.getItem(`sb-${projectRef}-auth-token`);
+    if (!raw) return null;
+    const session = JSON.parse(raw) as Partial<Session>;
+    if (!session?.refresh_token || !session.user?.id) return null;
+    return session as Session;
+  } catch {
+    return null;
+  }
+}
 
 /**
  * Helper function to check if user is authenticated

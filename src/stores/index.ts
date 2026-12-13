@@ -751,8 +751,11 @@ export const useAppStore = create<AppState>()(
                 }));
               });
               try {
-                const user = await authService.getUser();
-                const session = await authService.getSession();
+                // Local only (no getUser() round trip), so the app opens
+                // signed in without internet. Every API call is still
+                // verified by the server.
+                const session = await authService.restoreSession();
+                const user = session?.user ?? null;
 
                 if (user && session) {
                   set((state) => ({

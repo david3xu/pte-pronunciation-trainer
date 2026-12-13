@@ -29,6 +29,20 @@ function fetchTerm(text: string) {
   return audioCache.getOrFetch(termKey(text), () => audioServiceForPlatform.fetchAudioBlob(text));
 }
 
+/**
+ * Audio already saved on the device for `text`, or null. Never touches the
+ * network; a storage error reads as a miss.
+ */
+export async function getCachedAudio(text: string): Promise<Blob | null> {
+  if (!canUseTermAudioCache()) return null;
+  try {
+    const entry = await audioCache.get(termKey(text));
+    return entry?.audioBlob ?? null;
+  } catch {
+    return null;
+  }
+}
+
 /** Whether this platform can play cached blobs (the native app streams instead). */
 export function canUseTermAudioCache(): boolean {
   const service = audioServiceForPlatform as { prefersDirectQueuePlayback?: () => boolean };
@@ -37,12 +51,13 @@ export function canUseTermAudioCache(): boolean {
 
 /**
  * Fetch every term into the cache, in order, a couple at a time. Failures are
- * ignored: playback falls back to fetching on demand. Stops when `signal`
+ * counted, not thrown: playback falls back to fetching on demand. Stops when `signal`
  * aborts (the item changed or typing practice closed).
  */
-export async function prefetchTermAudio(terms: readonly string[], signal?: AbortSignal): Promise<void> {
-  if (!canUseTermAudioCache()) return;
+export async function prefetchTermAudio(terms: readonly string[], signal?: AbortSignal): Promise<{ failed: number }> {
+  if (!canUseTermAudioCache()) return { failed: 0 };
   let next = 0;
+  let failed = 0;
   const worker = async () => {
     while (next < terms.length && !signal?.aborted) {
       const text = terms[next++];
@@ -50,11 +65,13 @@ export async function prefetchTermAudio(terms: readonly string[], signal?: Abort
       try {
         await fetchTerm(text);
       } catch {
-        // Ignored: the term is fetched again when the cursor reaches it.
+        // Counted, not thrown: the text is fetched again when it is played.
+        failed++;
       }
     }
   };
   await Promise.all(Array.from({ length: PREFETCH_CONCURRENCY }, worker));
+  return { failed };
 }
 
 /**

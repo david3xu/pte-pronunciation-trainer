@@ -10,12 +10,13 @@ import { Button, Flex, Theme } from '@radix-ui/themes';
 import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { appConfig } from '../config/AppConfig';
 import { TYPING_TASKS } from '../config/typingTasks';
+import { downloadAllAudioForOffline } from '../services/audio/offlineAudio';
 import { loadDataset } from '../services/dataset/datasetLoader';
 import { useSwipeGesture } from '../hooks/useSwipeGesture';
 import { logIntervention, monitorSession, type Intervention } from '../services/ai/interventionEngine';
 import { wakeLockService } from '../services/device/WakeLockService';
 import { getSessionManager } from '../services/session/sessionManager';
-import { useAudioState, useAuth, useProgress, useSettings, useVocabulary } from '../stores';
+import { useAppStore, useAudioState, useAuth, useProgress, useSettings, useVocabulary } from '../stores';
 import type { TaskType } from '../types/database';
 import AISidebar from './ai/AISidebar';
 import AITutorChat from './ai/AITutorChat';
@@ -66,6 +67,19 @@ export const AppContent: React.FC = () => {
   const [itemsCompletedInSession, setItemsCompletedInSession] = useState(0);
 
   // Initialize app on mount
+  // Once signed in, download every dataset's audio in the background (the one
+  // in use first) so all practice works offline. Stops on sign-out.
+  useEffect(() => {
+    if (!auth.isAuthenticated) return undefined;
+    const controller = new AbortController();
+    const { practiceType, writingMode, vocabularyBook } = useAppStore.getState().settings;
+    void downloadAllAudioForOffline({
+      priorityDatasetId: practiceType === 'writing' && writingMode ? writingMode : vocabularyBook,
+      signal: controller.signal,
+    });
+    return () => controller.abort();
+  }, [auth.isAuthenticated]);
+
   useEffect(() => {
     console.log('React App mounted');
 

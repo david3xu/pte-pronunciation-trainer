@@ -154,7 +154,7 @@ export class AppConfig {
           // Entries are exact text typing drills rather than PTE form scored
           // writing; see src/config/typingTasks.ts.
           { id: 'essay-b1-terms', name: 'Essay B1 Terms', category: 'writing', description: '37 essay topics, 717 terms' },
-          { id: 'sst-terms', name: 'SST Terms', category: 'writing', description: '58 SST topics, 474 terms' },
+          { id: 'sst-terms', name: 'SST Terms', category: 'writing', description: '58 SST topics, 671 terms' },
           { id: 'rl-terms', name: 'RL Terms', category: 'writing', description: '86 RL lectures, 668 terms' }
         ]
       },

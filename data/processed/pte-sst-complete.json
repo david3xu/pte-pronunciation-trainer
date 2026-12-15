@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated": "2026-12-13T08:55:46.028Z",
-    "totalTerms": 468,
+    "generated": "2026-12-15T12:20:41.321Z",
+    "totalTerms": 662,
     "source": "pte-sst-complete",
     "description": "Auto-discovered vocabulary book: pte-sst-complete",
     "version": "1.0",
@@ -317,6 +317,54 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "adequate sunshine",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈædəkwət ˈsʌnˌʃaɪn",
+          "phonetic": "AD-uh-kwuht SUN-shyn"
+        },
+        "american": {
+          "ipa": "ˈædəkwət ˈsʌnˌʃaɪn",
+          "phonetic": "AD-uh-kwuht SUN-shyn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "dietary need",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdaɪəˌtɛri nid",
+          "phonetic": "DY-uh-tair-ee NEED"
+        },
+        "american": {
+          "ipa": "ˈdaɪəˌtɛri nid",
+          "phonetic": "DY-uh-tair-ee NEED"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "winter",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈwɪntər",
+          "phonetic": "WIN-tur"
+        },
+        "american": {
+          "ipa": "ˈwɪntər",
+          "phonetic": "WIN-tur"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "universities",
       "pronunciation": {
         "british": {
@@ -589,6 +637,86 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "more international communications",
+      "pronunciation": {
+        "british": {
+          "ipa": "mɔr ˌɪntərˈnæʃənəl kəˌmjunəˈkeɪʃənz",
+          "phonetic": "MOR in-ter-NASH-uh-nuhl kuh-myoo-nuh-KAY-shuhnz"
+        },
+        "american": {
+          "ipa": "mɔr ˌɪntərˈnæʃənəl kəˌmjunəˈkeɪʃənz",
+          "phonetic": "MOR in-ter-NASH-uh-nuhl kuh-myoo-nuh-KAY-shuhnz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "consuming countries",
+      "pronunciation": {
+        "british": {
+          "ipa": "kənˈsumɪŋ ˈkʌntriz",
+          "phonetic": "kuhn-SOO-ming KUN-treez"
+        },
+        "american": {
+          "ipa": "kənˈsumɪŋ ˈkʌntriz",
+          "phonetic": "kuhn-SOO-ming KUN-treez"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "producing countries",
+      "pronunciation": {
+        "british": {
+          "ipa": "prəˈdusɪŋ ˈkʌntriz",
+          "phonetic": "pruh-DOO-sing KUN-treez"
+        },
+        "american": {
+          "ipa": "prəˈdusɪŋ ˈkʌntriz",
+          "phonetic": "pruh-DOO-sing KUN-treez"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "depending on each other",
+      "pronunciation": {
+        "british": {
+          "ipa": "dɪˈpɛndɪŋ ɑn itʃ ˈʌðər",
+          "phonetic": "dih-PEN-ding ahn EECH UH-thur"
+        },
+        "american": {
+          "ipa": "dɪˈpɛndɪŋ ɑn itʃ ˈʌðər",
+          "phonetic": "dih-PEN-ding ahn EECH UH-thur"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the post-industrial economy",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˌpoʊstɪnˈdʌstriəl ɪˈkɑnəmi",
+          "phonetic": "thuh pohst-in-DUS-tree-uhl ih-KAH-nuh-mee"
+        },
+        "american": {
+          "ipa": "ðə ˌpoʊstɪnˈdʌstriəl ɪˈkɑnəmi",
+          "phonetic": "thuh pohst-in-DUS-tree-uhl ih-KAH-nuh-mee"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "the world",
       "pronunciation": {
         "british": {
@@ -733,6 +861,134 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "astronomers",
+      "pronunciation": {
+        "british": {
+          "ipa": "əˈstrɑnəmərz",
+          "phonetic": "uh-STRAH-nuh-murz"
+        },
+        "american": {
+          "ipa": "əˈstrɑnəmərz",
+          "phonetic": "uh-STRAH-nuh-murz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "a floor",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə flɔr",
+          "phonetic": "uh FLOR"
+        },
+        "american": {
+          "ipa": "ə flɔr",
+          "phonetic": "uh FLOR"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "being fixed and unchangeable",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈbiɪŋ fɪkst ænd ʌnˈtʃeɪndʒəbəl",
+          "phonetic": "BEE-ing FIKST and un-CHAYN-juh-buhl"
+        },
+        "american": {
+          "ipa": "ˈbiɪŋ fɪkst ænd ʌnˈtʃeɪndʒəbəl",
+          "phonetic": "BEE-ing FIKST and un-CHAYN-juh-buhl"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the 20th century",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈtwɛntiəθ ˈsɛntʃəri",
+          "phonetic": "thuh TWEN-tee-uhth SEN-chuh-ree"
+        },
+        "american": {
+          "ipa": "ðə ˈtwɛntiəθ ˈsɛntʃəri",
+          "phonetic": "thuh TWEN-tee-uhth SEN-chuh-ree"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "Einstein's work",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈaɪnˌstaɪnz wɜrk",
+          "phonetic": "YN-styns WURK"
+        },
+        "american": {
+          "ipa": "ˈaɪnˌstaɪnz wɜrk",
+          "phonetic": "YN-styns WURK"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "space",
+      "pronunciation": {
+        "british": {
+          "ipa": "speɪs",
+          "phonetic": "SPAYS"
+        },
+        "american": {
+          "ipa": "speɪs",
+          "phonetic": "SPAYS"
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "a prediction",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə prɪˈdɪkʃən",
+          "phonetic": "uh prih-DIK-shuhn"
+        },
+        "american": {
+          "ipa": "ə prɪˈdɪkʃən",
+          "phonetic": "uh prih-DIK-shuhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "making the discovery",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈmeɪkɪŋ ðə dɪˈskʌvəri",
+          "phonetic": "MAY-king thuh dih-SKUV-uh-ree"
+        },
+        "american": {
+          "ipa": "ˈmeɪkɪŋ ðə dɪˈskʌvəri",
+          "phonetic": "MAY-king thuh dih-SKUV-uh-ree"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "risk analysis",
       "pronunciation": {
         "british": {
@@ -838,6 +1094,22 @@
         "american": {
           "ipa": "ə ˈsɪmpəl ˈnoʊʃən",
           "phonetic": "uh SIM-puhl NOH-shuhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "dictionaries",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdɪkʃəˌnɛriz",
+          "phonetic": "DIK-shuh-nair-eez"
+        },
+        "american": {
+          "ipa": "ˈdɪkʃəˌnɛriz",
+          "phonetic": "DIK-shuh-nair-eez"
         }
       },
       "difficulty": "hard",
@@ -1005,6 +1277,54 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "humans",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈhjumənz",
+          "phonetic": "HYOO-muhnz"
+        },
+        "american": {
+          "ipa": "ˈhjumənz",
+          "phonetic": "HYOO-muhnz"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "fish",
+      "pronunciation": {
+        "british": {
+          "ipa": "fɪʃ",
+          "phonetic": "FISH"
+        },
+        "american": {
+          "ipa": "fɪʃ",
+          "phonetic": "FISH"
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "health",
+      "pronunciation": {
+        "british": {
+          "ipa": "hɛlθ",
+          "phonetic": "HELTH"
+        },
+        "american": {
+          "ipa": "hɛlθ",
+          "phonetic": "HELTH"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "cosmology",
       "pronunciation": {
         "british": {
@@ -1142,6 +1462,70 @@
         "american": {
           "ipa": "wʌt wɪl ˈhæpən ɪn ðə ˈfjutʃər",
           "phonetic": "WUHT wil HAP-uhn in thuh FYOO-chur"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "scientists",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsaɪəntɪsts",
+          "phonetic": "SY-uhn-tists"
+        },
+        "american": {
+          "ipa": "ˈsaɪəntɪsts",
+          "phonetic": "SY-uhn-tists"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "10 to 20 billion years",
+      "pronunciation": {
+        "british": {
+          "ipa": "tɛn tə ˈtwɛnti ˈbɪljən jɪrz",
+          "phonetic": "TEN tuh TWEN-tee BIL-yuhn YEERZ"
+        },
+        "american": {
+          "ipa": "tɛn tə ˈtwɛnti ˈbɪljən jɪrz",
+          "phonetic": "TEN tuh TWEN-tee BIL-yuhn YEERZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "13.8 billion years ago",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌθɜrˈtin pɔɪnt eɪt ˈbɪljən jɪrz əˈɡoʊ",
+          "phonetic": "thur-TEEN POYNT AYT BIL-yuhn YEERZ uh-GOH"
+        },
+        "american": {
+          "ipa": "ˌθɜrˈtin pɔɪnt eɪt ˈbɪljən jɪrz əˈɡoʊ",
+          "phonetic": "thur-TEEN POYNT AYT BIL-yuhn YEERZ uh-GOH"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "how the stars work",
+      "pronunciation": {
+        "british": {
+          "ipa": "haʊ ðə stɑrz wɜrk",
+          "phonetic": "HOW thuh STARZ WURK"
+        },
+        "american": {
+          "ipa": "haʊ ðə stɑrz wɜrk",
+          "phonetic": "HOW thuh STARZ WURK"
         }
       },
       "difficulty": "hard",
@@ -1309,6 +1693,54 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "six months",
+      "pronunciation": {
+        "british": {
+          "ipa": "sɪks mʌnθs",
+          "phonetic": "SIKS MUNTHS"
+        },
+        "american": {
+          "ipa": "sɪks mʌnθs",
+          "phonetic": "SIKS MUNTHS"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "two explanations",
+      "pronunciation": {
+        "british": {
+          "ipa": "tu ˌɛkspləˈneɪʃənz",
+          "phonetic": "TOO ek-spluh-NAY-shuhnz"
+        },
+        "american": {
+          "ipa": "tu ˌɛkspləˈneɪʃənz",
+          "phonetic": "TOO ek-spluh-NAY-shuhnz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "cheating on the diet",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈtʃitɪŋ ɑn ðə ˈdaɪət",
+          "phonetic": "CHEE-ting ahn thuh DY-uht"
+        },
+        "american": {
+          "ipa": "ˈtʃitɪŋ ɑn ðə ˈdaɪət",
+          "phonetic": "CHEE-ting ahn thuh DY-uht"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "the decline of bees",
       "pronunciation": {
         "british": {
@@ -1437,6 +1869,86 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "strong scientific evidence",
+      "pronunciation": {
+        "british": {
+          "ipa": "strɔŋ ˌsaɪənˈtɪfɪk ˈɛvədəns",
+          "phonetic": "STRAWNG sy-uhn-TIF-ik EV-uh-duhns"
+        },
+        "american": {
+          "ipa": "strɔŋ ˌsaɪənˈtɪfɪk ˈɛvədəns",
+          "phonetic": "STRAWNG sy-uhn-TIF-ik EV-uh-duhns"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "drivers",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdraɪvərz",
+          "phonetic": "DRY-vurz"
+        },
+        "american": {
+          "ipa": "ˈdraɪvərz",
+          "phonetic": "DRY-vurz"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the effects of pollinator loss",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði ɪˈfɛkts əv ˈpɑləˌneɪtər lɔs",
+          "phonetic": "thee ih-FEKTS uhv PAH-luh-nay-tur LAWS"
+        },
+        "american": {
+          "ipa": "ði ɪˈfɛkts əv ˈpɑləˌneɪtər lɔs",
+          "phonetic": "thee ih-FEKTS uhv PAH-luh-nay-tur LAWS"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the positive side",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈpɑzətɪv saɪd",
+          "phonetic": "thuh PAH-zuh-tiv SYD"
+        },
+        "american": {
+          "ipa": "ðə ˈpɑzətɪv saɪd",
+          "phonetic": "thuh PAH-zuh-tiv SYD"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "taking action",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈteɪkɪŋ ˈækʃən",
+          "phonetic": "TAY-king AK-shuhn"
+        },
+        "american": {
+          "ipa": "ˈteɪkɪŋ ˈækʃən",
+          "phonetic": "TAY-king AK-shuhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "a brand",
       "pronunciation": {
         "british": {
@@ -1526,6 +2038,86 @@
         "american": {
           "ipa": "strɔŋ ænd sɔft ˈprɑdəkts",
           "phonetic": "STRAWNG and SAWFT PRAH-dukts"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "an essential thing",
+      "pronunciation": {
+        "british": {
+          "ipa": "æn ɪˈsɛnʃəl θɪŋ",
+          "phonetic": "an ih-SEN-shuhl THING"
+        },
+        "american": {
+          "ipa": "æn ɪˈsɛnʃəl θɪŋ",
+          "phonetic": "an ih-SEN-shuhl THING"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "making decisions",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈmeɪkɪŋ dɪˈsɪʒənz",
+          "phonetic": "MAY-king dih-SIZH-uhnz"
+        },
+        "american": {
+          "ipa": "ˈmeɪkɪŋ dɪˈsɪʒənz",
+          "phonetic": "MAY-king dih-SIZH-uhnz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the product",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈprɑdəkt",
+          "phonetic": "thuh PRAH-dukt"
+        },
+        "american": {
+          "ipa": "ðə ˈprɑdəkt",
+          "phonetic": "thuh PRAH-dukt"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "great quality",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɡreɪt ˈkwɑləti",
+          "phonetic": "GRAYT KWAH-luh-tee"
+        },
+        "american": {
+          "ipa": "ɡreɪt ˈkwɑləti",
+          "phonetic": "GRAYT KWAH-luh-tee"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "light and strong products",
+      "pronunciation": {
+        "british": {
+          "ipa": "laɪt ænd strɔŋ ˈprɑdəkts",
+          "phonetic": "LYT and STRAWNG PRAH-dukts"
+        },
+        "american": {
+          "ipa": "laɪt ænd strɔŋ ˈprɑdəkts",
+          "phonetic": "LYT and STRAWNG PRAH-dukts"
         }
       },
       "difficulty": "hard",
@@ -1709,6 +2301,86 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "the leftover drugs",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈlɛftˌoʊvər drʌɡz",
+          "phonetic": "thuh LEFT-oh-vur DRUGZ"
+        },
+        "american": {
+          "ipa": "ðə ˈlɛftˌoʊvər drʌɡz",
+          "phonetic": "thuh LEFT-oh-vur DRUGZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "being accidentally ingested by children",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈbiɪŋ ˌæksəˈdɛntəli ɪnˈdʒɛstəd baɪ ˈtʃɪldrən",
+          "phonetic": "BEE-ing ak-suh-DEN-tuh-lee in-JES-tuhd by CHIL-druhn"
+        },
+        "american": {
+          "ipa": "ˈbiɪŋ ˌæksəˈdɛntəli ɪnˈdʒɛstəd baɪ ˈtʃɪldrən",
+          "phonetic": "BEE-ing ak-suh-DEN-tuh-lee in-JES-tuhd by CHIL-druhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "patients",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈpeɪʃənts",
+          "phonetic": "PAY-shuhnts"
+        },
+        "american": {
+          "ipa": "ˈpeɪʃənts",
+          "phonetic": "PAY-shuhnts"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "wrong reasons",
+      "pronunciation": {
+        "british": {
+          "ipa": "rɔŋ ˈrizənz",
+          "phonetic": "RAWNG REE-zuhnz"
+        },
+        "american": {
+          "ipa": "rɔŋ ˈrizənz",
+          "phonetic": "RAWNG REE-zuhnz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "taking the full course of the drugs",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈteɪkɪŋ ðə fʊl kɔrs əv ðə drʌɡz",
+          "phonetic": "TAY-king thuh FOOL KORS uhv thuh DRUGZ"
+        },
+        "american": {
+          "ipa": "ˈteɪkɪŋ ðə fʊl kɔrs əv ðə drʌɡz",
+          "phonetic": "TAY-king thuh FOOL KORS uhv thuh DRUGZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "the discovery of the DNA structure",
       "pronunciation": {
         "british": {
@@ -1869,6 +2541,38 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "the study of mapping of genes",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈstʌdi əv ˈmæpɪŋ əv dʒinz",
+          "phonetic": "thuh STUD-ee uhv MAP-ing uhv JEENZ"
+        },
+        "american": {
+          "ipa": "ðə ˈstʌdi əv ˈmæpɪŋ əv dʒinz",
+          "phonetic": "thuh STUD-ee uhv MAP-ing uhv JEENZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "a genetic responsibility",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə dʒəˈnɛtɪk rɪˌspɑnsəˈbɪləti",
+          "phonetic": "uh juh-NET-ik rih-spahn-suh-BIL-uh-tee"
+        },
+        "american": {
+          "ipa": "ə dʒəˈnɛtɪk rɪˌspɑnsəˈbɪləti",
+          "phonetic": "uh juh-NET-ik rih-spahn-suh-BIL-uh-tee"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "the notions of pragmatism and democracy",
       "pronunciation": {
         "british": {
@@ -2013,6 +2717,70 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "the working classes",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈwɜrkɪŋ ˈklæsəz",
+          "phonetic": "thuh WUR-king KLAS-uhz"
+        },
+        "american": {
+          "ipa": "ðə ˈwɜrkɪŋ ˈklæsəz",
+          "phonetic": "thuh WUR-king KLAS-uhz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the living standards",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈlɪvɪŋ ˈstændərdz",
+          "phonetic": "thuh LIV-ing STAN-durdz"
+        },
+        "american": {
+          "ipa": "ðə ˈlɪvɪŋ ˈstændərdz",
+          "phonetic": "thuh LIV-ing STAN-durdz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "legislation about working conditions and better environmental conditions",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌlɛdʒəsˈleɪʃən əˈbaʊt ˈwɜrkɪŋ kənˈdɪʃənz ænd ˈbɛtər ɪnˌvaɪrənˈmɛntəl kənˈdɪʃənz",
+          "phonetic": "lej-uhs-LAY-shuhn uh-BOWT WUR-king kuhn-DISH-uhnz and BET-ur in-vy-ruhn-MEN-tuhl kuhn-DISH-uhnz"
+        },
+        "american": {
+          "ipa": "ˌlɛdʒəsˈleɪʃən əˈbaʊt ˈwɜrkɪŋ kənˈdɪʃənz ænd ˈbɛtər ɪnˌvaɪrənˈmɛntəl kənˈdɪʃənz",
+          "phonetic": "lej-uhs-LAY-shuhn uh-BOWT WUR-king kuhn-DISH-uhnz and BET-ur in-vy-ruhn-MEN-tuhl kuhn-DISH-uhnz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the benefits",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈbɛnəfɪts",
+          "phonetic": "thuh BEN-uh-fits"
+        },
+        "american": {
+          "ipa": "ðə ˈbɛnəfɪts",
+          "phonetic": "thuh BEN-uh-fits"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "the therapeutic environment",
       "pronunciation": {
         "british": {
@@ -2038,6 +2806,150 @@
         "american": {
           "ipa": "ˈpɑzətɪv ˈɪmpækts ɑn ˈpeɪʃənts rɪˈkʌvəri",
           "phonetic": "PAH-zuh-tiv IM-pakts ahn PAY-shuhnts rih-KUV-uh-ree"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "fresh air",
+      "pronunciation": {
+        "british": {
+          "ipa": "frɛʃ ɛr",
+          "phonetic": "FRESH AIR"
+        },
+        "american": {
+          "ipa": "frɛʃ ɛr",
+          "phonetic": "FRESH AIR"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "daylight",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdeɪˌlaɪt",
+          "phonetic": "DAY-lyt"
+        },
+        "american": {
+          "ipa": "ˈdeɪˌlaɪt",
+          "phonetic": "DAY-lyt"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the same positive impacts",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə seɪm ˈpɑzətɪv ˈɪmpækts",
+          "phonetic": "thuh SAYM PAH-zuh-tiv IM-pakts"
+        },
+        "american": {
+          "ipa": "ðə seɪm ˈpɑzətɪv ˈɪmpækts",
+          "phonetic": "thuh SAYM PAH-zuh-tiv IM-pakts"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "architecture",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɑrkəˌtɛktʃər",
+          "phonetic": "AR-kuh-tek-chur"
+        },
+        "american": {
+          "ipa": "ˈɑrkəˌtɛktʃər",
+          "phonetic": "AR-kuh-tek-chur"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "viewing hospital yards",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈvjuɪŋ ˈhɑˌspɪtəl jɑrdz",
+          "phonetic": "VYOO-ing HAH-spih-tuhl YARDZ"
+        },
+        "american": {
+          "ipa": "ˈvjuɪŋ ˈhɑˌspɪtəl jɑrdz",
+          "phonetic": "VYOO-ing HAH-spih-tuhl YARDZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "a good rest and sleep",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ɡʊd rɛst ænd slip",
+          "phonetic": "uh GOOD REST and SLEEP"
+        },
+        "american": {
+          "ipa": "ə ɡʊd rɛst ænd slip",
+          "phonetic": "uh GOOD REST and SLEEP"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "releasing stress and pain",
+      "pronunciation": {
+        "british": {
+          "ipa": "rɪˈlisɪŋ strɛs ænd peɪn",
+          "phonetic": "rih-LEE-sing STRES and PAYN"
+        },
+        "american": {
+          "ipa": "rɪˈlisɪŋ strɛs ænd peɪn",
+          "phonetic": "rih-LEE-sing STRES and PAYN"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "nurses in hospitals",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈnɜrsəz ɪn ˈhɑˌspɪtəlz",
+          "phonetic": "NUR-suhz in HAH-spih-tuhlz"
+        },
+        "american": {
+          "ipa": "ˈnɜrsəz ɪn ˈhɑˌspɪtəlz",
+          "phonetic": "NUR-suhz in HAH-spih-tuhlz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the designed hospital environment",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə dɪˈzaɪnd ˈhɑˌspɪtəl ɪnˈvaɪrənmənt",
+          "phonetic": "thuh dih-ZYND HAH-spih-tuhl in-VY-ruhn-muhnt"
+        },
+        "american": {
+          "ipa": "ðə dɪˈzaɪnd ˈhɑˌspɪtəl ɪnˈvaɪrənmənt",
+          "phonetic": "thuh dih-ZYND HAH-spih-tuhl in-VY-ruhn-muhnt"
         }
       },
       "difficulty": "hard",
@@ -2134,6 +3046,38 @@
         "american": {
           "ipa": "ˈwɑntɪŋ tə bi smaɪld æt",
           "phonetic": "WAHN-ting tuh bee SMYLD at"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "non-spontaneous smiles",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌnɑnspɑnˈteɪniəs smaɪlz",
+          "phonetic": "nahn-spahn-TAY-nee-uhs SMYLZ"
+        },
+        "american": {
+          "ipa": "ˌnɑnspɑnˈteɪniəs smaɪlz",
+          "phonetic": "nahn-spahn-TAY-nee-uhs SMYLZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "researchers",
+      "pronunciation": {
+        "british": {
+          "ipa": "riˈsɜrtʃərz",
+          "phonetic": "ree-SUR-churz"
+        },
+        "american": {
+          "ipa": "riˈsɜrtʃərz",
+          "phonetic": "ree-SUR-churz"
         }
       },
       "difficulty": "hard",
@@ -2269,6 +3213,118 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "the crumbling economic models of newspapers",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈkrʌmbəlɪŋ ˌɛkəˈnɑmɪk ˈmɑdəlz əv ˈnuzˌpeɪpərz",
+          "phonetic": "thuh KRUM-buh-ling ek-uh-NAH-mik MAH-duhlz uhv NOOZ-pay-purz"
+        },
+        "american": {
+          "ipa": "ðə ˈkrʌmbəlɪŋ ˌɛkəˈnɑmɪk ˈmɑdəlz əv ˈnuzˌpeɪpərz",
+          "phonetic": "thuh KRUM-buh-ling ek-uh-NAH-mik MAH-duhlz uhv NOOZ-pay-purz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the shrinking newspaper industry",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈʃrɪŋkɪŋ ˈnuzˌpeɪpər ˈɪndəstri",
+          "phonetic": "thuh SHRING-king NOOZ-pay-pur IN-duh-stree"
+        },
+        "american": {
+          "ipa": "ðə ˈʃrɪŋkɪŋ ˈnuzˌpeɪpər ˈɪndəstri",
+          "phonetic": "thuh SHRING-king NOOZ-pay-pur IN-duh-stree"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "newspaper publishers",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈnuzˌpeɪpər ˈpʌblɪʃərz",
+          "phonetic": "NOOZ-pay-pur PUB-lih-shurz"
+        },
+        "american": {
+          "ipa": "ˈnuzˌpeɪpər ˈpʌblɪʃərz",
+          "phonetic": "NOOZ-pay-pur PUB-lih-shurz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "cash flow in the red",
+      "pronunciation": {
+        "british": {
+          "ipa": "kæʃ floʊ ɪn ðə rɛd",
+          "phonetic": "KASH FLOH in thuh RED"
+        },
+        "american": {
+          "ipa": "kæʃ floʊ ɪn ðə rɛd",
+          "phonetic": "KASH FLOH in thuh RED"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the decline in advertising and the number of buyers",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə dɪˈklaɪn ɪn ˈædvərˌtaɪzɪŋ ænd ðə ˈnʌmbər əv ˈbaɪərz",
+          "phonetic": "thuh dih-KLYN in AD-vur-ty-zing and thuh NUM-bur uhv BY-urz"
+        },
+        "american": {
+          "ipa": "ðə dɪˈklaɪn ɪn ˈædvərˌtaɪzɪŋ ænd ðə ˈnʌmbər əv ˈbaɪərz",
+          "phonetic": "thuh dih-KLYN in AD-vur-ty-zing and thuh NUM-bur uhv BY-urz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "online-only newspaper",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɑnˈlaɪn ˈoʊnli ˈnuzˌpeɪpər",
+          "phonetic": "ahn-LYN OHN-lee NOOZ-pay-pur"
+        },
+        "american": {
+          "ipa": "ˌɑnˈlaɪn ˈoʊnli ˈnuzˌpeɪpər",
+          "phonetic": "ahn-LYN OHN-lee NOOZ-pay-pur"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "dropping staff numbers",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdrɑpɪŋ stæf ˈnʌmbərz",
+          "phonetic": "DRAH-ping STAF NUM-burz"
+        },
+        "american": {
+          "ipa": "ˈdrɑpɪŋ stæf ˈnʌmbərz",
+          "phonetic": "DRAH-ping STAF NUM-burz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "automation technology in vehicles",
       "pronunciation": {
         "british": {
@@ -2390,6 +3446,70 @@
         "american": {
           "ipa": "mɔr əkˈsɛptəbəl tɛkˈnɑlədʒi tə moʊst əv ðə ˈpʌblɪk",
           "phonetic": "MOR ak-SEP-tuh-buhl tek-NAH-luh-jee tuh MOHST uhv thuh PUB-lik"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "safety",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈseɪfti",
+          "phonetic": "SAYF-tee"
+        },
+        "american": {
+          "ipa": "ˈseɪfti",
+          "phonetic": "SAYF-tee"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the American Traffic Safety Regulations",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði əˈmɛrəkən ˈtræfɪk ˈseɪfti ˌrɛɡjəˈleɪʃənz",
+          "phonetic": "thee uh-MAIR-uh-kuhn TRAF-ik SAYF-tee reg-yuh-LAY-shuhnz"
+        },
+        "american": {
+          "ipa": "ði əˈmɛrəkən ˈtræfɪk ˈseɪfti ˌrɛɡjəˈleɪʃənz",
+          "phonetic": "thee uh-MAIR-uh-kuhn TRAF-ik SAYF-tee reg-yuh-LAY-shuhnz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "level four",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈlɛvəl fɔr",
+          "phonetic": "LEV-uhl FOR"
+        },
+        "american": {
+          "ipa": "ˈlɛvəl fɔr",
+          "phonetic": "LEV-uhl FOR"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "level three",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈlɛvəl θri",
+          "phonetic": "LEV-uhl THREE"
+        },
+        "american": {
+          "ipa": "ˈlɛvəl θri",
+          "phonetic": "LEV-uhl THREE"
         }
       },
       "difficulty": "hard",
@@ -2605,6 +3725,38 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "legal rights for animals",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈliɡəl raɪts fɔr ˈænɪməlz",
+          "phonetic": "LEE-guhl RYTS for AN-uh-muhlz"
+        },
+        "american": {
+          "ipa": "ˈliɡəl raɪts fɔr ˈænɪməlz",
+          "phonetic": "LEE-guhl RYTS for AN-uh-muhlz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "not being human",
+      "pronunciation": {
+        "british": {
+          "ipa": "nɑt ˈbiɪŋ ˈhjumən",
+          "phonetic": "NAHT BEE-ing HYOO-muhn"
+        },
+        "american": {
+          "ipa": "nɑt ˈbiɪŋ ˈhjumən",
+          "phonetic": "NAHT BEE-ing HYOO-muhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "fight-or-flight response",
       "pronunciation": {
         "british": {
@@ -2765,6 +3917,214 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "the role of emotions",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə roʊl əv ɪˈmoʊʃənz",
+          "phonetic": "thuh ROHL uhv ih-MOH-shuhnz"
+        },
+        "american": {
+          "ipa": "ðə roʊl əv ɪˈmoʊʃənz",
+          "phonetic": "thuh ROHL uhv ih-MOH-shuhnz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "basic emotions",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈbeɪsɪk ɪˈmoʊʃənz",
+          "phonetic": "BAY-sik ih-MOH-shuhnz"
+        },
+        "american": {
+          "ipa": "ˈbeɪsɪk ɪˈmoʊʃənz",
+          "phonetic": "BAY-sik ih-MOH-shuhnz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "self-preservation and safety",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌsɛlfˌprɛzərˈveɪʃən ænd ˈseɪfti",
+          "phonetic": "self-prez-ur-VAY-shuhn and SAYF-tee"
+        },
+        "american": {
+          "ipa": "ˌsɛlfˌprɛzərˈveɪʃən ænd ˈseɪfti",
+          "phonetic": "self-prez-ur-VAY-shuhn and SAYF-tee"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "signals",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsɪɡnəlz",
+          "phonetic": "SIG-nuhlz"
+        },
+        "american": {
+          "ipa": "ˈsɪɡnəlz",
+          "phonetic": "SIG-nuhlz"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "primitive and reactive parts of the brain",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈprɪmətɪv ænd riˈæktɪv pɑrts əv ðə breɪn",
+          "phonetic": "PRIM-uh-tiv and ree-AK-tiv PARTS uhv thuh BRAYN"
+        },
+        "american": {
+          "ipa": "ˈprɪmətɪv ænd riˈæktɪv pɑrts əv ðə breɪn",
+          "phonetic": "PRIM-uh-tiv and ree-AK-tiv PARTS uhv thuh BRAYN"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "instinctive responses",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪnˈstɪŋktɪv rɪˈspɑnsəz",
+          "phonetic": "in-STINGK-tiv rih-SPAHN-suhz"
+        },
+        "american": {
+          "ipa": "ɪnˈstɪŋktɪv rɪˈspɑnsəz",
+          "phonetic": "in-STINGK-tiv rih-SPAHN-suhz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "communicating with our body",
+      "pronunciation": {
+        "british": {
+          "ipa": "kəˈmjunəˌkeɪtɪŋ wɪð aʊər ˈbɑdi",
+          "phonetic": "kuh-MYOO-nuh-kay-ting with OW-ur BAH-dee"
+        },
+        "american": {
+          "ipa": "kəˈmjunəˌkeɪtɪŋ wɪð aʊər ˈbɑdi",
+          "phonetic": "kuh-MYOO-nuh-kay-ting with OW-ur BAH-dee"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "a normal physiological response",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˈnɔrməl ˌfɪziəˈlɑdʒɪkəl rɪˈspɑns",
+          "phonetic": "uh NOR-muhl fiz-ee-uh-LAH-jih-kuhl rih-SPAHNS"
+        },
+        "american": {
+          "ipa": "ə ˈnɔrməl ˌfɪziəˈlɑdʒɪkəl rɪˈspɑns",
+          "phonetic": "uh NOR-muhl fiz-ee-uh-LAH-jih-kuhl rih-SPAHNS"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "fear",
+      "pronunciation": {
+        "british": {
+          "ipa": "fɪr",
+          "phonetic": "FEER"
+        },
+        "american": {
+          "ipa": "fɪr",
+          "phonetic": "FEER"
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "anxiety",
+      "pronunciation": {
+        "british": {
+          "ipa": "æŋˈzaɪəti",
+          "phonetic": "ang-ZY-uh-tee"
+        },
+        "american": {
+          "ipa": "æŋˈzaɪəti",
+          "phonetic": "ang-ZY-uh-tee"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "appropriate actions",
+      "pronunciation": {
+        "british": {
+          "ipa": "əˈproʊpriət ˈækʃənz",
+          "phonetic": "uh-PROH-pree-uht AK-shuhnz"
+        },
+        "american": {
+          "ipa": "əˈproʊpriət ˈækʃənz",
+          "phonetic": "uh-PROH-pree-uht AK-shuhnz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "running away",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈrʌnɪŋ əˈweɪ",
+          "phonetic": "RUN-ing uh-WAY"
+        },
+        "american": {
+          "ipa": "ˈrʌnɪŋ əˈweɪ",
+          "phonetic": "RUN-ing uh-WAY"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "a fight",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə faɪt",
+          "phonetic": "uh FYT"
+        },
+        "american": {
+          "ipa": "ə faɪt",
+          "phonetic": "uh FYT"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "a global village",
       "pronunciation": {
         "british": {
@@ -2909,6 +4269,54 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "distance",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdɪstəns",
+          "phonetic": "DIS-tuhns"
+        },
+        "american": {
+          "ipa": "ˈdɪstəns",
+          "phonetic": "DIS-tuhns"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "speed",
+      "pronunciation": {
+        "british": {
+          "ipa": "spid",
+          "phonetic": "SPEED"
+        },
+        "american": {
+          "ipa": "spid",
+          "phonetic": "SPEED"
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "young people",
+      "pronunciation": {
+        "british": {
+          "ipa": "jʌŋ ˈpipəl",
+          "phonetic": "YUNG PEE-puhl"
+        },
+        "american": {
+          "ipa": "jʌŋ ˈpipəl",
+          "phonetic": "YUNG PEE-puhl"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "the rise of the Internet",
       "pronunciation": {
         "british": {
@@ -2941,6 +4349,118 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "production",
+      "pronunciation": {
+        "british": {
+          "ipa": "prəˈdʌkʃən",
+          "phonetic": "pruh-DUK-shuhn"
+        },
+        "american": {
+          "ipa": "prəˈdʌkʃən",
+          "phonetic": "pruh-DUK-shuhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "consumption",
+      "pronunciation": {
+        "british": {
+          "ipa": "kənˈsʌmpʃən",
+          "phonetic": "kuhn-SUMP-shuhn"
+        },
+        "american": {
+          "ipa": "kənˈsʌmpʃən",
+          "phonetic": "kuhn-SUMP-shuhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the change in journalism",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə tʃeɪndʒ ɪn ˈdʒɜrnəˌlɪzəm",
+          "phonetic": "thuh CHAYNJ in JUR-nuh-liz-uhm"
+        },
+        "american": {
+          "ipa": "ðə tʃeɪndʒ ɪn ˈdʒɜrnəˌlɪzəm",
+          "phonetic": "thuh CHAYNJ in JUR-nuh-liz-uhm"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "improving the speed of news spreading",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪmˈpruvɪŋ ðə spid əv nuz ˈsprɛdɪŋ",
+          "phonetic": "im-PROO-ving thuh SPEED uhv NOOZ SPRED-ing"
+        },
+        "american": {
+          "ipa": "ɪmˈpruvɪŋ ðə spid əv nuz ˈsprɛdɪŋ",
+          "phonetic": "im-PROO-ving thuh SPEED uhv NOOZ SPRED-ing"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "gaining information in various ways",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɡeɪnɪŋ ˌɪnfərˈmeɪʃən ɪn ˈvɛriəs weɪz",
+          "phonetic": "GAY-ning in-fur-MAY-shuhn in VAIR-ee-uhs WAYZ"
+        },
+        "american": {
+          "ipa": "ˈɡeɪnɪŋ ˌɪnfərˈmeɪʃən ɪn ˈvɛriəs weɪz",
+          "phonetic": "GAY-ning in-fur-MAY-shuhn in VAIR-ee-uhs WAYZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "a small piece of ordinary video",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə smɔl pis əv ˈɔrdəˌnɛri ˈvɪdioʊ",
+          "phonetic": "uh SMAWL PEES uhv OR-duh-nair-ee VID-ee-oh"
+        },
+        "american": {
+          "ipa": "ə smɔl pis əv ˈɔrdəˌnɛri ˈvɪdioʊ",
+          "phonetic": "uh SMAWL PEES uhv OR-duh-nair-ee VID-ee-oh"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "a new type of journalism",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə nu taɪp əv ˈdʒɜrnəˌlɪzəm",
+          "phonetic": "uh NOO TYP uhv JUR-nuh-liz-uhm"
+        },
+        "american": {
+          "ipa": "ə nu taɪp əv ˈdʒɜrnəˌlɪzəm",
+          "phonetic": "uh NOO TYP uhv JUR-nuh-liz-uhm"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "Australia",
       "pronunciation": {
         "british": {
@@ -2966,6 +4486,182 @@
         "american": {
           "ipa": "ˈkʌltʃərəl dɪˈvɜrsəti",
           "phonetic": "KUL-chur-uhl dih-VUR-suh-tee"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "a multicultural country",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˌmʌltiˈkʌltʃərəl ˈkʌntri",
+          "phonetic": "uh mul-tee-KUL-chur-uhl KUN-tree"
+        },
+        "american": {
+          "ipa": "ə ˌmʌltiˈkʌltʃərəl ˈkʌntri",
+          "phonetic": "uh mul-tee-KUL-chur-uhl KUN-tree"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "immigrants",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɪməɡrənts",
+          "phonetic": "IM-uh-gruhnts"
+        },
+        "american": {
+          "ipa": "ˈɪməɡrənts",
+          "phonetic": "IM-uh-gruhnts"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the world's oldest continuous cultures",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə wɜrldz ˈoʊldəst kənˈtɪnjuəs ˈkʌltʃərz",
+          "phonetic": "thuh WURLDZ OHL-duhst kuhn-TIN-yoo-uhs KUL-churz"
+        },
+        "american": {
+          "ipa": "ðə wɜrldz ˈoʊldəst kənˈtɪnjuəs ˈkʌltʃərz",
+          "phonetic": "thuh WURLDZ OHL-duhst kuhn-TIN-yoo-uhs KUL-churz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "a significant feature of Australian society",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə sɪɡˈnɪfɪkənt ˈfitʃər əv ɔˈstreɪljən səˈsaɪəti",
+          "phonetic": "uh sig-NIF-ih-kuhnt FEE-chur uhv aw-STRAYL-yuhn suh-SY-uh-tee"
+        },
+        "american": {
+          "ipa": "ə sɪɡˈnɪfɪkənt ˈfitʃər əv ɔˈstreɪljən səˈsaɪəti",
+          "phonetic": "uh sig-NIF-ih-kuhnt FEE-chur uhv aw-STRAYL-yuhn suh-SY-uh-tee"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "productivity",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌproʊdəkˈtɪvəti",
+          "phonetic": "proh-duhk-TIV-uh-tee"
+        },
+        "american": {
+          "ipa": "ˌproʊdəkˈtɪvəti",
+          "phonetic": "proh-duhk-TIV-uh-tee"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "economic performance",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɛkəˈnɑmɪk pərˈfɔrməns",
+          "phonetic": "ek-uh-NAH-mik pur-FOR-muhns"
+        },
+        "american": {
+          "ipa": "ˌɛkəˈnɑmɪk pərˈfɔrməns",
+          "phonetic": "ek-uh-NAH-mik pur-FOR-muhns"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "labor force",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈleɪbər fɔrs",
+          "phonetic": "LAY-bur FORS"
+        },
+        "american": {
+          "ipa": "ˈleɪbər fɔrs",
+          "phonetic": "LAY-bur FORS"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "statistics",
+      "pronunciation": {
+        "british": {
+          "ipa": "stəˈtɪstɪks",
+          "phonetic": "stuh-TIS-tiks"
+        },
+        "american": {
+          "ipa": "stəˈtɪstɪks",
+          "phonetic": "stuh-TIS-tiks"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "half of Australians",
+      "pronunciation": {
+        "british": {
+          "ipa": "hæf əv ɔˈstreɪljənz",
+          "phonetic": "HAF uhv aw-STRAYL-yuhnz"
+        },
+        "american": {
+          "ipa": "hæf əv ɔˈstreɪljənz",
+          "phonetic": "HAF uhv aw-STRAYL-yuhnz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "overseas birth",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌoʊvərˈsiz bɜrθ",
+          "phonetic": "oh-vur-SEEZ BURTH"
+        },
+        "american": {
+          "ipa": "ˌoʊvərˈsiz bɜrθ",
+          "phonetic": "oh-vur-SEEZ BURTH"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "a foreign-born parent",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˈfɔrənˌbɔrn ˈpɛrənt",
+          "phonetic": "uh FOR-uhn-born PAIR-uhnt"
+        },
+        "american": {
+          "ipa": "ə ˈfɔrənˌbɔrn ˈpɛrənt",
+          "phonetic": "uh FOR-uhn-born PAIR-uhnt"
         }
       },
       "difficulty": "hard",
@@ -3085,6 +4781,86 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "going back to university",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɡoʊɪŋ bæk tə ˌjunəˈvɜrsəti",
+          "phonetic": "GOH-ing BAK tuh yoo-nuh-VUR-suh-tee"
+        },
+        "american": {
+          "ipa": "ˈɡoʊɪŋ bæk tə ˌjunəˈvɜrsəti",
+          "phonetic": "GOH-ing BAK tuh yoo-nuh-VUR-suh-tee"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "someone who knows their organization better",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsʌmˌwʌn hu noʊz ðɛr ˌɔrɡənəˈzeɪʃən ˈbɛtər",
+          "phonetic": "SUM-wun HOO NOHZ thair or-guh-nuh-ZAY-shuhn BET-ur"
+        },
+        "american": {
+          "ipa": "ˈsʌmˌwʌn hu noʊz ðɛr ˌɔrɡənəˈzeɪʃən ˈbɛtər",
+          "phonetic": "SUM-wun HOO NOHZ thair or-guh-nuh-ZAY-shuhn BET-ur"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "experience",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪkˈspɪriəns",
+          "phonetic": "ik-SPEER-ee-uhns"
+        },
+        "american": {
+          "ipa": "ɪkˈspɪriəns",
+          "phonetic": "ik-SPEER-ee-uhns"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "management knowledge",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈmænədʒmənt ˈnɑlɪdʒ",
+          "phonetic": "MAN-ij-muhnt NAH-lij"
+        },
+        "american": {
+          "ipa": "ˈmænədʒmənt ˈnɑlɪdʒ",
+          "phonetic": "MAN-ij-muhnt NAH-lij"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "learning management",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈlɜrnɪŋ ˈmænədʒmənt",
+          "phonetic": "LUR-ning MAN-ij-muhnt"
+        },
+        "american": {
+          "ipa": "ˈlɜrnɪŋ ˈmænədʒmənt",
+          "phonetic": "LUR-ning MAN-ij-muhnt"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "an experiment on customers' behaviors",
       "pronunciation": {
         "british": {
@@ -3149,22 +4925,6 @@
       "source": "pte-sst-complete"
     },
     {
-      "english": "the benefits",
-      "pronunciation": {
-        "british": {
-          "ipa": "ðə ˈbɛnəfɪts",
-          "phonetic": "thuh BEN-uh-fits"
-        },
-        "american": {
-          "ipa": "ðə ˈbɛnəfɪts",
-          "phonetic": "thuh BEN-uh-fits"
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-sst-complete",
-      "source": "pte-sst-complete"
-    },
-    {
       "english": "a potential loss",
       "pronunciation": {
         "british": {
@@ -3190,6 +4950,70 @@
         "american": {
           "ipa": "ə ˌmoʊtəˈveɪʃən",
           "phonetic": "uh moh-tuh-VAY-shuhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "using the cards",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈjuzɪŋ ðə kɑrdz",
+          "phonetic": "YOO-zing thuh KARDZ"
+        },
+        "american": {
+          "ipa": "ˈjuzɪŋ ðə kɑrdz",
+          "phonetic": "YOO-zing thuh KARDZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "gaining benefits",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɡeɪnɪŋ ˈbɛnəfɪts",
+          "phonetic": "GAY-ning BEN-uh-fits"
+        },
+        "american": {
+          "ipa": "ˈɡeɪnɪŋ ˈbɛnəfɪts",
+          "phonetic": "GAY-ning BEN-uh-fits"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the other group",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði ˈʌðər ɡrup",
+          "phonetic": "thee UH-thur GROOP"
+        },
+        "american": {
+          "ipa": "ði ˈʌðər ɡrup",
+          "phonetic": "thee UH-thur GROOP"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the benefit",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈbɛnəfɪt",
+          "phonetic": "thuh BEN-uh-fit"
+        },
+        "american": {
+          "ipa": "ðə ˈbɛnəfɪt",
+          "phonetic": "thuh BEN-uh-fit"
         }
       },
       "difficulty": "hard",
@@ -3373,6 +5197,38 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "the rapid expansion in computing",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈræpəd ɪkˈspænʃən ɪn kəmˈpjutɪŋ",
+          "phonetic": "thuh RAP-uhd ik-SPAN-shuhn in kuhm-PYOO-ting"
+        },
+        "american": {
+          "ipa": "ðə ˈræpəd ɪkˈspænʃən ɪn kəmˈpjutɪŋ",
+          "phonetic": "thuh RAP-uhd ik-SPAN-shuhn in kuhm-PYOO-ting"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the rapid fall of computing costs and storage costs",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈræpəd fɔl əv kəmˈpjutɪŋ kɑsts ænd ˈstɔrədʒ kɑsts",
+          "phonetic": "thuh RAP-uhd FAWL uhv kuhm-PYOO-ting KAHSTS and STOR-ij KAHSTS"
+        },
+        "american": {
+          "ipa": "ðə ˈræpəd fɔl əv kəmˈpjutɪŋ kɑsts ænd ˈstɔrədʒ kɑsts",
+          "phonetic": "thuh RAP-uhd FAWL uhv kuhm-PYOO-ting KAHSTS and STOR-ij KAHSTS"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "canned food",
       "pronunciation": {
         "british": {
@@ -3545,6 +5401,38 @@
         }
       },
       "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the Rural Electrification Administration",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈrʊrəl ɪˌlɛktrəfəˈkeɪʃən ədˌmɪnəˈstreɪʃən",
+          "phonetic": "thuh RUR-uhl ih-lek-truh-fuh-KAY-shuhn uhd-min-uh-STRAY-shuhn"
+        },
+        "american": {
+          "ipa": "ðə ˈrʊrəl ɪˌlɛktrəfəˈkeɪʃən ədˌmɪnəˈstreɪʃən",
+          "phonetic": "thuh RUR-uhl ih-lek-truh-fuh-KAY-shuhn uhd-min-uh-STRAY-shuhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "farmers",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈfɑrmərz",
+          "phonetic": "FAR-murz"
+        },
+        "american": {
+          "ipa": "ˈfɑrmərz",
+          "phonetic": "FAR-murz"
+        }
+      },
+      "difficulty": "normal",
       "category": "pte-sst-complete",
       "source": "pte-sst-complete"
     },
@@ -3741,6 +5629,70 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "an ad hoc way",
+      "pronunciation": {
+        "british": {
+          "ipa": "æn æd hɑk weɪ",
+          "phonetic": "an AD HAHK WAY"
+        },
+        "american": {
+          "ipa": "æn æd hɑk weɪ",
+          "phonetic": "an AD HAHK WAY"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "planning that isn't all at once",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈplænɪŋ ðæt ˈɪzənt ɔl æt wʌns",
+          "phonetic": "PLAN-ing that IZ-uhnt AWL at WUNS"
+        },
+        "american": {
+          "ipa": "ˈplænɪŋ ðæt ˈɪzənt ɔl æt wʌns",
+          "phonetic": "PLAN-ing that IZ-uhnt AWL at WUNS"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the 8th century BC",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði eɪtθ ˈsɛntʃəri ˌbiˈsi",
+          "phonetic": "thee AYTTH SEN-chuh-ree bee-SEE"
+        },
+        "american": {
+          "ipa": "ði eɪtθ ˈsɛntʃəri ˌbiˈsi",
+          "phonetic": "thee AYTTH SEN-chuh-ree bee-SEE"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "military camp designs",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈmɪləˌtɛri kæmp dɪˈzaɪnz",
+          "phonetic": "MIL-uh-tair-ee KAMP dih-ZYNZ"
+        },
+        "american": {
+          "ipa": "ˈmɪləˌtɛri kæmp dɪˈzaɪnz",
+          "phonetic": "MIL-uh-tair-ee KAMP dih-ZYNZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "synthetic biology",
       "pronunciation": {
         "british": {
@@ -3846,6 +5798,54 @@
         "american": {
           "ipa": "ˈɡɛtɪŋ ˈbɪljənz əv bækˈtɪriə frʌm wʌn bækˈtɪriəm",
           "phonetic": "GET-ing BIL-yuhnz uhv bak-TEER-ee-uh fruhm WUN bak-TEER-ee-uhm"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the past 40 years",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə pæst ˈfɔrti jɪrz",
+          "phonetic": "thuh PAST FOR-tee YEERZ"
+        },
+        "american": {
+          "ipa": "ðə pæst ˈfɔrti jɪrz",
+          "phonetic": "thuh PAST FOR-tee YEERZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "cutting and pasting DNA from one organism to another",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈkʌtɪŋ ænd ˈpeɪstɪŋ ˌdiˌɛnˈeɪ frʌm wʌn ˈɔrɡəˌnɪzəm tə əˈnʌðər",
+          "phonetic": "KUT-ing and PAY-sting DEE-EN-AY fruhm WUN OR-guh-niz-uhm tuh uh-NUTH-ur"
+        },
+        "american": {
+          "ipa": "ˈkʌtɪŋ ænd ˈpeɪstɪŋ ˌdiˌɛnˈeɪ frʌm wʌn ˈɔrɡəˌnɪzəm tə əˈnʌðər",
+          "phonetic": "KUT-ing and PAY-sting DEE-EN-AY fruhm WUN OR-guh-niz-uhm tuh uh-NUTH-ur"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "billions of bacteria",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈbɪljənz əv bækˈtɪriə",
+          "phonetic": "BIL-yuhnz uhv bak-TEER-ee-uh"
+        },
+        "american": {
+          "ipa": "ˈbɪljənz əv bækˈtɪriə",
+          "phonetic": "BIL-yuhnz uhv bak-TEER-ee-uh"
         }
       },
       "difficulty": "hard",
@@ -3997,6 +5997,38 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "changing our lives",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈtʃeɪndʒɪŋ aʊər laɪvz",
+          "phonetic": "CHAYN-jing OW-ur LYVZ"
+        },
+        "american": {
+          "ipa": "ˈtʃeɪndʒɪŋ aʊər laɪvz",
+          "phonetic": "CHAYN-jing OW-ur LYVZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "no real people",
+      "pronunciation": {
+        "british": {
+          "ipa": "noʊ ril ˈpipəl",
+          "phonetic": "NOH REEL PEE-puhl"
+        },
+        "american": {
+          "ipa": "noʊ ril ˈpipəl",
+          "phonetic": "NOH REEL PEE-puhl"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "English",
       "pronunciation": {
         "british": {
@@ -4118,6 +6150,86 @@
         "american": {
           "ipa": "əˈrɪdʒənəl ˈɪŋɡlɪʃ",
           "phonetic": "uh-RIH-juh-nuhl ING-glish"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "close connection",
+      "pronunciation": {
+        "british": {
+          "ipa": "kloʊs kəˈnɛkʃən",
+          "phonetic": "KLOHS kuh-NEK-shuhn"
+        },
+        "american": {
+          "ipa": "kloʊs kəˈnɛkʃən",
+          "phonetic": "KLOHS kuh-NEK-shuhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the history of the English people",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈhɪstəri əv ði ˈɪŋɡlɪʃ ˈpipəl",
+          "phonetic": "thuh HIS-tuh-ree uhv thee ING-glish PEE-puhl"
+        },
+        "american": {
+          "ipa": "ðə ˈhɪstəri əv ði ˈɪŋɡlɪʃ ˈpipəl",
+          "phonetic": "thuh HIS-tuh-ree uhv thee ING-glish PEE-puhl"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "different periods of people",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdɪfərənt ˈpɪriədz əv ˈpipəl",
+          "phonetic": "DIF-ur-uhnt PEER-ee-uhdz uhv PEE-puhl"
+        },
+        "american": {
+          "ipa": "ˈdɪfərənt ˈpɪriədz əv ˈpipəl",
+          "phonetic": "DIF-ur-uhnt PEER-ee-uhdz uhv PEE-puhl"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "different views",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdɪfərənt vjuz",
+          "phonetic": "DIF-ur-uhnt VYOOZ"
+        },
+        "american": {
+          "ipa": "ˈdɪfərənt vjuz",
+          "phonetic": "DIF-ur-uhnt VYOOZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the hatred of borrowed words",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈheɪtrəd əv ˈbɑroʊd wɜrdz",
+          "phonetic": "thuh HAY-truhd uhv BAH-rohd WURDZ"
+        },
+        "american": {
+          "ipa": "ðə ˈheɪtrəd əv ˈbɑroʊd wɜrdz",
+          "phonetic": "thuh HAY-truhd uhv BAH-rohd WURDZ"
         }
       },
       "difficulty": "hard",
@@ -4461,6 +6573,54 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "great ideas",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɡreɪt aɪˈdiəz",
+          "phonetic": "GRAYT eye-DEE-uhz"
+        },
+        "american": {
+          "ipa": "ɡreɪt aɪˈdiəz",
+          "phonetic": "GRAYT eye-DEE-uhz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "depending on whom you ask",
+      "pronunciation": {
+        "british": {
+          "ipa": "dɪˈpɛndɪŋ ɑn hum ju æsk",
+          "phonetic": "dih-PEN-ding ahn HOOM yoo ASK"
+        },
+        "american": {
+          "ipa": "dɪˈpɛndɪŋ ɑn hum ju æsk",
+          "phonetic": "dih-PEN-ding ahn HOOM yoo ASK"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "features",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈfitʃərz",
+          "phonetic": "FEE-churz"
+        },
+        "american": {
+          "ipa": "ˈfitʃərz",
+          "phonetic": "FEE-churz"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "poorly designed buildings",
       "pronunciation": {
         "british": {
@@ -4749,6 +6909,102 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "negative emotions",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈnɛɡətɪv ɪˈmoʊʃənz",
+          "phonetic": "NEG-uh-tiv ih-MOH-shuhnz"
+        },
+        "american": {
+          "ipa": "ˈnɛɡətɪv ɪˈmoʊʃənz",
+          "phonetic": "NEG-uh-tiv ih-MOH-shuhnz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "fears",
+      "pronunciation": {
+        "british": {
+          "ipa": "fɪrz",
+          "phonetic": "FEERZ"
+        },
+        "american": {
+          "ipa": "fɪrz",
+          "phonetic": "FEERZ"
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "lighter emotions",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈlaɪtər ɪˈmoʊʃənz",
+          "phonetic": "LY-tur ih-MOH-shuhnz"
+        },
+        "american": {
+          "ipa": "ˈlaɪtər ɪˈmoʊʃənz",
+          "phonetic": "LY-tur ih-MOH-shuhnz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "being unable to be easily recalled",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈbiɪŋ ʌnˈeɪbəl tə bi ˈizəli rɪˈkɔld",
+          "phonetic": "BEE-ing un-AY-buhl tuh bee EE-zuh-lee rih-KAWLD"
+        },
+        "american": {
+          "ipa": "ˈbiɪŋ ʌnˈeɪbəl tə bi ˈizəli rɪˈkɔld",
+          "phonetic": "BEE-ing un-AY-buhl tuh bee EE-zuh-lee rih-KAWLD"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the less frequent happening",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə lɛs ˈfrikwənt ˈhæpənɪŋ",
+          "phonetic": "thuh LES FREE-kwuhnt HAP-uh-ning"
+        },
+        "american": {
+          "ipa": "ðə lɛs ˈfrikwənt ˈhæpənɪŋ",
+          "phonetic": "thuh LES FREE-kwuhnt HAP-uh-ning"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "strong and intense feelings",
+      "pronunciation": {
+        "british": {
+          "ipa": "strɔŋ ænd ɪnˈtɛns ˈfilɪŋz",
+          "phonetic": "STRAWNG and in-TENS FEE-lingz"
+        },
+        "american": {
+          "ipa": "strɔŋ ænd ɪnˈtɛns ˈfilɪŋz",
+          "phonetic": "STRAWNG and in-TENS FEE-lingz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "the lack of generation of much new water",
       "pronunciation": {
         "british": {
@@ -4873,6 +7129,54 @@
         }
       },
       "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "new water",
+      "pronunciation": {
+        "british": {
+          "ipa": "nu ˈwɔtər",
+          "phonetic": "NOO WAW-tur"
+        },
+        "american": {
+          "ipa": "nu ˈwɔtər",
+          "phonetic": "NOO WAW-tur"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "lots of different technologies",
+      "pronunciation": {
+        "british": {
+          "ipa": "lɑts əv ˈdɪfərənt tɛkˈnɑlədʒiz",
+          "phonetic": "LAHTS uhv DIF-ur-uhnt tek-NAH-luh-jeez"
+        },
+        "american": {
+          "ipa": "lɑts əv ˈdɪfərənt tɛkˈnɑlədʒiz",
+          "phonetic": "LAHTS uhv DIF-ur-uhnt tek-NAH-luh-jeez"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "home",
+      "pronunciation": {
+        "british": {
+          "ipa": "hoʊm",
+          "phonetic": "HOHM"
+        },
+        "american": {
+          "ipa": "hoʊm",
+          "phonetic": "HOHM"
+        }
+      },
+      "difficulty": "easy",
       "category": "pte-sst-complete",
       "source": "pte-sst-complete"
     },
@@ -5030,6 +7334,54 @@
         "american": {
           "ipa": "ˈɑbviəs weɪz tə əˈdrɛs ðə dip ˈrutəd ˌɪnɪˈkwɑləti",
           "phonetic": "AHB-vee-uhs WAYZ tuh uh-DRESS thuh DEEP ROO-tid in-ih-KWAH-luh-tee"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "sufficient educational capacity and support",
+      "pronunciation": {
+        "british": {
+          "ipa": "səˈfɪʃənt ˌɛdʒəˈkeɪʃənəl kəˈpæsəti ænd səˈpɔrt",
+          "phonetic": "suh-FISH-uhnt ej-uh-KAY-shuh-nuhl kuh-PAS-uh-tee and suh-PORT"
+        },
+        "american": {
+          "ipa": "səˈfɪʃənt ˌɛdʒəˈkeɪʃənəl kəˈpæsəti ænd səˈpɔrt",
+          "phonetic": "suh-FISH-uhnt ej-uh-KAY-shuh-nuhl kuh-PAS-uh-tee and suh-PORT"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the life chance",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə laɪf tʃæns",
+          "phonetic": "thuh LYF CHANS"
+        },
+        "american": {
+          "ipa": "ðə laɪf tʃæns",
+          "phonetic": "thuh LYF CHANS"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "five years of age",
+      "pronunciation": {
+        "british": {
+          "ipa": "faɪv jɪrz əv eɪdʒ",
+          "phonetic": "FYV YEERZ uhv AYJ"
+        },
+        "american": {
+          "ipa": "faɪv jɪrz əv eɪdʒ",
+          "phonetic": "FYV YEERZ uhv AYJ"
         }
       },
       "difficulty": "hard",
@@ -5289,6 +7641,54 @@
         }
       },
       "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the appreciation of organization studies",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði əˌpriʃiˈeɪʃən əv ˌɔrɡənəˈzeɪʃən ˈstʌdiz",
+          "phonetic": "thee uh-pree-shee-AY-shuhn uhv or-guh-nuh-ZAY-shuhn STUD-eez"
+        },
+        "american": {
+          "ipa": "ði əˌpriʃiˈeɪʃən əv ˌɔrɡənəˈzeɪʃən ˈstʌdiz",
+          "phonetic": "thee uh-pree-shee-AY-shuhn uhv or-guh-nuh-ZAY-shuhn STUD-eez"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "social science",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsoʊʃəl ˈsaɪəns",
+          "phonetic": "SOH-shuhl SY-uhns"
+        },
+        "american": {
+          "ipa": "ˈsoʊʃəl ˈsaɪəns",
+          "phonetic": "SOH-shuhl SY-uhns"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "history",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈhɪstəri",
+          "phonetic": "HIS-tuh-ree"
+        },
+        "american": {
+          "ipa": "ˈhɪstəri",
+          "phonetic": "HIS-tuh-ree"
+        }
+      },
+      "difficulty": "normal",
       "category": "pte-sst-complete",
       "source": "pte-sst-complete"
     },
@@ -5613,6 +8013,38 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "the different uses of the stock market before and after",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈdɪfərənt ˈjusəz əv ðə stɑk ˈmɑrkɪt bɪˈfɔr ænd ˈæftər",
+          "phonetic": "thuh DIF-ur-uhnt YOO-suhz uhv thuh STAHK MAR-kit bih-FOR and AF-tur"
+        },
+        "american": {
+          "ipa": "ðə ˈdɪfərənt ˈjusəz əv ðə stɑk ˈmɑrkɪt bɪˈfɔr ænd ˈæftər",
+          "phonetic": "thuh DIF-ur-uhnt YOO-suhz uhv thuh STAHK MAR-kit bih-FOR and AF-tur"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "modern companies",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈmɑdərn ˈkʌmpəniz",
+          "phonetic": "MAH-durn KUM-puh-neez"
+        },
+        "american": {
+          "ipa": "ˈmɑdərn ˈkʌmpəniz",
+          "phonetic": "MAH-durn KUM-puh-neez"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "what makes a luxury brand",
       "pronunciation": {
         "british": {
@@ -5702,6 +8134,38 @@
         "american": {
           "ipa": "ðə dɪˈpɛndəns ɑn hum ju tɔk tu",
           "phonetic": "thuh dih-PEN-duhns ahn HOOM yoo TAWK too"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "high cost",
+      "pronunciation": {
+        "british": {
+          "ipa": "haɪ kɑst",
+          "phonetic": "HY KAHST"
+        },
+        "american": {
+          "ipa": "haɪ kɑst",
+          "phonetic": "HY KAHST"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the real answer",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ril ˈænsər",
+          "phonetic": "thuh REEL AN-sur"
+        },
+        "american": {
+          "ipa": "ðə ril ˈænsər",
+          "phonetic": "thuh REEL AN-sur"
         }
       },
       "difficulty": "hard",
@@ -5901,6 +8365,118 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "leadership",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈlidərˌʃɪp",
+          "phonetic": "LEE-dur-ship"
+        },
+        "american": {
+          "ipa": "ˈlidərˌʃɪp",
+          "phonetic": "LEE-dur-ship"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "a spectrum",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˈspɛktrəm",
+          "phonetic": "uh SPEK-truhm"
+        },
+        "american": {
+          "ipa": "ə ˈspɛktrəm",
+          "phonetic": "uh SPEK-truhm"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "two forms",
+      "pronunciation": {
+        "british": {
+          "ipa": "tu fɔrmz",
+          "phonetic": "TOO FORMZ"
+        },
+        "american": {
+          "ipa": "tu fɔrmz",
+          "phonetic": "TOO FORMZ"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "being out in front",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈbiɪŋ aʊt ɪn frʌnt",
+          "phonetic": "BEE-ing OWT in FRUNT"
+        },
+        "american": {
+          "ipa": "ˈbiɪŋ aʊt ɪn frʌnt",
+          "phonetic": "BEE-ing OWT in FRUNT"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "being behind the scenes",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈbiɪŋ bɪˈhaɪnd ðə sinz",
+          "phonetic": "BEE-ing bih-HYND thuh SEENZ"
+        },
+        "american": {
+          "ipa": "ˈbiɪŋ bɪˈhaɪnd ðə sinz",
+          "phonetic": "BEE-ing bih-HYND thuh SEENZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the past",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə pæst",
+          "phonetic": "thuh PAST"
+        },
+        "american": {
+          "ipa": "ðə pæst",
+          "phonetic": "thuh PAST"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the present day",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈprɛzənt deɪ",
+          "phonetic": "thuh PREZ-uhnt DAY"
+        },
+        "american": {
+          "ipa": "ðə ˈprɛzənt deɪ",
+          "phonetic": "thuh PREZ-uhnt DAY"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "Children",
       "pronunciation": {
         "british": {
@@ -6061,6 +8637,22 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "their work with each other",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðɛr wɜrk wɪð itʃ ˈʌðər",
+          "phonetic": "thair WURK with EECH UH-thur"
+        },
+        "american": {
+          "ipa": "ðɛr wɜrk wɪð itʃ ˈʌðər",
+          "phonetic": "thair WURK with EECH UH-thur"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "advice on paper rejection and publishing",
       "pronunciation": {
         "british": {
@@ -6157,6 +8749,22 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "a better result",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˈbɛtər rɪˈzʌlt",
+          "phonetic": "uh BET-ur rih-ZULT"
+        },
+        "american": {
+          "ipa": "ə ˈbɛtər rɪˈzʌlt",
+          "phonetic": "uh BET-ur rih-ZULT"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "the genes of bees",
       "pronunciation": {
         "british": {
@@ -6166,6 +8774,150 @@
         "american": {
           "ipa": "ðə dʒinz əv biz",
           "phonetic": "thuh JEENZ uhv BEEZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "worker bees",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈwɜrkər biz",
+          "phonetic": "WUR-kur BEEZ"
+        },
+        "american": {
+          "ipa": "ˈwɜrkər biz",
+          "phonetic": "WUR-kur BEEZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "attacking intruders in the hive",
+      "pronunciation": {
+        "british": {
+          "ipa": "əˈtækɪŋ ɪnˈtrudərz ɪn ðə haɪv",
+          "phonetic": "uh-TAK-ing in-TROO-durz in thuh HYV"
+        },
+        "american": {
+          "ipa": "əˈtækɪŋ ɪnˈtrudərz ɪn ðə haɪv",
+          "phonetic": "uh-TAK-ing in-TROO-durz in thuh HYV"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "death",
+      "pronunciation": {
+        "british": {
+          "ipa": "dɛθ",
+          "phonetic": "DETH"
+        },
+        "american": {
+          "ipa": "dɛθ",
+          "phonetic": "DETH"
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the sacrifice of their lives",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈsækrəˌfaɪs əv ðɛr laɪvz",
+          "phonetic": "thuh SAK-ruh-fys uhv thair LYVZ"
+        },
+        "american": {
+          "ipa": "ðə ˈsækrəˌfaɪs əv ðɛr laɪvz",
+          "phonetic": "thuh SAK-ruh-fys uhv thair LYVZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the protection of the next generation",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə prəˈtɛkʃən əv ðə nɛkst ˌdʒɛnəˈreɪʃən",
+          "phonetic": "thuh pruh-TEK-shuhn uhv thuh NEKST jen-uh-RAY-shuhn"
+        },
+        "american": {
+          "ipa": "ðə prəˈtɛkʃən əv ðə nɛkst ˌdʒɛnəˈreɪʃən",
+          "phonetic": "thuh pruh-TEK-shuhn uhv thuh NEKST jen-uh-RAY-shuhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "Darwin",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdɑrwɪn",
+          "phonetic": "DAR-win"
+        },
+        "american": {
+          "ipa": "ˈdɑrwɪn",
+          "phonetic": "DAR-win"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "increased probability of the queen bee's survival",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪnˈkrist ˌprɑbəˈbɪləti əv ðə kwin biz sərˈvaɪvəl",
+          "phonetic": "in-KREEST prah-buh-BIL-uh-tee uhv thuh KWEEN BEEZ sur-VY-vuhl"
+        },
+        "american": {
+          "ipa": "ɪnˈkrist ˌprɑbəˈbɪləti əv ðə kwin biz sərˈvaɪvəl",
+          "phonetic": "in-KREEST prah-buh-BIL-uh-tee uhv thuh KWEEN BEEZ sur-VY-vuhl"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "reproduction",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌriprəˈdʌkʃən",
+          "phonetic": "ree-pruh-DUK-shuhn"
+        },
+        "american": {
+          "ipa": "ˌriprəˈdʌkʃən",
+          "phonetic": "ree-pruh-DUK-shuhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "preserving the copies of the bees' genes",
+      "pronunciation": {
+        "british": {
+          "ipa": "prɪˈzɜrvɪŋ ðə ˈkɑpiz əv ðə biz dʒinz",
+          "phonetic": "prih-ZUR-ving thuh KAH-peez uhv thuh BEEZ JEENZ"
+        },
+        "american": {
+          "ipa": "prɪˈzɜrvɪŋ ðə ˈkɑpiz əv ðə biz dʒinz",
+          "phonetic": "prih-ZUR-ving thuh KAH-peez uhv thuh BEEZ JEENZ"
         }
       },
       "difficulty": "hard",
@@ -6317,6 +9069,54 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "a sign of the development of the country",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə saɪn əv ðə dɪˈvɛləpmənt əv ðə ˈkʌntri",
+          "phonetic": "uh SYN uhv thuh dih-VEL-uhp-muhnt uhv thuh KUN-tree"
+        },
+        "american": {
+          "ipa": "ə saɪn əv ðə dɪˈvɛləpmənt əv ðə ˈkʌntri",
+          "phonetic": "uh SYN uhv thuh dih-VEL-uhp-muhnt uhv thuh KUN-tree"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "language processing",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈlæŋɡwɪdʒ ˈprɑsɛsɪŋ",
+          "phonetic": "LANG-gwij PRAH-ses-ing"
+        },
+        "american": {
+          "ipa": "ˈlæŋɡwɪdʒ ˈprɑsɛsɪŋ",
+          "phonetic": "LANG-gwij PRAH-ses-ing"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the increase in the unemployment rate",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði ˈɪnkris ɪn ði ˌʌnɪmˈplɔɪmənt reɪt",
+          "phonetic": "thee IN-krees in thee un-im-PLOY-muhnt RAYT"
+        },
+        "american": {
+          "ipa": "ði ˈɪnkris ɪn ði ˌʌnɪmˈplɔɪmənt reɪt",
+          "phonetic": "thee IN-krees in thee un-im-PLOY-muhnt RAYT"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "the historical objects in museums",
       "pronunciation": {
         "british": {
@@ -6438,6 +9238,38 @@
         "american": {
           "ipa": "ˌmæθəˈmætɪkəl ˈɑbdʒɛkts fɔr dʒɔɪ ænd ˈbjuti",
           "phonetic": "math-uh-MAT-ih-kuhl AHB-jekts for JOY and BYOO-tee"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the stones discovered in Scotland 5000 years ago",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə stoʊnz dɪˈskʌvərd ɪn ˈskɑtlənd faɪv ˈθaʊzənd jɪrz əˈɡoʊ",
+          "phonetic": "thuh STOHNZ dih-SKUV-urd in SKAHT-luhnd FYV THOW-zuhnd YEERZ uh-GOH"
+        },
+        "american": {
+          "ipa": "ðə stoʊnz dɪˈskʌvərd ɪn ˈskɑtlənd faɪv ˈθaʊzənd jɪrz əˈɡoʊ",
+          "phonetic": "thuh STOHNZ dih-SKUV-urd in SKAHT-luhnd FYV THOW-zuhnd YEERZ uh-GOH"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "making mathematical objects for joy and beauty",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈmeɪkɪŋ ˌmæθəˈmætɪkəl ˈɑbdʒɛkts fɔr dʒɔɪ ænd ˈbjuti",
+          "phonetic": "MAY-king math-uh-MAT-ih-kuhl AHB-jekts for JOY and BYOO-tee"
+        },
+        "american": {
+          "ipa": "ˈmeɪkɪŋ ˌmæθəˈmætɪkəl ˈɑbdʒɛkts fɔr dʒɔɪ ænd ˈbjuti",
+          "phonetic": "MAY-king math-uh-MAT-ih-kuhl AHB-jekts for JOY and BYOO-tee"
         }
       },
       "difficulty": "hard",
@@ -6733,6 +9565,118 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "the reader's attention",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈridərz əˈtɛnʃən",
+          "phonetic": "thuh REE-durz uh-TEN-shuhn"
+        },
+        "american": {
+          "ipa": "ðə ˈridərz əˈtɛnʃən",
+          "phonetic": "thuh REE-durz uh-TEN-shuhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the first paragraph",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə fɜrst ˈpɛrəˌɡræf",
+          "phonetic": "thuh FURST PAIR-uh-graf"
+        },
+        "american": {
+          "ipa": "ðə fɜrst ˈpɛrəˌɡræf",
+          "phonetic": "thuh FURST PAIR-uh-graf"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "four or five sentences in length",
+      "pronunciation": {
+        "british": {
+          "ipa": "fɔr ɔr faɪv ˈsɛntənsəz ɪn lɛŋkθ",
+          "phonetic": "FOR or FYV SEN-tuhn-suhz in LENGKTH"
+        },
+        "american": {
+          "ipa": "fɔr ɔr faɪv ˈsɛntənsəz ɪn lɛŋkθ",
+          "phonetic": "FOR or FYV SEN-tuhn-suhz in LENGKTH"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "emotional interests",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪˈmoʊʃənəl ˈɪntrəsts",
+          "phonetic": "ih-MOH-shuh-nuhl IN-truhsts"
+        },
+        "american": {
+          "ipa": "ɪˈmoʊʃənəl ˈɪntrəsts",
+          "phonetic": "ih-MOH-shuh-nuhl IN-truhsts"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "statistics and facts",
+      "pronunciation": {
+        "british": {
+          "ipa": "stəˈtɪstɪks ænd fækts",
+          "phonetic": "stuh-TIS-tiks and FAKTS"
+        },
+        "american": {
+          "ipa": "stəˈtɪstɪks ænd fækts",
+          "phonetic": "stuh-TIS-tiks and FAKTS"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "hypothetical or worst-case scenarios",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌhaɪpəˈθɛtɪkəl ɔr ˈwɜrstˌkeɪs səˈnɛrioʊz",
+          "phonetic": "hy-puh-THET-ih-kuhl or WURST-kays suh-NAIR-ee-ohz"
+        },
+        "american": {
+          "ipa": "ˌhaɪpəˈθɛtɪkəl ɔr ˈwɜrstˌkeɪs səˈnɛrioʊz",
+          "phonetic": "hy-puh-THET-ih-kuhl or WURST-kays suh-NAIR-ee-ohz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "strong wording",
+      "pronunciation": {
+        "british": {
+          "ipa": "strɔŋ ˈwɜrdɪŋ",
+          "phonetic": "STRAWNG WUR-ding"
+        },
+        "american": {
+          "ipa": "strɔŋ ˈwɜrdɪŋ",
+          "phonetic": "STRAWNG WUR-ding"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "modern poetry",
       "pronunciation": {
         "british": {
@@ -6893,6 +9837,38 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "an introduction",
+      "pronunciation": {
+        "british": {
+          "ipa": "æn ˌɪntrəˈdʌkʃən",
+          "phonetic": "an in-truh-DUK-shuhn"
+        },
+        "american": {
+          "ipa": "æn ˌɪntrəˈdʌkʃən",
+          "phonetic": "an in-truh-DUK-shuhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "poems",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈpoʊəmz",
+          "phonetic": "POH-uhmz"
+        },
+        "american": {
+          "ipa": "ˈpoʊəmz",
+          "phonetic": "POH-uhmz"
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "the reality of global climate change",
       "pronunciation": {
         "british": {
@@ -6982,6 +9958,22 @@
         "american": {
           "ipa": "ˈmeɪdʒər prɪˌsɪpɪˈteɪʃən ˈtʃeɪndʒəz",
           "phonetic": "MAY-jur prih-sip-uh-TAY-shuhn CHAYN-juhz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "climate scientists",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈklaɪmət ˈsaɪəntɪsts",
+          "phonetic": "KLY-muht SY-uhn-tists"
+        },
+        "american": {
+          "ipa": "ˈklaɪmət ˈsaɪəntɪsts",
+          "phonetic": "KLY-muht SY-uhn-tists"
         }
       },
       "difficulty": "hard",
@@ -7101,6 +10093,70 @@
       "source": "pte-sst-complete"
     },
     {
+      "english": "reasons",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈrizənz",
+          "phonetic": "REE-zuhnz"
+        },
+        "american": {
+          "ipa": "ˈrizənz",
+          "phonetic": "REE-zuhnz"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "short answers",
+      "pronunciation": {
+        "british": {
+          "ipa": "ʃɔrt ˈænsərz",
+          "phonetic": "SHORT AN-surz"
+        },
+        "american": {
+          "ipa": "ʃɔrt ˈænsərz",
+          "phonetic": "SHORT AN-surz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "important ideas",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪmˈpɔrtənt aɪˈdiəz",
+          "phonetic": "im-POR-tuhnt eye-DEE-uhz"
+        },
+        "american": {
+          "ipa": "ɪmˈpɔrtənt aɪˈdiəz",
+          "phonetic": "im-POR-tuhnt eye-DEE-uhz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the content",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈkɑntɛnt",
+          "phonetic": "thuh KAHN-tent"
+        },
+        "american": {
+          "ipa": "ðə ˈkɑntɛnt",
+          "phonetic": "thuh KAHN-tent"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
       "english": "two types of motivation",
       "pronunciation": {
         "british": {
@@ -7206,6 +10262,54 @@
         "american": {
           "ipa": "ɪnˈtɛns ˌmoʊtəˈveɪʃən",
           "phonetic": "in-TENS moh-tuh-VAY-shuhn"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "moving to positive things",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈmuvɪŋ tə ˈpɑzətɪv θɪŋz",
+          "phonetic": "MOO-ving tuh PAH-zuh-tiv THINGZ"
+        },
+        "american": {
+          "ipa": "ˈmuvɪŋ tə ˈpɑzətɪv θɪŋz",
+          "phonetic": "MOO-ving tuh PAH-zuh-tiv THINGZ"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "holidays",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈhɑləˌdeɪz",
+          "phonetic": "HAH-luh-dayz"
+        },
+        "american": {
+          "ipa": "ˈhɑləˌdeɪz",
+          "phonetic": "HAH-luh-dayz"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-sst-complete",
+      "source": "pte-sst-complete"
+    },
+    {
+      "english": "the purpose",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈpɜrpəs",
+          "phonetic": "thuh PUR-puhs"
+        },
+        "american": {
+          "ipa": "ðə ˈpɜrpəs",
+          "phonetic": "thuh PUR-puhs"
         }
       },
       "difficulty": "hard",

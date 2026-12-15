@@ -2,7 +2,7 @@
 
 **Category**: PTE SST Complete
 **Difficulty**: Intermediate
-**Total**: 474 terms and phrases from 58 SST topics (matches PTE weekly prediction 2026.12.10–12.16; topics not in it are commented out)
+**Total**: 671 terms and phrases from 58 SST topics (matches PTE weekly prediction 2026.12.10–12.16; topics not in it are commented out)
 
 ---
 
@@ -36,6 +36,9 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 17. a prohormone | /ə proʊˈhɔrˌmoʊn/ — sounds like **uh proh-HOR-mohn**
 18. migration away from equatorial regions | /maɪˈɡreɪʃən əˈweɪ frʌm ˌikwəˈtɔriəl ˈridʒənz/ — sounds like **my-GRAY-shuhn uh-WAY fruhm ee-kwuh-TOR-ee-uhl REE-juhnz**
 19. sufficient skin exposure to sunlight | /səˈfɪʃənt skɪn ɪkˈspoʊʒər tə ˈsʌnˌlaɪt/ — sounds like **suh-FISH-uhnt SKIN ik-SPOH-zhur tuh SUN-lyt**
+594. adequate sunshine | /ˈædəkwət ˈsʌnˌʃaɪn/ — sounds like **AD-uh-kwuht SUN-shyn**
+595. dietary need | /ˈdaɪəˌtɛri nid/ — sounds like **DY-uh-tair-ee NEED**
+596. winter | /ˈwɪntər/ — sounds like **WIN-tur**
 
 ## Topic 67: University Competition 高校竞争
 
@@ -72,6 +75,11 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 35. a new era | /ə nu ˈɪrə/ — sounds like **uh NOO EER-uh**
 36. the global post-industrial economy | /ðə ˈɡloʊbəl poʊst ɪnˈdʌstriəl ɪˈkɑnəmi/ — sounds like **thuh GLOH-buhl POHST in-DUS-tree-uhl ih-KAH-nuh-mee**
 37. nations' economy | /ˈneɪʃənz ɪˈkɑnəmi/ — sounds like **NAY-shuhnz ih-KAH-nuh-mee**
+597. more international communications | /mɔr ˌɪntərˈnæʃənəl kəˌmjunəˈkeɪʃənz/ — sounds like **MOR in-ter-NASH-uh-nuhl kuh-myoo-nuh-KAY-shuhnz**
+598. consuming countries | /kənˈsumɪŋ ˈkʌntriz/ — sounds like **kuhn-SOO-ming KUN-treez**
+599. producing countries | /prəˈdusɪŋ ˈkʌntriz/ — sounds like **pruh-DOO-sing KUN-treez**
+600. depending on each other | /dɪˈpɛndɪŋ ɑn itʃ ˈʌðər/ — sounds like **dih-PEN-ding ahn EECH UH-thur**
+601. the post-industrial economy | /ðə ˌpoʊstɪnˈdʌstriəl ɪˈkɑnəmi/ — sounds like **thuh pohst-in-DUS-tree-uhl ih-KAH-nuh-mee**
 
 ## Topic 5: Einstein 爱因斯坦
 
@@ -84,6 +92,14 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 44. the honor of discovering this theory | /ði ˈɑnər əv dɪˈskʌvərɪŋ ðɪs ˈθɪri/ — sounds like **thee AH-nur uhv dih-SKUV-ur-ing this THEE-ree**
 45. Edwin Hubble | /ˈɛdwɪn ˈhʌbəl/ — sounds like **ED-win HUB-uhl**
 46. an astronomer | /æn əˈstrɑnəmər/ — sounds like **an uh-STRAH-nuh-mur**
+602. astronomers | /əˈstrɑnəmərz/ — sounds like **uh-STRAH-nuh-murz**
+603. a floor | /ə flɔr/ — sounds like **uh FLOR**
+604. being fixed and unchangeable | /ˈbiɪŋ fɪkst ænd ʌnˈtʃeɪndʒəbəl/ — sounds like **BEE-ing FIKST and un-CHAYN-juh-buhl**
+605. the 20th century | /ðə ˈtwɛntiəθ ˈsɛntʃəri/ — sounds like **thuh TWEN-tee-uhth SEN-chuh-ree**
+606. Einstein's work | /ˈaɪnˌstaɪnz wɜrk/ — sounds like **YN-styns WURK**
+607. space | /speɪs/ — sounds like **SPAYS**
+608. a prediction | /ə prɪˈdɪkʃən/ — sounds like **uh prih-DIK-shuhn**
+609. making the discovery | /ˈmeɪkɪŋ ðə dɪˈskʌvəri/ — sounds like **MAY-king thuh dih-SKUV-uh-ree**
 
 ## Topic 6: The Definition of Risk 定义风险
 
@@ -94,6 +110,7 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 51. the consequences of some kinds of danger | /ðə ˈkɑnsəˌkwɛnsəz əv sʌm kaɪndz əv ˈdeɪndʒər/ — sounds like **thuh KAHN-suh-kwen-suhz uhv SUM KYNDZ uhv DAYN-jur**
 52. being free from harm | /ˈbiɪŋ fri frʌm hɑrm/ — sounds like **BEE-ing FREE fruhm HARM**
 53. a simple notion | /ə ˈsɪmpəl ˈnoʊʃən/ — sounds like **uh SIM-puhl NOH-shuhn**
+610. dictionaries | /ˈdɪkʃəˌnɛriz/ — sounds like **DIK-shuh-nair-eez**
 
 ## Topic 7: Wildlife as Food and Income 野生动物作为食物与经济来源
 
@@ -107,6 +124,9 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 61. the management of fish resources | /ðə ˈmænədʒmənt əv fɪʃ rɪˈsɔrsəz/ — sounds like **thuh MAN-ij-muhnt uhv FISH rih-SOR-suhz**
 62. wildlife tourism | /ˈwaɪldˌlaɪf ˈtʊrˌɪzəm/ — sounds like **WYLD-lyf TUR-iz-uhm**
 63. the top source of income | /ðə tɑp sɔrs əv ˈɪnˌkʌm/ — sounds like **thuh TAHP SORS uhv IN-kum**
+611. humans | /ˈhjumənz/ — sounds like **HYOO-muhnz**
+612. fish | /fɪʃ/ — sounds like **FISH**
+613. health | /hɛlθ/ — sounds like **HELTH**
 
 ## Topic 8: Big Bang Theory 宇宙大爆炸
 
@@ -120,6 +140,10 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 71. the universe being older than the oldest star | /ðə ˈjunəˌvɜrs ˈbiɪŋ ˈoʊldər ðæn ði ˈoʊldəst stɑr/ — sounds like **thuh YOO-nuh-vurs BEE-ing OHL-dur than thee OHL-duhst STAR**
 72. how the universe began | /haʊ ðə ˈjunəˌvɜrs bɪˈɡæn/ — sounds like **HOW thuh YOO-nuh-vurs bih-GAN**
 73. what will happen in the future | /wʌt wɪl ˈhæpən ɪn ðə ˈfjutʃər/ — sounds like **WUHT wil HAP-uhn in thuh FYOO-chur**
+614. scientists | /ˈsaɪəntɪsts/ — sounds like **SY-uhn-tists**
+615. 10 to 20 billion years | /tɛn tə ˈtwɛnti ˈbɪljən jɪrz/ — sounds like **TEN tuh TWEN-tee BIL-yuhn YEERZ**
+616. 13.8 billion years ago | /ˌθɜrˈtin pɔɪnt eɪt ˈbɪljən jɪrz əˈɡoʊ/ — sounds like **thur-TEEN POYNT AYT BIL-yuhn YEERZ uh-GOH**
+617. how the stars work | /haʊ ðə stɑrz wɜrk/ — sounds like **HOW thuh STARZ WURK**
 
 ## Topic 9: Obese Women 女性体脂实验
 
@@ -133,6 +157,9 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 81. weight loss | /weɪt lɔs/ — sounds like **WAYT LAWS**
 82. staying the same | /ˈsteɪɪŋ ðə seɪm/ — sounds like **STAY-ing thuh SAYM**
 83. weight gain | /weɪt ɡeɪn/ — sounds like **WAYT GAYN**
+618. six months | /sɪks mʌnθs/ — sounds like **SIKS MUNTHS**
+619. two explanations | /tu ˌɛkspləˈneɪʃənz/ — sounds like **TOO ek-spluh-NAY-shuhnz**
+620. cheating on the diet | /ˈtʃitɪŋ ɑn ðə ˈdaɪət/ — sounds like **CHEE-ting ahn thuh DY-uht**
 
 ## Topic 10: The Decline of Bees 蜜蜂数量减少
 
@@ -144,6 +171,11 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 89. fixing the recognized problems | /ˈfɪksɪŋ ðə ˈrɛkəɡˌnaɪzd ˈprɑbləmz/ — sounds like **FIK-sing thuh REK-uhg-nyzd PRAH-bluhmz**
 90. awareness of the problem | /əˈwɛrnəs əv ðə ˈprɑbləm/ — sounds like **uh-WAIR-nuhs uhv thuh PRAH-bluhm**
 91. being supported by good, strong scientific evidence | /ˈbiɪŋ səˈpɔrtəd baɪ ɡʊd strɔŋ ˌsaɪənˈtɪfɪk ˈɛvədəns/ — sounds like **BEE-ing suh-POR-tuhd by GOOD STRAWNG sy-uhn-TIF-ik EV-uh-duhns**
+621. strong scientific evidence | /strɔŋ ˌsaɪənˈtɪfɪk ˈɛvədəns/ — sounds like **STRAWNG sy-uhn-TIF-ik EV-uh-duhns**
+622. drivers | /ˈdraɪvərz/ — sounds like **DRY-vurz**
+623. the effects of pollinator loss | /ði ɪˈfɛkts əv ˈpɑləˌneɪtər lɔs/ — sounds like **thee ih-FEKTS uhv PAH-luh-nay-tur LAWS**
+624. the positive side | /ðə ˈpɑzətɪv saɪd/ — sounds like **thuh PAH-zuh-tiv SYD**
+625. taking action | /ˈteɪkɪŋ ˈækʃən/ — sounds like **TAY-king AK-shuhn**
 
 ## Topic 11: Smart Consumers and Brand 品牌与顾客需求
 
@@ -153,6 +185,11 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 95. the Second Moment of Truth | /ðə ˈsɛkənd ˈmoʊmənt əv truθ/ — sounds like **thuh SEK-uhnd MOH-muhnt uhv TROOTH**
 96. fundamental engineering contradictions | /ˌfʌndəˈmɛntəl ˌɛndʒəˈnɪrɪŋ ˌkɑntrəˈdɪkʃənz/ — sounds like **fun-duh-MEN-tuhl en-juh-NEER-ing kahn-truh-DIK-shuhnz**
 97. strong and soft products | /strɔŋ ænd sɔft ˈprɑdəkts/ — sounds like **STRAWNG and SAWFT PRAH-dukts**
+626. an essential thing | /æn ɪˈsɛnʃəl θɪŋ/ — sounds like **an ih-SEN-shuhl THING**
+627. making decisions | /ˈmeɪkɪŋ dɪˈsɪʒənz/ — sounds like **MAY-king dih-SIZH-uhnz**
+628. the product | /ðə ˈprɑdəkt/ — sounds like **thuh PRAH-dukt**
+629. great quality | /ɡreɪt ˈkwɑləti/ — sounds like **GRAYT KWAH-luh-tee**
+630. light and strong products | /laɪt ænd strɔŋ ˈprɑdəkts/ — sounds like **LYT and STRAWNG PRAH-dukts**
 
 ## Topic 12: Misuse of Drugs 用药不当的危害
 
@@ -167,6 +204,11 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 106. prevention | /prɪˈvɛnʃən/ — sounds like **prih-VEN-shuhn**
 107. physicians | /fəˈzɪʃənz/ — sounds like **fuh-ZISH-uhnz**
 108. completing the full course | /kəmˈplitɪŋ ðə fʊl kɔrs/ — sounds like **kuhm-PLEE-ting thuh FOOL KORS**
+631. the leftover drugs | /ðə ˈlɛftˌoʊvər drʌɡz/ — sounds like **thuh LEFT-oh-vur DRUGZ**
+632. being accidentally ingested by children | /ˈbiɪŋ ˌæksəˈdɛntəli ɪnˈdʒɛstəd baɪ ˈtʃɪldrən/ — sounds like **BEE-ing ak-suh-DEN-tuh-lee in-JES-tuhd by CHIL-druhn**
+633. patients | /ˈpeɪʃənts/ — sounds like **PAY-shuhnts**
+634. wrong reasons | /rɔŋ ˈrizənz/ — sounds like **RAWNG REE-zuhnz**
+635. taking the full course of the drugs | /ˈteɪkɪŋ ðə fʊl kɔrs əv ðə drʌɡz/ — sounds like **TAY-king thuh FOOL KORS uhv thuh DRUGZ**
 
 ## Topic 13: Genes Affect Human Behaviors 基因影响人类行为
 
@@ -181,6 +223,8 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 117. biology | /baɪˈɑlədʒi/ — sounds like **by-AH-luh-jee**
 118. psychology | /saɪˈkɑlədʒi/ — sounds like **sy-KAH-luh-jee**
 119. neuroscience | /ˌnʊroʊˈsaɪəns/ — sounds like **noor-oh-SY-uhns**
+636. the study of mapping of genes | /ðə ˈstʌdi əv ˈmæpɪŋ əv dʒinz/ — sounds like **thuh STUD-ee uhv MAP-ing uhv JEENZ**
+637. a genetic responsibility | /ə dʒəˈnɛtɪk rɪˌspɑnsəˈbɪləti/ — sounds like **uh juh-NET-ik rih-spahn-suh-BIL-uh-tee**
 
 ## Topic 14: Market Economy 市场经济
 
@@ -193,6 +237,10 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 126. legislation about working conditions | /ˌlɛdʒəsˈleɪʃən əˈbaʊt ˈwɜrkɪŋ kənˈdɪʃənz/ — sounds like **lej-uhs-LAY-shuhn uh-BOWT WUR-king kuhn-DISH-uhnz**
 127. reversing some damage | /rɪˈvɜrsɪŋ sʌm ˈdæmədʒ/ — sounds like **rih-VUR-sing sum DAM-ij**
 128. widespread sharing | /ˈwaɪdˌsprɛd ˈʃɛrɪŋ/ — sounds like **WYD-SPRED SHAIR-ing**
+638. the working classes | /ðə ˈwɜrkɪŋ ˈklæsəz/ — sounds like **thuh WUR-king KLAS-uhz**
+639. the living standards | /ðə ˈlɪvɪŋ ˈstændərdz/ — sounds like **thuh LIV-ing STAN-durdz**
+640. legislation about working conditions and better environmental conditions | /ˌlɛdʒəsˈleɪʃən əˈbaʊt ˈwɜrkɪŋ kənˈdɪʃənz ænd ˈbɛtər ɪnˌvaɪrənˈmɛntəl kənˈdɪʃənz/ — sounds like **lej-uhs-LAY-shuhn uh-BOWT WUR-king kuhn-DISH-uhnz and BET-ur in-vy-ruhn-MEN-tuhl kuhn-DISH-uhnz**
+641. the benefits | /ðə ˈbɛnəfɪts/ — sounds like **thuh BEN-uh-fits**
 
 <!-- ## Topic 15: Face Recognition 面部识别 -->
 
@@ -210,6 +258,15 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 
 138. the therapeutic environment | /ðə ˌθɛrəˈpjutɪk ɪnˈvaɪrənmənt/ — sounds like **thuh thair-uh-PYOO-tik in-VY-ruhn-muhnt**
 139. positive impacts on patients' recovery | /ˈpɑzətɪv ˈɪmpækts ɑn ˈpeɪʃənts rɪˈkʌvəri/ — sounds like **PAH-zuh-tiv IM-pakts ahn PAY-shuhnts rih-KUV-uh-ree**
+642. fresh air | /frɛʃ ɛr/ — sounds like **FRESH AIR**
+643. daylight | /ˈdeɪˌlaɪt/ — sounds like **DAY-lyt**
+644. the same positive impacts | /ðə seɪm ˈpɑzətɪv ˈɪmpækts/ — sounds like **thuh SAYM PAH-zuh-tiv IM-pakts**
+645. architecture | /ˈɑrkəˌtɛktʃər/ — sounds like **AR-kuh-tek-chur**
+646. viewing hospital yards | /ˈvjuɪŋ ˈhɑˌspɪtəl jɑrdz/ — sounds like **VYOO-ing HAH-spih-tuhl YARDZ**
+647. a good rest and sleep | /ə ɡʊd rɛst ænd slip/ — sounds like **uh GOOD REST and SLEEP**
+648. releasing stress and pain | /rɪˈlisɪŋ strɛs ænd peɪn/ — sounds like **rih-LEE-sing STRES and PAYN**
+649. nurses in hospitals | /ˈnɜrsəz ɪn ˈhɑˌspɪtəlz/ — sounds like **NUR-suhz in HAH-spih-tuhlz**
+650. the designed hospital environment | /ðə dɪˈzaɪnd ˈhɑˌspɪtəl ɪnˈvaɪrənmənt/ — sounds like **thuh dih-ZYND HAH-spih-tuhl in-VY-ruhn-muhnt**
 
 ## Topic 17: Babies Just Want to Be Smiled at 婴儿喜欢笑容
 
@@ -219,6 +276,8 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 143. not spontaneous smiles | /nɑt spɑnˈteɪniəs smaɪlz/ — sounds like **NAHT spahn-TAY-nee-uhs SMYLZ**
 144. a manner of sophisticated timing | /ə ˈmænər əv səˈfɪstɪˌkeɪtəd ˈtaɪmɪŋ/ — sounds like **uh MAN-ur uhv suh-FIS-tih-kay-tuhd TY-ming**
 145. wanting to be smiled at | /ˈwɑntɪŋ tə bi smaɪld æt/ — sounds like **WAHN-ting tuh bee SMYLD at**
+651. non-spontaneous smiles | /ˌnɑnspɑnˈteɪniəs smaɪlz/ — sounds like **nahn-spahn-TAY-nee-uhs SMYLZ**
+652. researchers | /riˈsɜrtʃərz/ — sounds like **ree-SUR-churz**
 
 ## Topic 18: Newspaper Industry 新闻业下滑
 
@@ -230,6 +289,13 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 151. the breakeven point | /ðə ˌbreɪkˈivən pɔɪnt/ — sounds like **thuh brayk-EE-vuhn POYNT**
 152. the decreasing number of advertising and buyers | /ðə dɪˈkrisɪŋ ˈnʌmbər əv ˈædvərˌtaɪzɪŋ ænd ˈbaɪərz/ — sounds like **thuh dih-KREE-sing NUM-bur uhv AD-vur-ty-zing and BY-urz**
 153. being online only | /ˈbiɪŋ ˈɔnˌlaɪn ˈoʊnli/ — sounds like **BEE-ing AWN-lyn OHN-lee**
+653. the crumbling economic models of newspapers | /ðə ˈkrʌmbəlɪŋ ˌɛkəˈnɑmɪk ˈmɑdəlz əv ˈnuzˌpeɪpərz/ — sounds like **thuh KRUM-buh-ling ek-uh-NAH-mik MAH-duhlz uhv NOOZ-pay-purz**
+654. the shrinking newspaper industry | /ðə ˈʃrɪŋkɪŋ ˈnuzˌpeɪpər ˈɪndəstri/ — sounds like **thuh SHRING-king NOOZ-pay-pur IN-duh-stree**
+655. newspaper publishers | /ˈnuzˌpeɪpər ˈpʌblɪʃərz/ — sounds like **NOOZ-pay-pur PUB-lih-shurz**
+656. cash flow in the red | /kæʃ floʊ ɪn ðə rɛd/ — sounds like **KASH FLOH in thuh RED**
+657. the decline in advertising and the number of buyers | /ðə dɪˈklaɪn ɪn ˈædvərˌtaɪzɪŋ ænd ðə ˈnʌmbər əv ˈbaɪərz/ — sounds like **thuh dih-KLYN in AD-vur-ty-zing and thuh NUM-bur uhv BY-urz**
+658. online-only newspaper | /ˌɑnˈlaɪn ˈoʊnli ˈnuzˌpeɪpər/ — sounds like **ahn-LYN OHN-lee NOOZ-pay-pur**
+659. dropping staff numbers | /ˈdrɑpɪŋ stæf ˈnʌmbərz/ — sounds like **DRAH-ping STAF NUM-burz**
 
 ## Topic 19: Automated Vehicles 自动化汽车
 
@@ -241,6 +307,11 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 159. conditional automation | /kənˈdɪʃənəl ˌɔtəˈmeɪʃən/ — sounds like **kuhn-DISH-uh-nuhl aw-tuh-MAY-shuhn**
 160. intervening under circumstances | /ˌɪntərˈvinɪŋ ˈʌndər ˈsɜrkəmˌstænsəz/ — sounds like **in-tur-VEE-ning UN-dur SUR-kuhm-stan-suhz**
 161. more acceptable technology to most of the public | /mɔr əkˈsɛptəbəl tɛkˈnɑlədʒi tə moʊst əv ðə ˈpʌblɪk/ — sounds like **MOR ak-SEP-tuh-buhl tek-NAH-luh-jee tuh MOHST uhv thuh PUB-lik**
+660. safety | /ˈseɪfti/ — sounds like **SAYF-tee**
+661. the American Traffic Safety Regulations | /ði əˈmɛrəkən ˈtræfɪk ˈseɪfti ˌrɛɡjəˈleɪʃənz/ — sounds like **thee uh-MAIR-uh-kuhn TRAF-ik SAYF-tee reg-yuh-LAY-shuhnz**
+662. level four | /ˈlɛvəl fɔr/ — sounds like **LEV-uhl FOR**
+663. level three | /ˈlɛvəl θri/ — sounds like **LEV-uhl THREE**
+664. drivers | /ˈdraɪvərz/ — sounds like **DRY-vurz**
 
 ## Topic 20: Chimpanzees 拯救大猩猩
 
@@ -257,6 +328,8 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 172. cognitive capacities | /ˈkɑɡnətɪv kəˈpæsətiz/ — sounds like **KAH-gnuh-tiv kuh-PAS-uh-teez**
 173. not approving the appeal | /nɑt əˈpruvɪŋ ði əˈpil/ — sounds like **NAHT uh-PROO-ving thee uh-PEEL**
 174. cognitive skills | /ˈkɑɡnətɪv skɪlz/ — sounds like **KAH-gnuh-tiv SKILZ**
+665. legal rights for animals | /ˈliɡəl raɪts fɔr ˈænɪməlz/ — sounds like **LEE-guhl RYTS for AN-uh-muhlz**
+666. not being human | /nɑt ˈbiɪŋ ˈhjumən/ — sounds like **NAHT BEE-ing HYOO-muhn**
 
 <!-- ## Topic 21: The Separation of Powers 三权分立 -->
 
@@ -284,6 +357,19 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 193. the availability of energy | /ði əˌveɪləˈbɪləti əv ˈɛnərdʒi/ — sounds like **thee uh-vay-luh-BIL-uh-tee uhv EN-ur-jee**
 194. threatening situations | /ˈθrɛtənɪŋ ˌsɪtʃuˈeɪʃənz/ — sounds like **THREH-tuh-ning sich-oo-AY-shuhnz**
 195. coping with stress | /ˈkoʊpɪŋ wɪð strɛs/ — sounds like **KOH-ping with STRES**
+667. the role of emotions | /ðə roʊl əv ɪˈmoʊʃənz/ — sounds like **thuh ROHL uhv ih-MOH-shuhnz**
+668. basic emotions | /ˈbeɪsɪk ɪˈmoʊʃənz/ — sounds like **BAY-sik ih-MOH-shuhnz**
+669. self-preservation and safety | /ˌsɛlfˌprɛzərˈveɪʃən ænd ˈseɪfti/ — sounds like **self-prez-ur-VAY-shuhn and SAYF-tee**
+670. signals | /ˈsɪɡnəlz/ — sounds like **SIG-nuhlz**
+671. primitive and reactive parts of the brain | /ˈprɪmətɪv ænd riˈæktɪv pɑrts əv ðə breɪn/ — sounds like **PRIM-uh-tiv and ree-AK-tiv PARTS uhv thuh BRAYN**
+672. instinctive responses | /ɪnˈstɪŋktɪv rɪˈspɑnsəz/ — sounds like **in-STINGK-tiv rih-SPAHN-suhz**
+673. communicating with our body | /kəˈmjunəˌkeɪtɪŋ wɪð aʊər ˈbɑdi/ — sounds like **kuh-MYOO-nuh-kay-ting with OW-ur BAH-dee**
+674. a normal physiological response | /ə ˈnɔrməl ˌfɪziəˈlɑdʒɪkəl rɪˈspɑns/ — sounds like **uh NOR-muhl fiz-ee-uh-LAH-jih-kuhl rih-SPAHNS**
+675. fear | /fɪr/ — sounds like **FEER**
+676. anxiety | /æŋˈzaɪəti/ — sounds like **ang-ZY-uh-tee**
+677. appropriate actions | /əˈproʊpriət ˈækʃənz/ — sounds like **uh-PROH-pree-uht AK-shuhnz**
+678. running away | /ˈrʌnɪŋ əˈweɪ/ — sounds like **RUN-ing uh-WAY**
+679. a fight | /ə faɪt/ — sounds like **uh FYT**
 
 <!-- ## Topic 23: Need 需要和需求 -->
 
@@ -306,16 +392,37 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 209. the erosion of traditional culture and conventional ways of doing things | /ði ɪˈroʊʒən əv trəˈdɪʃənəl ˈkʌltʃər ænd kənˈvɛnʃənəl weɪz əv ˈduɪŋ θɪŋz/ — sounds like **thee ih-ROH-zhuhn uhv truh-DISH-uh-nuhl KUL-chur and kuhn-VEN-shuh-nuhl WAYZ uhv DOO-ing THINGZ**
 210. rejecting their own culture | /rɪˈdʒɛktɪŋ ðɛr oʊn ˈkʌltʃər/ — sounds like **rih-JEK-ting thair OHN KUL-chur**
 211. imitating the Hollywood models | /ˈɪməˌteɪtɪŋ ðə ˈhɑliˌwʊd ˈmɑdəlz/ — sounds like **IM-uh-tay-ting thuh HAH-lee-wood MAH-duhlz**
+680. distance | /ˈdɪstəns/ — sounds like **DIS-tuhns**
+681. speed | /spid/ — sounds like **SPEED**
+682. young people | /jʌŋ ˈpipəl/ — sounds like **YUNG PEE-puhl**
 
 ## Topic 25: What happened to Journalism 网络影响传媒
 
 212. the rise of the Internet | /ðə raɪz əv ði ˈɪntərˌnɛt/ — sounds like **thuh RYZ uhv thee IN-tur-net**
 213. a great impact on journalism | /ə ɡreɪt ˈɪmpækt ɑn ˈdʒɜrnəˌlɪzəm/ — sounds like **uh GRAYT IM-pakt ahn JUR-nuh-liz-uhm**
+683. production | /prəˈdʌkʃən/ — sounds like **pruh-DUK-shuhn**
+684. consumption | /kənˈsʌmpʃən/ — sounds like **kuhn-SUMP-shuhn**
+685. the change in journalism | /ðə tʃeɪndʒ ɪn ˈdʒɜrnəˌlɪzəm/ — sounds like **thuh CHAYNJ in JUR-nuh-liz-uhm**
+686. improving the speed of news spreading | /ɪmˈpruvɪŋ ðə spid əv nuz ˈsprɛdɪŋ/ — sounds like **im-PROO-ving thuh SPEED uhv NOOZ SPRED-ing**
+687. gaining information in various ways | /ˈɡeɪnɪŋ ˌɪnfərˈmeɪʃən ɪn ˈvɛriəs weɪz/ — sounds like **GAY-ning in-fur-MAY-shuhn in VAIR-ee-uhs WAYZ**
+688. a small piece of ordinary video | /ə smɔl pis əv ˈɔrdəˌnɛri ˈvɪdioʊ/ — sounds like **uh SMAWL PEES uhv OR-duh-nair-ee VID-ee-oh**
+689. a new type of journalism | /ə nu taɪp əv ˈdʒɜrnəˌlɪzəm/ — sounds like **uh NOO TYP uhv JUR-nuh-liz-uhm**
 
 ## Topic 26: Cultural Diversity in Australia 澳大利亚多元文化
 
 214. Australia | /ɔˈstreɪljə/ — sounds like **aw-STRAYL-yuh**
 215. cultural diversity | /ˈkʌltʃərəl dɪˈvɜrsəti/ — sounds like **KUL-chur-uhl dih-VUR-suh-tee**
+690. a multicultural country | /ə ˌmʌltiˈkʌltʃərəl ˈkʌntri/ — sounds like **uh mul-tee-KUL-chur-uhl KUN-tree**
+691. immigrants | /ˈɪməɡrənts/ — sounds like **IM-uh-gruhnts**
+692. the world's oldest continuous cultures | /ðə wɜrldz ˈoʊldəst kənˈtɪnjuəs ˈkʌltʃərz/ — sounds like **thuh WURLDZ OHL-duhst kuhn-TIN-yoo-uhs KUL-churz**
+693. a significant feature of Australian society | /ə sɪɡˈnɪfɪkənt ˈfitʃər əv ɔˈstreɪljən səˈsaɪəti/ — sounds like **uh sig-NIF-ih-kuhnt FEE-chur uhv aw-STRAYL-yuhn suh-SY-uh-tee**
+694. productivity | /ˌproʊdəkˈtɪvəti/ — sounds like **proh-duhk-TIV-uh-tee**
+695. economic performance | /ˌɛkəˈnɑmɪk pərˈfɔrməns/ — sounds like **ek-uh-NAH-mik pur-FOR-muhns**
+696. labor force | /ˈleɪbər fɔrs/ — sounds like **LAY-bur FORS**
+697. statistics | /stəˈtɪstɪks/ — sounds like **stuh-TIS-tiks**
+698. half of Australians | /hæf əv ɔˈstreɪljənz/ — sounds like **HAF uhv aw-STRAYL-yuhnz**
+699. overseas birth | /ˌoʊvərˈsiz bɜrθ/ — sounds like **oh-vur-SEEZ BURTH**
+700. a foreign-born parent | /ə ˈfɔrənˌbɔrn ˈpɛrənt/ — sounds like **uh FOR-uhn-born PAIR-uhnt**
 
 ## Topic 27: Manager 经理应该自我提升
 
@@ -326,6 +433,11 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 220. a professor of management | /ə prəˈfɛsər əv ˈmænədʒmənt/ — sounds like **uh pruh-FES-ur uhv MAN-ij-muhnt**
 221. broad perspectives | /brɔd pərˈspɛktɪvz/ — sounds like **BRAWD pur-SPEK-tivz**
 222. a highlighted point | /ə ˈhaɪˌlaɪtəd pɔɪnt/ — sounds like **uh HY-ly-tid POYNT**
+701. going back to university | /ˈɡoʊɪŋ bæk tə ˌjunəˈvɜrsəti/ — sounds like **GOH-ing BAK tuh yoo-nuh-VUR-suh-tee**
+702. someone who knows their organization better | /ˈsʌmˌwʌn hu noʊz ðɛr ˌɔrɡənəˈzeɪʃən ˈbɛtər/ — sounds like **SUM-wun HOO NOHZ thair or-guh-nuh-ZAY-shuhn BET-ur**
+703. experience | /ɪkˈspɪriəns/ — sounds like **ik-SPEER-ee-uhns**
+704. management knowledge | /ˈmænədʒmənt ˈnɑlɪdʒ/ — sounds like **MAN-ij-muhnt NAH-lij**
+705. learning management | /ˈlɜrnɪŋ ˈmænədʒmənt/ — sounds like **LUR-ning MAN-ij-muhnt**
 
 ## Topic 28: Credit Card Experiment 信用卡实验
 
@@ -336,6 +448,10 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 227. the benefits | /ðə ˈbɛnəfɪts/ — sounds like **thuh BEN-uh-fits**
 228. a potential loss | /ə pəˈtɛnʃəl lɔs/ — sounds like **uh puh-TEN-shuhl LAWS**
 229. a motivation | /ə ˌmoʊtəˈveɪʃən/ — sounds like **uh moh-tuh-VAY-shuhn**
+706. using the cards | /ˈjuzɪŋ ðə kɑrdz/ — sounds like **YOO-zing thuh KARDZ**
+707. gaining benefits | /ˈɡeɪnɪŋ ˈbɛnəfɪts/ — sounds like **GAY-ning BEN-uh-fits**
+708. the other group | /ði ˈʌðər ɡrup/ — sounds like **thee UH-thur GROOP**
+709. the benefit | /ðə ˈbɛnəfɪt/ — sounds like **thuh BEN-uh-fit**
 
 ## Topic 29: The History of Software软件发展史
 
@@ -350,6 +466,8 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 238. Moore's Law | /mɔrz lɔ/ — sounds like **MORZ LAW**
 239. a stampede | /ə stæmˈpid/ — sounds like **uh stam-PEED**
 240. guiding the development in the future | /ˈɡaɪdɪŋ ðə dɪˈvɛləpmənt ɪn ðə ˈfjutʃər/ — sounds like **GY-ding thuh dih-VEL-uhp-muhnt in thuh FYOO-chur**
+710. the rapid expansion in computing | /ðə ˈræpəd ɪkˈspænʃən ɪn kəmˈpjutɪŋ/ — sounds like **thuh RAP-uhd ik-SPAN-shuhn in kuhm-PYOO-ting**
+711. the rapid fall of computing costs and storage costs | /ðə ˈræpəd fɔl əv kəmˈpjutɪŋ kɑsts ænd ˈstɔrədʒ kɑsts/ — sounds like **thuh RAP-uhd FAWL uhv kuhm-PYOO-ting KAHSTS and STOR-ij KAHSTS**
 
 ## Topic 30: Canned Food during the Great Depression 大萧条时期的罐装食品
 
@@ -364,6 +482,8 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 249. freezer cases | /ˈfrizər ˈkeɪsəz/ — sounds like **FREE-zur KAY-suhz**
 250. supermarkets | /ˈsupərˌmɑrkəts/ — sounds like **SOO-pur-mar-kuts**
 251. the beginning of modern food technology | /ðə bɪˈɡɪnɪŋ əv ˈmɑdərn fud tɛkˈnɑlədʒi/ — sounds like **thuh bih-GIN-ing uhv MAH-durn FOOD tek-NAH-luh-jee**
+712. the Rural Electrification Administration | /ðə ˈrʊrəl ɪˌlɛktrəfəˈkeɪʃən ədˌmɪnəˈstreɪʃən/ — sounds like **thuh RUR-uhl ih-lek-truh-fuh-KAY-shuhn uhd-min-uh-STRAY-shuhn**
+713. farmers | /ˈfɑrmərz/ — sounds like **FAR-murz**
 
 ## Topic 31: Roman City Planning 罗马城市规划
 
@@ -379,6 +499,10 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 261. rectangle | /ˈrɛkˌtæŋɡəl/ — sounds like **REK-tang-guhl**
 262. ideal Roman cities | /aɪˈdiəl ˈroʊmən ˈsɪtiz/ — sounds like **eye-DEE-uhl ROH-muhn SIT-eez**
 263. military camp design | /ˈmɪləˌtɛri kæmp dɪˈzaɪn/ — sounds like **MIL-uh-tair-ee KAMP dih-ZYN**
+714. an ad hoc way | /æn æd hɑk weɪ/ — sounds like **an AD HAHK WAY**
+715. planning that isn't all at once | /ˈplænɪŋ ðæt ˈɪzənt ɔl æt wʌns/ — sounds like **PLAN-ing that IZ-uhnt AWL at WUNS**
+716. the 8th century BC | /ði eɪtθ ˈsɛntʃəri ˌbiˈsi/ — sounds like **thee AYTTH SEN-chuh-ree bee-SEE**
+717. military camp designs | /ˈmɪləˌtɛri kæmp dɪˈzaɪnz/ — sounds like **MIL-uh-tair-ee KAMP dih-ZYNZ**
 
 ## Topic 32: Synthetic Biology & Genetic Engineering 合成生物学与基因工程
 
@@ -389,6 +513,9 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 268. creating new organisms | /kriˈeɪtɪŋ nu ˈɔrɡəˌnɪzəmz/ — sounds like **kree-AY-ting NOO OR-guh-niz-uhmz**
 269. building a cellular factory | /ˈbɪldɪŋ ə ˈsɛljələr ˈfæktəri/ — sounds like **BIL-ding uh SEL-yuh-lur FAK-tuh-ree**
 270. getting billions of bacteria from one bacterium | /ˈɡɛtɪŋ ˈbɪljənz əv bækˈtɪriə frʌm wʌn bækˈtɪriəm/ — sounds like **GET-ing BIL-yuhnz uhv bak-TEER-ee-uh fruhm WUN bak-TEER-ee-uhm**
+718. the past 40 years | /ðə pæst ˈfɔrti jɪrz/ — sounds like **thuh PAST FOR-tee YEERZ**
+719. cutting and pasting DNA from one organism to another | /ˈkʌtɪŋ ænd ˈpeɪstɪŋ ˌdiˌɛnˈeɪ frʌm wʌn ˈɔrɡəˌnɪzəm tə əˈnʌðər/ — sounds like **KUT-ing and PAY-sting DEE-EN-AY fruhm WUN OR-guh-niz-uhm tuh uh-NUTH-ur**
+720. billions of bacteria | /ˈbɪljənz əv bækˈtɪriə/ — sounds like **BIL-yuhnz uhv bak-TEER-ee-uh**
 
 <!-- ## Topic 33: Mars and Earth 火星与地球 -->
 
@@ -414,6 +541,8 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 287. drawbacks | /ˈdrɔˌbæks/ — sounds like **DRAW-baks**
 288. no face-to-face communication or body language | /noʊ feɪs tu feɪs kəmˌjunəˈkeɪʃən ɔr ˈbɑdi ˈlæŋɡwɪdʒ/ — sounds like **NOH FAYS too FAYS kuhm-yoo-nuh-KAY-shuhn or BAH-dee LANG-gwij**
 289. not knowing who they are | /nɑt ˈnoʊɪŋ hu ðeɪ ɑr/ — sounds like **NAHT NOH-ing HOO thay AR**
+721. changing our lives | /ˈtʃeɪndʒɪŋ aʊər laɪvz/ — sounds like **CHAYN-jing OW-ur LYVZ**
+722. no real people | /noʊ ril ˈpipəl/ — sounds like **NOH REEL PEE-puhl**
 
 ## Topic 35: The History of English 英语语言发展史
 
@@ -425,6 +554,11 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 295. Shakespeare's period | /ˈʃeɪkspɪrz ˈpɪriəd/ — sounds like **SHAYK-speerz PEER-ee-uhd**
 296. the hate of borrowed words | /ðə heɪt əv ˈbɑroʊd wɜrdz/ — sounds like **thuh HAYT uhv BAH-rohd WURDZ**
 297. original English | /əˈrɪdʒənəl ˈɪŋɡlɪʃ/ — sounds like **uh-RIH-juh-nuhl ING-glish**
+723. close connection | /kloʊs kəˈnɛkʃən/ — sounds like **KLOHS kuh-NEK-shuhn**
+724. the history of the English people | /ðə ˈhɪstəri əv ði ˈɪŋɡlɪʃ ˈpipəl/ — sounds like **thuh HIS-tuh-ree uhv thee ING-glish PEE-puhl**
+725. different periods of people | /ˈdɪfərənt ˈpɪriədz əv ˈpipəl/ — sounds like **DIF-ur-uhnt PEER-ee-uhdz uhv PEE-puhl**
+726. different views | /ˈdɪfərənt vjuz/ — sounds like **DIF-ur-uhnt VYOOZ**
+727. the hatred of borrowed words | /ðə ˈheɪtrəd əv ˈbɑroʊd wɜrdz/ — sounds like **thuh HAY-truhd uhv BAH-rohd WURDZ**
 
 ## Topic 36: Food Crisis 粮食危机
 
@@ -452,6 +586,9 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 316. no one having thought about it before | /noʊ wʌn ˈhævɪŋ θɔt əˈbaʊt ɪt bɪˈfɔr/ — sounds like **NOH WUN HAV-ing THAWT uh-BOWT it bih-FOR**
 317. productive ideas | /prəˈdʌktɪv aɪˈdiəz/ — sounds like **pruh-DUK-tiv eye-DEE-uhz**
 318. transformative ideas | /trænsˈfɔrmətɪv aɪˈdiəz/ — sounds like **trans-FOR-muh-tiv eye-DEE-uhz**
+728. great ideas | /ɡreɪt aɪˈdiəz/ — sounds like **GRAYT eye-DEE-uhz**
+729. depending on whom you ask | /dɪˈpɛndɪŋ ɑn hum ju æsk/ — sounds like **dih-PEN-ding ahn HOOM yoo ASK**
+730. features | /ˈfitʃərz/ — sounds like **FEE-churz**
 
 <!-- ## Topic 38: Demolition of Buildings 拆除建筑 -->
 
@@ -491,6 +628,12 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 334. content and pleasant feelings | /ˈkɑntɛnt ænd ˈplɛzənt ˈfilɪŋz/ — sounds like **KAHN-tent and PLEZ-uhnt FEE-lingz**
 335. survival in the face of life-threatening issues | /sərˈvaɪvəl ɪn ðə feɪs əv laɪf ˈθrɛtnɪŋ ˈɪʃuz/ — sounds like **sur-VY-vuhl in thuh FAYS uhv LYF THRET-ning ISH-ooz**
 336. the evaluation of the environment | /ði ɪˌvæljuˈeɪʃən əv ði ɪnˈvaɪrənmənt/ — sounds like **thee ih-val-yoo-AY-shuhn uhv thee in-VY-ruhn-muhnt**
+731. negative emotions | /ˈnɛɡətɪv ɪˈmoʊʃənz/ — sounds like **NEG-uh-tiv ih-MOH-shuhnz**
+732. fears | /fɪrz/ — sounds like **FEERZ**
+733. lighter emotions | /ˈlaɪtər ɪˈmoʊʃənz/ — sounds like **LY-tur ih-MOH-shuhnz**
+734. being unable to be easily recalled | /ˈbiɪŋ ʌnˈeɪbəl tə bi ˈizəli rɪˈkɔld/ — sounds like **BEE-ing un-AY-buhl tuh bee EE-zuh-lee rih-KAWLD**
+735. the less frequent happening | /ðə lɛs ˈfrikwənt ˈhæpənɪŋ/ — sounds like **thuh LES FREE-kwuhnt HAP-uh-ning**
+736. strong and intense feelings | /strɔŋ ænd ɪnˈtɛns ˈfilɪŋz/ — sounds like **STRAWNG and in-TENS FEE-lingz**
 
 ## Topic 40: Water Recycling 水的循环利用
 
@@ -502,6 +645,9 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 342. little water recycling technology in the home | /ˈlɪtəl ˈwɔtər riˈsaɪklɪŋ tɛkˈnɑlədʒi ɪn ðə hoʊm/ — sounds like **LIT-uhl WAW-tur ree-SY-kling tek-NAH-luh-jee in thuh HOHM**
 343. a modern home | /ə ˈmɑdərn hoʊm/ — sounds like **uh MAH-durn HOHM**
 344. a lack of thought about recycling water | /ə læk əv θɔt əˈbaʊt riˈsaɪklɪŋ ˈwɔtər/ — sounds like **uh LAK uhv THAWT uh-BOWT ree-SY-kling WAW-tur**
+737. new water | /nu ˈwɔtər/ — sounds like **NOO WAW-tur**
+738. lots of different technologies | /lɑts əv ˈdɪfərənt tɛkˈnɑlədʒiz/ — sounds like **LAHTS uhv DIF-ur-uhnt tek-NAH-luh-jeez**
+739. home | /hoʊm/ — sounds like **HOHM**
 
 ## Topic 41: Misunderstanding of Globalization 对全球化的误解
 
@@ -519,6 +665,9 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 353. prosperous children | /ˈprɑspərəs ˈtʃɪldrən/ — sounds like **PRAH-spur-uhs CHIL-druhn**
 354. a very compelling and disturbing fact | /ə ˈvɛri kəmˈpɛlɪŋ ænd dɪˈstɜrbɪŋ fækt/ — sounds like **uh VAIR-ee kuhm-PEL-ing and dih-STUR-bing FAKT**
 355. obvious ways to address the deep-rooted inequality | /ˈɑbviəs weɪz tə əˈdrɛs ðə dip ˈrutəd ˌɪnɪˈkwɑləti/ — sounds like **AHB-vee-uhs WAYZ tuh uh-DRESS thuh DEEP ROO-tid in-ih-KWAH-luh-tee**
+740. sufficient educational capacity and support | /səˈfɪʃənt ˌɛdʒəˈkeɪʃənəl kəˈpæsəti ænd səˈpɔrt/ — sounds like **suh-FISH-uhnt ej-uh-KAY-shuh-nuhl kuh-PAS-uh-tee and suh-PORT**
+741. the life chance | /ðə laɪf tʃæns/ — sounds like **thuh LYF CHANS**
+742. five years of age | /faɪv jɪrz əv eɪdʒ/ — sounds like **FYV YEERZ uhv AYJ**
 
 ## Topic 43: The Industrial Revolution 工业革命
 
@@ -541,6 +690,10 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 369. enjoying doing organization studies | /ɛnˈdʒɔɪɪŋ ˈduɪŋ ˌɔrɡənəˈzeɪʃən ˈstʌdiz/ — sounds like **en-JOY-ing DOO-ing or-guh-nuh-ZAY-shuhn STUD-eez**
 370. broad range and breadth | /brɔd reɪndʒ ænd brɛdθ/ — sounds like **BRAWD RAYNJ and BREDTH**
 371. liberating ideas without disciplinary divisions | /ˈlɪbəˌreɪtɪŋ aɪˈdiəz wɪˈðaʊt ˈdɪsəpləˌnɛri dɪˈvɪʒənz/ — sounds like **LIB-uh-ray-ting eye-DEE-uhz wih-THOWT dis-ih-pluh-NAIR-ee dih-VIH-zhuhnz**
+743. the appreciation of organization studies | /ði əˌpriʃiˈeɪʃən əv ˌɔrɡənəˈzeɪʃən ˈstʌdiz/ — sounds like **thee uh-pree-shee-AY-shuhn uhv or-guh-nuh-ZAY-shuhn STUD-eez**
+744. social science | /ˈsoʊʃəl ˈsaɪəns/ — sounds like **SOH-shuhl SY-uhns**
+745. psychology | /saɪˈkɑlədʒi/ — sounds like **sy-KAH-luh-jee**
+746. history | /ˈhɪstəri/ — sounds like **HIS-tuh-ree**
 
 ## Topic 69: Australian Immigration 澳大利亚移民
 
@@ -568,6 +721,8 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 376. the input of money into companies | /ði ˈɪnˌpʊt əv ˈmʌni ˈɪntu ˈkʌmpəniz/ — sounds like **thee IN-poot uhv MUN-ee IN-too KUM-puh-neez**
 377. the output of money | /ði ˈaʊtˌpʊt əv ˈmʌni/ — sounds like **thee OWT-poot uhv MUN-ee**
 378. traditional companies | /trəˈdɪʃənəl ˈkʌmpəniz/ — sounds like **truh-DISH-uh-nuhl KUM-puh-neez**
+747. the different uses of the stock market before and after | /ðə ˈdɪfərənt ˈjusəz əv ðə stɑk ˈmɑrkɪt bɪˈfɔr ænd ˈæftər/ — sounds like **thuh DIF-ur-uhnt YOO-suhz uhv thuh STAHK MAR-kit bih-FOR and AF-tur**
+748. modern companies | /ˈmɑdərn ˈkʌmpəniz/ — sounds like **MAH-durn KUM-puh-neez**
 
 ## Topic 46: A Luxury Brand 奢侈品
 
@@ -577,6 +732,8 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 382. exclusivity | /ˌɛkskluˈsɪvɪti/ — sounds like **eks-kloo-SIV-ih-tee**
 383. reality | /riˈæləti/ — sounds like **ree-AL-uh-tee**
 384. the dependence on whom you talk to | /ðə dɪˈpɛndəns ɑn hum ju tɔk tu/ — sounds like **thuh dih-PEN-duhns ahn HOOM yoo TAWK too**
+749. high cost | /haɪ kɑst/ — sounds like **HY KAHST**
+750. the real answer | /ðə ril ˈænsər/ — sounds like **thuh REEL AN-sur**
 
 ## Topic 47: The Stability of Mood 情绪稳定
 
@@ -595,6 +752,13 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 394. men's being out in front | /mɛnz ˈbiɪŋ aʊt ɪn frʌnt/ — sounds like **MENZ BEE-ing OWT in FRUNT**
 395. women's being behind the scenes | /ˈwɪmɪnz ˈbiɪŋ bɪˈhaɪnd ðə sinz/ — sounds like **WIH-minz BEE-ing bih-HYND thuh SEENZ**
 396. women's beginning to come out in front | /ˈwɪmɪnz bɪˈɡɪnɪŋ tə kʌm aʊt ɪn frʌnt/ — sounds like **WIH-minz bih-GIN-ing tuh KUM OWT in FRUNT**
+751. leadership | /ˈlidərˌʃɪp/ — sounds like **LEE-dur-ship**
+752. a spectrum | /ə ˈspɛktrəm/ — sounds like **uh SPEK-truhm**
+753. two forms | /tu fɔrmz/ — sounds like **TOO FORMZ**
+754. being out in front | /ˈbiɪŋ aʊt ɪn frʌnt/ — sounds like **BEE-ing OWT in FRUNT**
+755. being behind the scenes | /ˈbiɪŋ bɪˈhaɪnd ðə sinz/ — sounds like **BEE-ing bih-HYND thuh SEENZ**
+756. the past | /ðə pæst/ — sounds like **thuh PAST**
+757. the present day | /ðə ˈprɛzənt deɪ/ — sounds like **thuh PREZ-uhnt DAY**
 
 ## Topic 49: Social Difficulties in Children 儿童的社交困难
 
@@ -608,6 +772,7 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 404. the cool movies they had made | /ðə kul ˈmuviz ðeɪ hæd meɪd/ — sounds like **thuh KOOL MOO-veez thay had MAYD**
 405. the intervention effect | /ði ˌɪntərˈvɛnʃən ɪˈfɛkt/ — sounds like **thee in-tur-VEN-shuhn ih-FEKT**
 406. the improvement of their self-regulation and critical thinking skills | /ði ɪmˈpruvmənt əv ðɛr sɛlf ˌrɛɡjəˈleɪʃən ænd ˈkrɪtɪkəl ˈθɪŋkɪŋ skɪlz/ — sounds like **thee im-PROOV-muhnt uhv thair SELF reg-yuh-LAY-shuhn and KRIH-tih-kuhl THING-king SKILZ**
+758. their work with each other | /ðɛr wɜrk wɪð itʃ ˈʌðər/ — sounds like **thair WURK with EECH UH-thur**
 
 ## Topic 50: Paper Rejection 论文遭拒
 
@@ -617,11 +782,21 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 410. a smaller and smaller chance | /ə ˈsmɔlər ænd ˈsmɔlər tʃæns/ — sounds like **uh SMAW-lur and SMAW-lur CHANS**
 411. the positive impact on the career path | /ðə ˈpɑzətɪv ˈɪmpækt ɑn ðə kəˈrɪr pæθ/ — sounds like **thuh PAH-zuh-tiv IM-pakt ahn thuh kuh-REER PATH**
 412. attracting and engaging young researchers | /əˈtræktɪŋ ænd ɛnˈɡeɪdʒɪŋ jʌŋ riˈsɜrtʃərz/ — sounds like **uh-TRAK-ting and en-GAY-jing YUNG ree-SUR-churz**
+759. a better result | /ə ˈbɛtər rɪˈzʌlt/ — sounds like **uh BET-ur rih-ZULT**
 
 ## Topic 51: Bees' Genes and Darwin 蜜蜂基因与达尔文
 
 413. the genes of bees | /ðə dʒinz əv biz/ — sounds like **thuh JEENZ uhv BEEZ**
 414. evolution | /ˌɛvəˈluʃən/ — sounds like **ev-uh-LOO-shuhn**
+760. worker bees | /ˈwɜrkər biz/ — sounds like **WUR-kur BEEZ**
+761. attacking intruders in the hive | /əˈtækɪŋ ɪnˈtrudərz ɪn ðə haɪv/ — sounds like **uh-TAK-ing in-TROO-durz in thuh HYV**
+762. death | /dɛθ/ — sounds like **DETH**
+763. the sacrifice of their lives | /ðə ˈsækrəˌfaɪs əv ðɛr laɪvz/ — sounds like **thuh SAK-ruh-fys uhv thair LYVZ**
+764. the protection of the next generation | /ðə prəˈtɛkʃən əv ðə nɛkst ˌdʒɛnəˈreɪʃən/ — sounds like **thuh pruh-TEK-shuhn uhv thuh NEKST jen-uh-RAY-shuhn**
+765. Darwin | /ˈdɑrwɪn/ — sounds like **DAR-win**
+766. increased probability of the queen bee's survival | /ɪnˈkrist ˌprɑbəˈbɪləti əv ðə kwin biz sərˈvaɪvəl/ — sounds like **in-KREEST prah-buh-BIL-uh-tee uhv thuh KWEEN BEEZ sur-VY-vuhl**
+767. reproduction | /ˌriprəˈdʌkʃən/ — sounds like **ree-pruh-DUK-shuhn**
+768. preserving the copies of the bees' genes | /prɪˈzɜrvɪŋ ðə ˈkɑpiz əv ðə biz dʒinz/ — sounds like **prih-ZUR-ving thuh KAH-peez uhv thuh BEEZ JEENZ**
 
 ## Topic 52: Machines Increase Unemployment 机器增加失业率
 
@@ -634,6 +809,9 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 421. increased unemployment rate | /ɪnˈkrist ˌʌnɪmˈplɔɪmənt reɪt/ — sounds like **in-KREEST un-im-PLOY-muhnt RAYT**
 422. rising unemployment and redundancies | /ˈraɪzɪŋ ˌʌnɪmˈplɔɪmənt ænd rɪˈdʌndənsiz/ — sounds like **RY-zing un-im-PLOY-muhnt and rih-DUN-duhn-seez**
 423. the creation of more jobs | /ðə kriˈeɪʃən əv mɔr dʒɑbz/ — sounds like **thuh kree-AY-shuhn uhv MOR JAHBZ**
+769. a sign of the development of the country | /ə saɪn əv ðə dɪˈvɛləpmənt əv ðə ˈkʌntri/ — sounds like **uh SYN uhv thuh dih-VEL-uhp-muhnt uhv thuh KUN-tree**
+770. language processing | /ˈlæŋɡwɪdʒ ˈprɑsɛsɪŋ/ — sounds like **LANG-gwij PRAH-ses-ing**
+771. the increase in the unemployment rate | /ði ˈɪnkris ɪn ði ˌʌnɪmˈplɔɪmənt reɪt/ — sounds like **thee IN-krees in thee un-im-PLOY-muhnt RAYT**
 
 <!-- ## Topic 53: Human Freedom in Business 商业自由 -->
 
@@ -655,6 +833,8 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 436. what these stones are for | /wʌt ðiz stoʊnz ɑr fɔr/ — sounds like **WUHT THEEZ STOHNZ AR FOR**
 437. mathematicians | /ˌmæθəməˈtɪʃənz/ — sounds like **math-uh-muh-TISH-uhnz**
 438. mathematical objects for joy and beauty | /ˌmæθəˈmætɪkəl ˈɑbdʒɛkts fɔr dʒɔɪ ænd ˈbjuti/ — sounds like **math-uh-MAT-ih-kuhl AHB-jekts for JOY and BYOO-tee**
+772. the stones discovered in Scotland 5000 years ago | /ðə stoʊnz dɪˈskʌvərd ɪn ˈskɑtlənd faɪv ˈθaʊzənd jɪrz əˈɡoʊ/ — sounds like **thuh STOHNZ dih-SKUV-urd in SKAHT-luhnd FYV THOW-zuhnd YEERZ uh-GOH**
+773. making mathematical objects for joy and beauty | /ˈmeɪkɪŋ ˌmæθəˈmætɪkəl ˈɑbdʒɛkts fɔr dʒɔɪ ænd ˈbjuti/ — sounds like **MAY-king math-uh-MAT-ih-kuhl AHB-jekts for JOY and BYOO-tee**
 
 ## Topic 70: Global Marketing 全球市场营销
 
@@ -679,6 +859,13 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 445. using strong wording | /ˈjuzɪŋ strɔŋ ˈwɜrdɪŋ/ — sounds like **YOO-zing STRAWNG WUR-ding**
 446. the urgency of the addressed topic | /ði ˈɜrdʒənsi əv ði əˈdrɛst ˈtɑpɪk/ — sounds like **thee UR-juhn-see uhv thee uh-DREST TAH-pik**
 447. presenting hypothetical or worst-case scenarios | /prɪˈzɛntɪŋ ˌhaɪpəˈθɛtɪkəl ɔr wɜrst keɪs səˈnɛrioʊz/ — sounds like **prih-ZEN-ting hy-puh-THET-ih-kuhl or WURST KAYS suh-NAIR-ee-ohz**
+774. the reader's attention | /ðə ˈridərz əˈtɛnʃən/ — sounds like **thuh REE-durz uh-TEN-shuhn**
+775. the first paragraph | /ðə fɜrst ˈpɛrəˌɡræf/ — sounds like **thuh FURST PAIR-uh-graf**
+776. four or five sentences in length | /fɔr ɔr faɪv ˈsɛntənsəz ɪn lɛŋkθ/ — sounds like **FOR or FYV SEN-tuhn-suhz in LENGKTH**
+777. emotional interests | /ɪˈmoʊʃənəl ˈɪntrəsts/ — sounds like **ih-MOH-shuh-nuhl IN-truhsts**
+778. statistics and facts | /stəˈtɪstɪks ænd fækts/ — sounds like **stuh-TIS-tiks and FAKTS**
+779. hypothetical or worst-case scenarios | /ˌhaɪpəˈθɛtɪkəl ɔr ˈwɜrstˌkeɪs səˈnɛrioʊz/ — sounds like **hy-puh-THET-ih-kuhl or WURST-kays suh-NAIR-ee-ohz**
+780. strong wording | /strɔŋ ˈwɜrdɪŋ/ — sounds like **STRAWNG WUR-ding**
 
 <!-- ## Topic 56: Product-focused Market 卖方市场和买方市场 -->
 
@@ -706,6 +893,8 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 466. enjoying poems | /ɛnˈdʒɔɪɪŋ ˈpoʊəmz/ — sounds like **en-JOY-ing POH-uhmz**
 467. being puzzled by poems | /ˈbiɪŋ ˈpʌzəld baɪ ˈpoʊəmz/ — sounds like **BEE-ing PUZ-uhld by POH-uhmz**
 468. learning from poems | /ˈlɜrnɪŋ frʌm ˈpoʊəmz/ — sounds like **LUR-ning fruhm POH-uhmz**
+781. an introduction | /æn ˌɪntrəˈdʌkʃən/ — sounds like **an in-truh-DUK-shuhn**
+782. poems | /ˈpoʊəmz/ — sounds like **POH-uhmz**
 
 <!-- ## Topic 58: Melatonin 褪黑素 -->
 
@@ -750,6 +939,7 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 498. being unable to take the risk | /ˈbiɪŋ ʌnˈeɪbəl tə teɪk ðə rɪsk/ — sounds like **BEE-ing un-AY-buhl tuh TAYK thuh RISK**
 499. wrong predictions | /rɔŋ prɪˈdɪkʃənz/ — sounds like **RAWNG prih-DIK-shuhnz**
 500. major precipitation changes | /ˈmeɪdʒər prɪˌsɪpɪˈteɪʃən ˈtʃeɪndʒəz/ — sounds like **MAY-jur prih-sip-uh-TAY-shuhn CHAYN-juhz**
+783. climate scientists | /ˈklaɪmət ˈsaɪəntɪsts/ — sounds like **KLY-muht SY-uhn-tists**
 
 <!-- ## Topic 62: Moral Objectivism and Moral Absolutism 道德客观主义与道德绝对主义 -->
 
@@ -771,6 +961,10 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 513. the fundamental question | /ðə ˌfʌndəˈmɛntəl ˈkwɛstʃən/ — sounds like **thuh fun-duh-MEN-tuhl KWES-chuhn**
 514. "why we should bother to be good" | /waɪ wi ʃʊd ˈbɑðər tə bi ɡʊd/ — sounds like **WY wee SHOOD BAH-thur tuh bee GOOD**
 515. a world where crime and injustice tread down good people | /ə wɜrld wɛr kraɪm ænd ɪnˈdʒʌstəs trɛd daʊn ɡʊd ˈpipəl/ — sounds like **uh WURLD wair KRYM and in-JUS-tuhs TRED DOWN GOOD PEE-puhl**
+784. reasons | /ˈrizənz/ — sounds like **REE-zuhnz**
+785. short answers | /ʃɔrt ˈænsərz/ — sounds like **SHORT AN-surz**
+786. important ideas | /ɪmˈpɔrtənt aɪˈdiəz/ — sounds like **im-POR-tuhnt eye-DEE-uhz**
+787. the content | /ðə ˈkɑntɛnt/ — sounds like **thuh KAHN-tent**
 
 ## Topic 64: Two Types of Motivation 两类动机
 
@@ -781,6 +975,9 @@ The lecture primarily discusses [topic]. The speaker began by explaining [noun] 
 520. driving away things that are negative | /ˈdraɪvɪŋ əˈweɪ θɪŋz ðæt ɑr ˈnɛɡətɪv/ — sounds like **DRY-ving uh-WAY THINGZ that ar NEG-uh-tiv**
 521. the reduction of anxiety | /ðə rɪˈdʌkʃən əv æŋˈzaɪəti/ — sounds like **thuh rih-DUK-shuhn uhv ang-ZY-uh-tee**
 522. intense motivation | /ɪnˈtɛns ˌmoʊtəˈveɪʃən/ — sounds like **in-TENS moh-tuh-VAY-shuhn**
+788. moving to positive things | /ˈmuvɪŋ tə ˈpɑzətɪv θɪŋz/ — sounds like **MOO-ving tuh PAH-zuh-tiv THINGZ**
+789. holidays | /ˈhɑləˌdeɪz/ — sounds like **HAH-luh-dayz**
+790. the purpose | /ðə ˈpɜrpəs/ — sounds like **thuh PUR-puhs**
 
 <!-- ## Topic 65: Dancing Bees 蜜蜂跳舞 -->
 

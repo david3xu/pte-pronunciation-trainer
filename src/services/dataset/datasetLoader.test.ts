@@ -56,6 +56,8 @@ describe('datasetLoader', () => {
 
   it('isPracticeMode identifies writing task datasets', () => {
     expect(isPracticeMode('essay-b1-terms')).toBe(true);
+    expect(isPracticeMode('sst-terms')).toBe(true);
+    expect(isPracticeMode('rl-terms')).toBe(true);
     expect(isPracticeMode('pte-fib-listening')).toBe(false);
   });
 

@@ -7,6 +7,7 @@
 
 import { describe, expect, it } from 'vitest';
 import { appConfig } from './AppConfig';
+import { TYPING_TASKS } from './typingTasks';
 
 describe('Config Validation', () => {
   describe('API Endpoints', () => {
@@ -133,6 +134,25 @@ describe('Config Validation', () => {
       const delays = appConfig.get('delays');
       expect(delays).toBeDefined();
       expect(Object.keys(delays).length).toBeGreaterThanOrEqual(4);
+    });
+  });
+
+  describe('Writing Tasks (typing drills)', () => {
+    it('registers every typing task as a writing mode with a dataset path', () => {
+      const byMode = appConfig.get<Record<string, string>>('data.paths.byMode');
+      const writingModes = appConfig
+        .get<Array<{ id: string; category: string }>>('data.learningModes')
+        .filter((mode) => mode.category === 'writing')
+        .map((mode) => mode.id);
+
+      expect(writingModes).toEqual(Object.keys(TYPING_TASKS));
+      for (const id of Object.keys(TYPING_TASKS)) {
+        expect(byMode[id]).toMatch(/^data\/processed\/.+\.json$/);
+      }
+    });
+
+    it('offers SST and RL topic typing alongside Essay B1 terms', () => {
+      expect(Object.keys(TYPING_TASKS)).toEqual(['essay-b1-terms', 'sst-terms', 'rl-terms']);
     });
   });
 });

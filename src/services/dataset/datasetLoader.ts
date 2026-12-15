@@ -32,6 +32,8 @@ export interface LoadDatasetOptions {
 // practice-item-shaped normalization instead of the vocabulary shape.
 const PRACTICE_MODE_TO_REGISTRY_KEY: Record<string, string> = {
   'essay-b1-terms': 'essay-b1-terms',
+  'sst-terms': 'sst-terms',
+  'rl-terms': 'rl-terms',
 };
 
 /** True when the id is a dataset consumed raw by a writing task. */

@@ -1,5 +1,5 @@
 # PTE Retell Lecture Vocabulary
-Total Lectures: 70
+Total Lectures: 86 (matches PTE weekly prediction 2026.12.10–12.16; lectures not in it are commented out)
 
 ## Australian Export
 1. Australian Export | /ɒˈstreɪliən ˈekspɔːt/
@@ -15,17 +15,17 @@ Total Lectures: 70
 9. giving different outcomes | /ˈgɪvɪŋ ˈdɪfrənt ˈaʊtkʌmz/
 10. still a bias built in | /stɪl ə ˈbaɪəs bɪlt ɪn/
 
-## Civilization and Art
-11. Civilization and Art | /ˌsɪvəlaɪˈzeɪʃn ənd ɑːt/
-12. great production of culture and art | /greɪt prəˈdʌkʃn əv ˈkʌltʃər ənd ɑːt/
-13. their ability to look at themselves | /ðeər əˈbɪləti tə lʊk ət ðəmˈselvz/
-14. the core of the society | /ðə kɔː əv ðə səˈsaɪəti/
-15. thinking of themselves | /ˈθɪŋkɪŋ əv ðəmˈselvz/
-16. social structure | /ˈsəʊʃl ˈstrʌktʃə/
-17. art is the vehicle | /ɑːt ɪz ðə ˈviːəkl/
-18. understand what was going on in Paris | /ˌʌndəˈstænd wɒt wəz ˈgəʊɪŋ ɒn ɪn ˈpærɪs/
-19. see in a completely different way | /siː ɪn ə kəmˈpliːtli ˈdɪfrənt weɪ/
-20. considered as radical | /kənˈsɪdəd əz ˈrædɪkl/
+<!-- ## Civilization and Art -->
+<!-- 11. Civilization and Art | /ˌsɪvəlaɪˈzeɪʃn ənd ɑːt/ -->
+<!-- 12. great production of culture and art | /greɪt prəˈdʌkʃn əv ˈkʌltʃər ənd ɑːt/ -->
+<!-- 13. their ability to look at themselves | /ðeər əˈbɪləti tə lʊk ət ðəmˈselvz/ -->
+<!-- 14. the core of the society | /ðə kɔː əv ðə səˈsaɪəti/ -->
+<!-- 15. thinking of themselves | /ˈθɪŋkɪŋ əv ðəmˈselvz/ -->
+<!-- 16. social structure | /ˈsəʊʃl ˈstrʌktʃə/ -->
+<!-- 17. art is the vehicle | /ɑːt ɪz ðə ˈviːəkl/ -->
+<!-- 18. understand what was going on in Paris | /ˌʌndəˈstænd wɒt wəz ˈgəʊɪŋ ɒn ɪn ˈpærɪs/ -->
+<!-- 19. see in a completely different way | /siː ɪn ə kəmˈpliːtli ˈdɪfrənt weɪ/ -->
+<!-- 20. considered as radical | /kənˈsɪdəd əz ˈrædɪkl/ -->
 
 ## Inventions
 21. Inventions | /ɪnˈvenʃnz/
@@ -67,17 +67,17 @@ Total Lectures: 70
 53. different ways of studying animal behaviors | /ˈdɪfrənt weɪz əv ˈstʌdiɪŋ ˈænɪml bɪˈheɪvjəz/
 54. the whole of biology | /ðə həʊl əv baɪˈɒlədʒi/
 
-## Venus
-55. Venus | /ˈviːnəs/
-56. before the space age | /bɪˈfɔː ðə speɪs eɪdʒ/
-57. surface looking at the planet Venus | /ˈsɜːfɪs ˈlʊkɪŋ ət ðə ˈplænɪt ˈviːnəs/
-58. it wasn't completely disproved | /ɪt ˈwɒznt kəmˈpliːtli ˌdɪsˈpruːvd/
-59. the first measurements in detail | /ðə fɜːst ˈmeʒəmənts ɪn ˈdiːteɪl/
-60. the feeling from an earlier space mission | /ðə ˈfiːlɪŋ frəm ən ˈɜːliə speɪs ˈmɪʃn/
-61. extremely hot | /ɪkˈstriːmli hɒt/
-62. not a nice water cycle | /nɒt ə naɪs ˈwɔːtə ˈsaɪkl/
-63. measurements by space craft | /ˈmeʒəmənts baɪ speɪs krɑːft/
-64. not to be quite as Earth | /nɒt tə bi kwaɪt əz ɜːθ/
+<!-- ## Venus -->
+<!-- 55. Venus | /ˈviːnəs/ -->
+<!-- 56. before the space age | /bɪˈfɔː ðə speɪs eɪdʒ/ -->
+<!-- 57. surface looking at the planet Venus | /ˈsɜːfɪs ˈlʊkɪŋ ət ðə ˈplænɪt ˈviːnəs/ -->
+<!-- 58. it wasn't completely disproved | /ɪt ˈwɒznt kəmˈpliːtli ˌdɪsˈpruːvd/ -->
+<!-- 59. the first measurements in detail | /ðə fɜːst ˈmeʒəmənts ɪn ˈdiːteɪl/ -->
+<!-- 60. the feeling from an earlier space mission | /ðə ˈfiːlɪŋ frəm ən ˈɜːliə speɪs ˈmɪʃn/ -->
+<!-- 61. extremely hot | /ɪkˈstriːmli hɒt/ -->
+<!-- 62. not a nice water cycle | /nɒt ə naɪs ˈwɔːtə ˈsaɪkl/ -->
+<!-- 63. measurements by space craft | /ˈmeʒəmənts baɪ speɪs krɑːft/ -->
+<!-- 64. not to be quite as Earth | /nɒt tə bi kwaɪt əz ɜːθ/ -->
 
 ## The Option of Having One Marshmallow
 65. The Option of Having One Marshmallow | /ði ˈɒpʃn əv ˈhævɪŋ wʌn ˌmɑːʃˈmæləʊ/
@@ -147,17 +147,17 @@ Total Lectures: 70
 117. far from sufficient to cover | /fɑː frəm səˈfɪʃnt tə ˈkʌvə/
 118. people are borrowing more money to buy homes | /ˈpiːpl ɑː ˈbɒrəʊɪŋ mɔː ˈmʌni tə baɪ həʊmz/
 
-## Reducing Black Carbon
-119. Reducing Black Carbon | /rɪˈdjuːsɪŋ blæk ˈkɑːbən/
-120. soot | /sʊt/
-121. black carbon | /blæk ˈkɑːbən/
-122. illnesses like lung cancer | /ˈɪlnəsɪz laɪk lʌŋ ˈkænsə/
-123. global sea levels rise | /ˈgləʊbl siː ˈlevlz raɪz/
-124. climate change | /ˈklaɪmət tʃeɪndʒ/
-125. carbon dioxide | /ˈkɑːbən daɪˈɒksaɪd/
-126. the impact of this tiny particle | /ði ˈɪmpækt əv ðɪs ˈtaɪni ˈpɑːtɪkl/
-127. produce results immediately | /prəˈdjuːs rɪˈzʌlts ɪˈmiːdiətli/
-128. tighten our standards at home | /ˈtaɪtn ˈaʊə ˈstændədz ət həʊm/
+<!-- ## Reducing Black Carbon -->
+<!-- 119. Reducing Black Carbon | /rɪˈdjuːsɪŋ blæk ˈkɑːbən/ -->
+<!-- 120. soot | /sʊt/ -->
+<!-- 121. black carbon | /blæk ˈkɑːbən/ -->
+<!-- 122. illnesses like lung cancer | /ˈɪlnəsɪz laɪk lʌŋ ˈkænsə/ -->
+<!-- 123. global sea levels rise | /ˈgləʊbl siː ˈlevlz raɪz/ -->
+<!-- 124. climate change | /ˈklaɪmət tʃeɪndʒ/ -->
+<!-- 125. carbon dioxide | /ˈkɑːbən daɪˈɒksaɪd/ -->
+<!-- 126. the impact of this tiny particle | /ði ˈɪmpækt əv ðɪs ˈtaɪni ˈpɑːtɪkl/ -->
+<!-- 127. produce results immediately | /prəˈdjuːs rɪˈzʌlts ɪˈmiːdiətli/ -->
+<!-- 128. tighten our standards at home | /ˈtaɪtn ˈaʊə ˈstændədz ət həʊm/ -->
 
 ## Soot
 129. Soot | /sʊt/
@@ -180,22 +180,22 @@ Total Lectures: 70
 144. complexity | /kəmˈpleksəti/
 145. mathematically possible | /ˌmæθəˈmætɪkli ˈpɒsəbl/
 
-## Open Border
-146. Open Border | /ˈəʊpən ˈbɔːdə/
-147. borders open | /ˈbɔːdəz ˈəʊpən/
-148. developing countries | /dɪˈveləpɪŋ ˈkʌntriz/
-149. completely open | /kəmˈpliːtli ˈəʊpən/
-150. free migration | /friː maɪˈgreɪʃn/
-151. freedom | /ˈfriːdəm/
-152. injustice | /ɪnˈdʒʌstɪs/
-153. an economic case | /ən ˌiːkəˈnɒmɪk keɪs/
-154. everyone's interest | /ˈevriwʌnz ˈɪntrəst/
-155. human rights | /ˈhjuːmən raɪts/
-156. opening our borders | /ˈəʊpənɪŋ ˈaʊə ˈbɔːdəz/
-157. move freely | /muːv ˈfriːli/
+<!-- ## Open Border -->
+<!-- 146. Open Border | /ˈəʊpən ˈbɔːdə/ -->
+<!-- 147. borders open | /ˈbɔːdəz ˈəʊpən/ -->
+<!-- 148. developing countries | /dɪˈveləpɪŋ ˈkʌntriz/ -->
+<!-- 149. completely open | /kəmˈpliːtli ˈəʊpən/ -->
+<!-- 150. free migration | /friː maɪˈgreɪʃn/ -->
+<!-- 151. freedom | /ˈfriːdəm/ -->
+<!-- 152. injustice | /ɪnˈdʒʌstɪs/ -->
+<!-- 153. an economic case | /ən ˌiːkəˈnɒmɪk keɪs/ -->
+<!-- 154. everyone's interest | /ˈevriwʌnz ˈɪntrəst/ -->
+<!-- 155. human rights | /ˈhjuːmən raɪts/ -->
+<!-- 156. opening our borders | /ˈəʊpənɪŋ ˈaʊə ˈbɔːdəz/ -->
+<!-- 157. move freely | /muːv ˈfriːli/ -->
 
-## The Increasing Productivity
-158. The Increasing Productivity | /ði ɪnˈkriːsɪŋ ˌprɒdʌkˈtɪvəti/
+<!-- ## The Increasing Productivity -->
+<!-- 158. The Increasing Productivity | /ði ɪnˈkriːsɪŋ ˌprɒdʌkˈtɪvəti/ -->
 
 ## Mars
 159. Mars | /mɑːz/
@@ -402,14 +402,14 @@ ks/
 314. talents | /ˈtælənt/
 315. achieve the high international level of recognition | /əˈtʃiːv ðə haɪ ˌɪntəˈnæʃənl ˈlevl əv ˌrekəgˈnɪʃn/
 
-## Arctic and Antarctic
-316. Arctic and Antarctic | /ˈɑːktɪk ənd ænˈtɑːktɪk/
-317. the polar regions | /ðə ˈpəʊlə ˈriːdʒənz/
-318. the Arctic at the top and the Antarctic at the bottom | /ði ˈɑːktɪk ət ðə tɒp ənd ði ænˈtɑːktɪk ət ðə ˈbɒtəm/
-319. can be seen in the sky | /kən bi siːn ɪn ðə skaɪ/
-320. discovered until much later on | /dɪˈskʌvəd ʌnˈtɪl mʌtʃ ˈleɪtər ɒn/
-321. these regions are opposite in many ways | /ðiːz ˈriːdʒənz ɑː ˈɒpəzɪt ɪn ˈmeni weɪz/
-322. a bit of land cover in our ice | /ə bɪt əv lænd ˈkʌvə ɪn ˈaʊər aɪs/
+<!-- ## Arctic and Antarctic -->
+<!-- 316. Arctic and Antarctic | /ˈɑːktɪk ənd ænˈtɑːktɪk/ -->
+<!-- 317. the polar regions | /ðə ˈpəʊlə ˈriːdʒənz/ -->
+<!-- 318. the Arctic at the top and the Antarctic at the bottom | /ði ˈɑːktɪk ət ðə tɒp ənd ði ænˈtɑːktɪk ət ðə ˈbɒtəm/ -->
+<!-- 319. can be seen in the sky | /kən bi siːn ɪn ðə skaɪ/ -->
+<!-- 320. discovered until much later on | /dɪˈskʌvəd ʌnˈtɪl mʌtʃ ˈleɪtər ɒn/ -->
+<!-- 321. these regions are opposite in many ways | /ðiːz ˈriːdʒənz ɑː ˈɒpəzɪt ɪn ˈmeni weɪz/ -->
+<!-- 322. a bit of land cover in our ice | /ə bɪt əv lænd ˈkʌvə ɪn ˈaʊər aɪs/ -->
 
 ## Tutorial and Lecture
 323. Tutorial and Lecture | /tjuːˈtɔːriəl ənd ˈlektʃə/
@@ -439,17 +439,17 @@ ks/
 ## Globalization
 342. Globalization | /ˌgləʊbəlaɪˈzeɪʃn/
 
-## Agriculture and Climate Change
-343. Agriculture and Climate Change | /ˈægrɪkʌltʃər ənd ˈklaɪmət tʃeɪndʒ/
-344. climate change | /ˈklaɪmət tʃeɪndʒ/
-345. agricultural productions | /ˌægrɪˈkʌltʃərəl prəˈdʌkʃnz/
-346. facing hunger in Africa | /ˈfeɪsɪŋ ˈhʌŋgər ɪn ˈæfrɪkə/
-347. less production and less food | /les prəˈdʌkʃn ənd les fuːd/
-348. difficult to deal with climate change | /ˈdɪfɪkəlt tə diːl wɪð ˈklaɪmət tʃeɪndʒ/
-349. effects on world economy | /ɪˈfekts ɒn wɜːld iˈkɒnəmi/
-350. not suitable for food production | /nɒt ˈsuːtəbl fə fuːd prəˈdʌkʃn/
-351. extreme weather conditions | /ɪkˈstriːm ˈweðə kənˈdɪʃnz/
-352. a continuous decline in food supply | /ə kənˈtɪnjuəs dɪˈklaɪn ɪn fuːd səˈplaɪ/
+<!-- ## Agriculture and Climate Change -->
+<!-- 343. Agriculture and Climate Change | /ˈægrɪkʌltʃər ənd ˈklaɪmət tʃeɪndʒ/ -->
+<!-- 344. climate change | /ˈklaɪmət tʃeɪndʒ/ -->
+<!-- 345. agricultural productions | /ˌægrɪˈkʌltʃərəl prəˈdʌkʃnz/ -->
+<!-- 346. facing hunger in Africa | /ˈfeɪsɪŋ ˈhʌŋgər ɪn ˈæfrɪkə/ -->
+<!-- 347. less production and less food | /les prəˈdʌkʃn ənd les fuːd/ -->
+<!-- 348. difficult to deal with climate change | /ˈdɪfɪkəlt tə diːl wɪð ˈklaɪmət tʃeɪndʒ/ -->
+<!-- 349. effects on world economy | /ɪˈfekts ɒn wɜːld iˈkɒnəmi/ -->
+<!-- 350. not suitable for food production | /nɒt ˈsuːtəbl fə fuːd prəˈdʌkʃn/ -->
+<!-- 351. extreme weather conditions | /ɪkˈstriːm ˈweðə kənˈdɪʃnz/ -->
+<!-- 352. a continuous decline in food supply | /ə kənˈtɪnjuəs dɪˈklaɪn ɪn fuːd səˈplaɪ/ -->
 
 ## Social Identity
 353. Social Identity | /ˌsəʊʃl aɪˈdentəti/
@@ -490,15 +490,15 @@ ks/
 380. understand a science fiction | /ˌʌndəˈstænd ə ˈsaɪəns ˈfɪkʃn/
 381. question the situation about why they have failed | /ˈkwestʃən ðə ˌsɪtʃuˈeɪʃn əˈbaʊt waɪ ðeɪ həv feɪld/
 
-## Overfishing
-382. Overfishing | /ˌəʊvəˈfɪʃɪŋ/
-383. aquaculture | /ˈækwəkʌltʃə/
-384. the farming of fish | /ðə ˈfɑːmɪŋ əv fɪʃ/
-385. the sources of human protein | /ðə ˈsɔːsɪz əv ˈhjuːmən ˈprəʊtiːn/
-386. growth in aquaculture production | /grəʊθ ɪn ˈækwəkʌltʃə prəˈdʌkʃn/
-387. modern food supply | /ˈmɒdn fuːd səˈplaɪ/
-388. food production activity | /fuːd prəˈdʌkʃn ækˈtɪvəti/
-389. contributions to human diet | /ˌkɒntrɪˈbjuːʃnz tə ˈhjuːmən ˈdaɪət/
+<!-- ## Overfishing -->
+<!-- 382. Overfishing | /ˌəʊvəˈfɪʃɪŋ/ -->
+<!-- 383. aquaculture | /ˈækwəkʌltʃə/ -->
+<!-- 384. the farming of fish | /ðə ˈfɑːmɪŋ əv fɪʃ/ -->
+<!-- 385. the sources of human protein | /ðə ˈsɔːsɪz əv ˈhjuːmən ˈprəʊtiːn/ -->
+<!-- 386. growth in aquaculture production | /grəʊθ ɪn ˈækwəkʌltʃə prəˈdʌkʃn/ -->
+<!-- 387. modern food supply | /ˈmɒdn fuːd səˈplaɪ/ -->
+<!-- 388. food production activity | /fuːd prəˈdʌkʃn ækˈtɪvəti/ -->
+<!-- 389. contributions to human diet | /ˌkɒntrɪˈbjuːʃnz tə ˈhjuːmən ˈdaɪət/ -->
 
 ## Happiness & Social Relations
 390. Happiness & Social Relations | /ˈhæpinəs ənd ˌsəʊʃl rɪˈleɪʃnz/
@@ -531,8 +531,8 @@ ks/
 411. put a name to a face | /pʊt ə neɪm tə ə feɪs/
 412. a hard problem | /ə hɑːd ˈprɒbləm/
 
-## A New Weapon
-413. A New Weapon | /ə njuː ˈwepən/
+<!-- ## A New Weapon -->
+<!-- 413. A New Weapon | /ə njuː ˈwepən/ -->
 
 ## Advanced Machine
 414. Advanced Machine | /ədˈvɑːnst məˈʃiːn/
@@ -575,17 +575,17 @@ ks/
 445. top leaders | /tɒp ˈliːdəz/
 446. women behind the scenes | /ˈwɪmɪn bɪˈhaɪnd ðə siːnz/
 
-## Visual Description
-447. Visual Description | /ˌvɪʒuəl dɪˈskrɪpʃn/
+<!-- ## Visual Description -->
+<!-- 447. Visual Description | /ˌvɪʒuəl dɪˈskrɪpʃn/ -->
 
 ## Early Robot
 448. Early Robot | /ˈɜːli ˈrəʊbɒt/
 
-## The Best Rice
-449. The Best Rice | /ðə best raɪs/
+<!-- ## The Best Rice -->
+<!-- 449. The Best Rice | /ðə best raɪs/ -->
 
-## Solar Energy
-450. Solar Energy | /ˈsəʊlər ˈenədʒi/
+<!-- ## Solar Energy -->
+<!-- 450. Solar Energy | /ˈsəʊlər ˈenədʒi/ -->
 
 ## The Smell of Library
 451. The Smell of Library | /ðə smel əv ˈlaɪbrəri/
@@ -593,18 +593,364 @@ ks/
 ## Music and Well-being
 452. Music and Well-being | /ˈmjuːzɪk ənd ˌwel ˈbiːɪŋ/
 
-## Prices of Semiconductors
-453. Prices of Semiconductors | /ˈpraɪsɪz əv ˌsemikənˈdʌktəz/
-454. economic growth | /ˌiːkəˈnɒmɪk grəʊθ/
-455. flash chips | /flæʃ tʃɪps/
-456. store data | /stɔː ˈdeɪtə/
-457. home prices | /həʊm ˈpraɪsɪz/
-458. oversupply | /ˌəʊvəsəˈplaɪ/
-459. shrinking demand | /ˈʃrɪŋkɪŋ dɪˈmɑːnd/
-460. a gloomy economic outlook | /ə ˈgluːmi ˌiːkəˈnɒmɪk ˈaʊtlʊk/
-461. factors behind this price fall | /ˈfæktəz bɪˈhaɪnd ðɪs praɪs fɔːl/
-462. the average price | /ði ˈævərɪdʒ praɪs/
-463. chip makers | /tʃɪp ˈmeɪkəz/
-464. chip production | /tʃɪp prəˈdʌkʃn/
-465. price could rise | /praɪs kʊd raɪz/
-466. a growing demand | /ə ˈgrəʊɪŋ dɪˈmɑːnd/
+<!-- ## Prices of Semiconductors -->
+<!-- 453. Prices of Semiconductors | /ˈpraɪsɪz əv ˌsemikənˈdʌktəz/ -->
+<!-- 454. economic growth | /ˌiːkəˈnɒmɪk grəʊθ/ -->
+<!-- 455. flash chips | /flæʃ tʃɪps/ -->
+<!-- 456. store data | /stɔː ˈdeɪtə/ -->
+<!-- 457. home prices | /həʊm ˈpraɪsɪz/ -->
+<!-- 458. oversupply | /ˌəʊvəsəˈplaɪ/ -->
+<!-- 459. shrinking demand | /ˈʃrɪŋkɪŋ dɪˈmɑːnd/ -->
+<!-- 460. a gloomy economic outlook | /ə ˈgluːmi ˌiːkəˈnɒmɪk ˈaʊtlʊk/ -->
+<!-- 461. factors behind this price fall | /ˈfæktəz bɪˈhaɪnd ðɪs praɪs fɔːl/ -->
+<!-- 462. the average price | /ði ˈævərɪdʒ praɪs/ -->
+<!-- 463. chip makers | /tʃɪp ˈmeɪkəz/ -->
+<!-- 464. chip production | /tʃɪp prəˈdʌkʃn/ -->
+<!-- 465. price could rise | /praɪs kʊd raɪz/ -->
+<!-- 466. a growing demand | /ə ˈgrəʊɪŋ dɪˈmɑːnd/ -->
+
+## Incentives for Sales People
+467. the Straight Salary plans | /ðə streɪt ˈsæləri plænz/
+468. pay the sales people | /peɪ ðə seɪlz ˈpiːpl/
+469. normal people | /ˈnɔːml ˈpiːpl/
+470. without any bonus or commissions | /wɪˈðaʊt ˈeni ˈbəʊnəs ɔː kəˈmɪʃnz/
+471. smaller sales teams | /ˈsmɔːlə seɪlz tiːmz/
+472. offer no motivation | /ˈɒfə nəʊ ˌməʊtɪˈveɪʃn/
+473. the Commission Only plans | /ðə kəˈmɪʃn ˈəʊnli plænz/
+474. no guarantee of income | /nəʊ ˌɡærənˈtiː əv ˈɪnkʌm/
+475. provide better value | /prəˈvaɪd ˈbetə ˈvæljuː/
+476. attract the most top-performing sales professionals | /əˈtrækt ðə məʊst ˌtɒp pəˈfɔːmɪŋ seɪlz prəˈfeʃənlz/
+477. lead to aggression | /liːd tə əˈɡreʃn/
+478. the low income security | /ðə ləʊ ˈɪnkʌm sɪˈkjʊərəti/
+479. Salary plus commission sales compensation plans | /ˈsæləri plʌs kəˈmɪʃn seɪlz ˌkɒmpenˈseɪʃn plænz/
+480. a lower base salary | /ə ˈləʊə beɪs ˈsæləri/
+481. the majority of the total compensation | /ðə məˈdʒɒrəti əv ðə ˈtəʊtl ˌkɒmpenˈseɪʃn/
+482. increase productivity | /ɪnˈkriːs ˌprɒdʌkˈtɪvəti/
+483. more stability | /mɔː stəˈbɪləti/
+484. more complex to administrate | /mɔː ˈkɒmpleks tə ədˈmɪnɪstreɪt/
+
+## Joseph Lister
+485. a great surgeon in Britain | /ə greɪt ˈsɜːdʒən ɪn ˈbrɪtn/
+486. Joseph Lister | /ˈdʒəʊzɪf ˈlɪstə/
+487. well known | /wel nəʊn/
+488. introduced carbolic acid | /ˌɪntrəˈdjuːst kɑːˈbɒlɪk ˈæsɪd/
+489. sterilize surgical instruments | /ˈsterəlaɪz ˈsɜːdʒɪkl ˈɪnstrəmənts/
+490. clean wounds | /kliːn wuːndz/
+491. a reduction in infections | /ə rɪˈdʌkʃn ɪn ɪnˈfekʃnz/
+492. made surgery safer | /meɪd ˈsɜːdʒəri ˈseɪfə/
+493. the father of modern surgery | /ðə ˈfɑːðə əv ˈmɒdn ˈsɜːdʒəri/
+494. achievement in medicine | /əˈtʃiːvmənt ɪn ˈmedsn/
+
+## Europe Economic Structure
+495. the change | /ðə tʃeɪndʒ/
+496. economic structure in Europe | /ˌiːkəˈnɒmɪk ˈstrʌktʃə ɪn ˈjʊərəp/
+497. the 19th century | /ðə ˌnaɪnˈtiːnθ ˈsentʃəri/
+498. the industrial revolution | /ði ɪnˈdʌstriəl ˌrevəˈluːʃn/
+499. changed dramatically | /tʃeɪndʒd drəˈmætɪkli/
+500. lots of machinery | /lɒts əv məˈʃiːnəri/
+501. manufacturing | /ˌmænjəˈfæktʃərɪŋ/
+502. the circulation for goods and services | /ðə ˌsɜːkjəˈleɪʃn fə ɡʊdz ənd ˈsɜːvɪsɪz/
+503. increased significantly | /ɪnˈkriːst sɪɡˈnɪfɪkəntli/
+504. the middle class expansion | /ðə ˈmɪdl klɑːs ɪkˈspænʃn/
+505. further accumulation | /ˈfɜːðə əˌkjuːmjəˈleɪʃn/
+506. social wealth | /ˈsəʊʃl welθ/
+
+## The Fourth Dimension
+507. a four-dimension space | /ə ˈfɔː daɪˈmenʃn speɪs/
+508. longitude | /ˈlɒŋɡɪtjuːd/
+509. altitude | /ˈæltɪtjuːd/
+510. latitude | /ˈlætɪtjuːd/
+511. time | /taɪm/
+512. describe anything in space | /dɪˈskraɪb ˈeniθɪŋ ɪn speɪs/
+513. at any time | /ət ˈeni taɪm/
+514. describe an event | /dɪˈskraɪb ən ɪˈvent/
+515. date | /deɪt/
+
+## The Silk Road
+516. The Silk Road | /ðə sɪlk rəʊd/
+517. what we thought | /wɒt wiː θɔːt/
+518. travelled in groups | /ˈtrævld ɪn ɡruːps/
+519. other countries | /ˈʌðə ˈkʌntriz/
+520. changed things | /tʃeɪndʒd θɪŋz/
+521. came back | /keɪm bæk/
+522. side groups | /saɪd ɡruːps/
+523. India | /ˈɪndiə/
+524. the Amber Route | /ði ˈæmbə ruːt/
+525. gift changing | /ɡɪft ˈtʃeɪndʒɪŋ/
+
+## Sigmund Freud
+526. live in a world | /lɪv ɪn ə wɜːld/
+527. affected by Sigmund Freud | /əˈfektɪd baɪ ˈsɪɡmənd frɔɪd/
+528. the most famous psychologist | /ðə məʊst ˈfeɪməs saɪˈkɒlədʒɪst/
+529. a profound influence | /ə prəˈfaʊnd ˈɪnfluəns/
+530. the 20th and 21st century | /ðə ˈtwentiəθ ənd ˈtwenti ˈfɜːst ˈsentʃəri/
+531. born in the 1850s | /bɔːn ɪn ðə ˌeɪtiːn ˈfɪftiz/
+532. Vienna | /viˈenə/
+533. London | /ˈlʌndən/
+534. the beginning of World War two | /ðə bɪˈɡɪnɪŋ əv wɜːld wɔː tuː/
+535. an encompassing theory of mind | /ən ɪnˈkʌmpəsɪŋ ˈθɪəri əv maɪnd/
+
+## Book of Learning
+536. the second edition | /ðə ˈsekənd ɪˈdɪʃn/
+537. second part | /ˈsekənd pɑːt/
+538. younger children | /ˈjʌŋɡə ˈtʃɪldrən/
+539. new part | /njuː pɑːt/
+
+## Robot
+540. hard | /hɑːd/
+541. a robot | /ə ˈrəʊbɒt/
+542. complete a task | /kəmˈpliːt ə tɑːsk/
+543. easy for us | /ˈiːzi fə ʌs/
+544. see a person | /siː ə ˈpɜːsn/
+545. a camera | /ə ˈkæmərə/
+546. capture pixels | /ˈkæptʃə ˈpɪkslz/
+547. transform into an image | /trænsˈfɔːm ˈɪntə ən ˈɪmɪdʒ/
+548. not easy | /nɒt ˈiːzi/
+549. design a robot to do tasks | /dɪˈzaɪn ə ˈrəʊbɒt tə duː tɑːsks/
+
+## Internal and External Factors
+550. two determinants | /tuː dɪˈtɜːmɪnənts/
+551. human's behavior | /ˈhjuːmənz bɪˈheɪvjə/
+552. internal and external factors | /ɪnˈtɜːnl ənd ɪkˈstɜːnl ˈfæktəz/
+553. personal factor | /ˈpɜːsənl ˈfæktə/
+554. people's belief | /ˈpiːplz bɪˈliːf/
+555. individual thinking | /ˌɪndɪˈvɪdʒuəl ˈθɪŋkɪŋ/
+556. environmental factor | /ɪnˌvaɪrənˈmentl ˈfæktə/
+557. temperature | /ˈtemprətʃə/
+558. air pressure | /eə ˈpreʃə/
+559. think about them | /θɪŋk əˈbaʊt ðəm/
+560. determined by themselves and the environment | /dɪˈtɜːmɪnd baɪ ðəmˈselvz ənd ði ɪnˈvaɪərənmənt/
+
+## Wind Power
+561. wind turbine | /wɪnd ˈtɜːbaɪn/
+562. a device | /ə dɪˈvaɪs/
+563. convert wind into mechanical movement | /kənˈvɜːt wɪnd ˈɪntə mɪˈkænɪkl ˈmuːvmənt/
+564. power water pump | /ˈpaʊər ˈwɔːtə pʌmp/
+565. electricity generator | /ɪˌlekˈtrɪsəti ˈdʒenəreɪtə/
+566. depend on the wind speed | /dɪˈpend ɒn ðə wɪnd spiːd/
+567. the number of sails | /ðə ˈnʌmbə əv seɪlz/
+568. the area of the sails | /ði ˈeəriə əv ðə seɪlz/
+569. the angle | /ði ˈæŋɡl/
+570. hits and turn the turbine blades | /hɪts ənd tɜːn ðə ˈtɜːbaɪn bleɪdz/
+571. bend | /bend/
+572. wind power | /wɪnd ˈpaʊər/
+
+## Cosmic Civilization
+573. the possibility | /ðə ˌpɒsəˈbɪləti/
+574. existence of other cosmic civilizations | /ɪɡˈzɪstəns əv ˈʌðə ˈkɒzmɪk ˌsɪvəlaɪˈzeɪʃnz/
+575. every year | /ˈevri jɪə/
+576. 7 stars be created | /ˈsevn stɑːz bi kriˈeɪtɪd/
+577. most planets around them | /məʊst ˈplænɪts əˈraʊnd ðəm/
+578. either too hot or too cold | /ˈaɪðə tuː hɒt ɔː tuː kəʊld/
+579. 20% of all planets | /ˈtwenti pə ˈsent əv ɔːl ˈplænɪts/
+580. meet all necessary criteria | /miːt ɔːl ˈnesəsəri kraɪˈtɪəriə/
+581. have chance to have life | /həv tʃɑːns tə həv laɪf/
+582. the change of appearance of life | /ðə tʃeɪndʒ əv əˈpɪərəns əv laɪf/
+583. hard to find | /hɑːd tə faɪnd/
+
+## Cars in Washington
+584. car pollution in Washington | /kɑː pəˈluːʃn ɪn ˈwɒʃɪŋtən/
+585. change the transportation | /tʃeɪndʒ ðə ˌtrænspɔːˈteɪʃn/
+586. the need | /ðə niːd/
+587. reduce the use of cars | /rɪˈdjuːs ði juːz əv kɑːz/
+
+## Glass Ceiling
+588. glass ceiling | /ɡlɑːs ˈsiːlɪŋ/
+589. a metaphor | /ə ˈmetəfə/
+590. represent an invisible barrier | /ˌreprɪˈzent ən ɪnˈvɪzəbl ˈbæriə/
+591. a given demographic | /ə ˈɡɪvn ˌdeməˈɡræfɪk/
+592. minorities | /maɪˈnɒrətiz/
+593. rising beyond a certain level | /ˈraɪzɪŋ bɪˈjɒnd ə ˈsɜːtn ˈlevl/
+594. hierarchy | /ˈhaɪərɑːki/
+595. women role | /ˈwɪmɪn rəʊl/
+596. leadership in surgery | /ˈliːdəʃɪp ɪn ˈsɜːdʒəri/
+597. making decisions | /ˈmeɪkɪŋ dɪˈsɪʒnz/
+
+## The Hubble Space Telescope
+598. many kinds of equipment | /ˈmeni kaɪndz əv ɪˈkwɪpmənt/
+599. telescope | /ˈtelɪskəʊp/
+600. placed in deserts and mountains | /pleɪst ɪn ˈdezəts ənd ˈmaʊntənz/
+601. as high as possible | /əz haɪ əz ˈpɒsəbl/
+602. the space | /ðə speɪs/
+603. Hubble Telescope | /ˈhʌbl ˈtelɪskəʊp/
+604. transmitted much information | /trænzˈmɪtɪd mʌtʃ ˌɪnfəˈmeɪʃn/
+605. the universe | /ði ˈjuːnɪvɜːs/
+606. a better understanding | /ə ˈbetə ˌʌndəˈstændɪŋ/
+
+## Biological Forgetting
+607. forget things everyday | /fəˈɡet θɪŋz ˈevrideɪ/
+608. experiences | /ɪkˈspɪəriənsɪz/
+609. biological forgetting | /ˌbaɪəˈlɒdʒɪkl fəˈɡetɪŋ/
+610. remembering is hard | /rɪˈmembərɪŋ ɪz hɑːd/
+611. overcome | /ˌəʊvəˈkʌm/
+612. humans' memory | /ˈhjuːmənz ˈmeməri/
+613. not fixed | /nɒt fɪkst/
+614. be reconstructed | /bi ˌriːkənˈstrʌktɪd/
+615. the past | /ðə pɑːst/
+616. the ancestors | /ði ˈænsestəz/
+617. improve memory | /ɪmˈpruːv ˈmeməri/
+
+## Animal Behaviors [Why]
+618. studying animal behavior | /ˈstʌdiɪŋ ˈænɪml bɪˈheɪvjə/
+619. reasons | /ˈriːznz/
+620. interested in understanding | /ˈɪntrəstɪd ɪn ˌʌndəˈstændɪŋ/
+621. why animals do what they do | /waɪ ˈænɪmlz duː wɒt ðeɪ duː/
+622. conservation biologist | /ˌkɒnsəˈveɪʃn baɪˈɒlədʒɪst/
+623. save animals | /seɪv ˈænɪmlz/
+624. social or solitary | /ˈsəʊʃl ɔː ˈsɒlətri/
+625. predict the research outcome | /prɪˈdɪkt ðə rɪˈsɜːtʃ ˈaʊtkʌm/
+626. lead to the revolution of neuron biology | /liːd tə ðə ˌrevəˈluːʃn əv ˈnjʊərɒn baɪˈɒlədʒi/
+627. the ninth edition | /ðə naɪnθ ɪˈdɪʃn/
+628. how fast this field is developing | /haʊ fɑːst ðɪs fiːld ɪz dɪˈveləpɪŋ/
+629. a lot of new developments | /ə lɒt əv njuː dɪˈveləpmənts/
+
+## Mistaken Identities
+630. celebrity portrait | /səˈlebrəti ˈpɔːtreɪt/
+631. the reason for its fame | /ðə ˈriːzn fə ɪts feɪm/
+632. a portrait of Julius Caesar | /ə ˈpɔːtreɪt əv ˈdʒuːliəs ˈsiːzə/
+633. carved from life in his own lifetime | /kɑːvd frəm laɪf ɪn hɪz əʊn ˈlaɪftaɪm/
+634. doesn't look like | /ˈdʌznt lʊk laɪk/
+635. other Caesar's portraits | /ˈʌðə ˈsiːzəz ˈpɔːtreɪts/
+636. taken to be a sign | /ˈteɪkən tə bi ə saɪn/
+637. the statue's authenticity | /ðə ˈstætʃuːz ˌɔːθenˈtɪsəti/
+
+## Kumar Case
+638. the system of law | /ðə ˈsɪstəm əv lɔː/
+639. independence | /ˌɪndɪˈpendəns/
+640. justice | /ˈdʒʌstɪs/
+641. procedural fairness | /prəˈsiːdʒərəl ˈfeənəs/
+642. hand in evidence | /hænd ɪn ˈevɪdəns/
+643. question the other party | /ˈkwestʃən ði ˈʌðə ˈpɑːti/
+644. new evidence | /njuː ˈevɪdəns/
+645. guarantee justice | /ˌɡærənˈtiː ˈdʒʌstɪs/
+
+## London's Fog
+646. pictures of London's fog | /ˈpɪktʃəz əv ˈlʌndənz fɒɡ/
+647. the city's air pollution | /ðə ˈsɪtiz eə pəˈluːʃn/
+648. steam and smoke | /stiːm ənd sməʊk/
+649. shot tower | /ʃɒt ˈtaʊə/
+650. heavily polluting industries | /ˈhevɪli pəˈluːtɪŋ ˈɪndəstriz/
+651. steamship | /ˈstiːmʃɪp/
+652. black smoke | /blæk sməʊk/
+653. symbolize a thriving economy | /ˈsɪmbəlaɪz ə ˈθraɪvɪŋ iˈkɒnəmi/
+654. dirt and pollution | /dɜːt ənd pəˈluːʃn/
+655. industrial development | /ɪnˈdʌstriəl dɪˈveləpmənt/
+
+## The Purpose of Museums
+656. the purpose of museums | /ðə ˈpɜːpəs əv mjuˈziːəmz/
+657. the information age | /ði ˌɪnfəˈmeɪʃn eɪdʒ/
+658. a warehouse full of old, remarkable, untouchable objects | /ə ˈweəhaʊs fʊl əv əʊld rɪˈmɑːkəbl ʌnˈtʌtʃəbl ˈɒbdʒɪkts/
+659. museum professionals | /mjuˈziːəm prəˈfeʃənlz/
+660. make collections and programs work towards the purpose of education | /meɪk kəˈlekʃnz ənd ˈprəʊɡræmz wɜːk təˈwɔːdz ðə ˈpɜːpəs əv ˌedʒuˈkeɪʃn/
+661. more hands-on exhibits | /mɔː ˌhændz ˈɒn ɪɡˈzɪbɪts/
+662. becoming involved with other community organizations | /bɪˈkʌmɪŋ ɪnˈvɒlvd wɪð ˈʌðə kəˈmjuːnəti ˌɔːɡənaɪˈzeɪʃnz/
+663. engage visitors and educate | /ɪnˈɡeɪdʒ ˈvɪzɪtəz ənd ˈedʒukeɪt/
+664. instruments of social change | /ˈɪnstrəmənts əv ˈsəʊʃl tʃeɪndʒ/
+665. knowledge and understanding of the people | /ˈnɒlɪdʒ ənd ˌʌndəˈstændɪŋ əv ðə ˈpiːpl/
+666. providing exhibitions and services that are relevant to people's lives | /prəˈvaɪdɪŋ ˌeksɪˈbɪʃnz ənd ˈsɜːvɪsɪz ðət ə ˈreləvənt tə ˈpiːplz laɪvz/
+
+## Massive Open Online Courses
+667. the Massive Open Online Course, or MOOC | /ðə ˈmæsɪv ˈəʊpən ˌɒnˈlaɪn kɔːs ɔː muːk/
+668. teachers upload course materials online | /ˈtiːtʃəz ˌʌpˈləʊd kɔːs məˈtɪəriəlz ˌɒnˈlaɪn/
+669. students learn remotely | /ˈstjuːdnts lɜːn rɪˈməʊtli/
+670. integrate book and journal information | /ˈɪntɪɡreɪt bʊk ənd ˈdʒɜːnl ˌɪnfəˈmeɪʃn/
+671. make resources accessible digitally | /meɪk rɪˈzɔːsɪz əkˈsesəbl ˈdɪdʒɪtəli/
+672. online social interaction | /ˌɒnˈlaɪn ˈsəʊʃl ˌɪntərˈækʃn/
+673. connect and collaborate | /kəˈnekt ənd kəˈlæbəreɪt/
+674. virtual learning environments | /ˈvɜːtʃuəl ˈlɜːnɪŋ ɪnˈvaɪərənmənts/
+
+## Seeing the Earth from Space
+675. space | /speɪs/
+676. the first view of Earth | /ðə fɜːst vjuː əv ɜːθ/
+677. the blue of the oceans | /ðə bluː əv ði ˈəʊʃnz/
+678. orbiting the Earth every ninety minutes | /ˈɔːbɪtɪŋ ði ɜːθ ˈevri ˈnaɪnti ˈmɪnɪts/
+679. forty-five minutes of daylight and darkness | /ˌfɔːti ˈfaɪv ˈmɪnɪts əv ˈdeɪlaɪt ənd ˈdɑːknəs/
+680. sixteen sunrises and sunsets | /ˌsɪkˈstiːn ˈsʌnraɪzɪz ənd ˈsʌnsets/
+681. atmosphere produced the band of colors | /ˈætməsfɪə prəˈdjuːst ðə bænd əv ˈkʌləz/
+682. west coast of Africa | /west kəʊst əv ˈæfrɪkə/
+683. boundaries | /ˈbaʊndriz/
+684. the immensity | /ði ɪˈmensəti/
+685. a tiny speck of dust | /ə ˈtaɪni spek əv dʌst/
+686. insignificant divisions | /ˌɪnsɪɡˈnɪfɪkənt dɪˈvɪʒnz/
+687. inhabitants of the same fragile planet | /ɪnˈhæbɪtənts əv ðə seɪm ˈfrædʒaɪl ˈplænɪt/
+688. a responsibility shared by humanity | /ə rɪˌspɒnsəˈbɪləti ʃeəd baɪ hjuːˈmænəti/
+
+## Housing Affordability
+689. young Australians interested in buying a home | /jʌŋ ɒˈstreɪliənz ˈɪntrəstɪd ɪn ˈbaɪɪŋ ə həʊm/
+690. Australia's housing affordability | /ɒˈstreɪliəz ˈhaʊzɪŋ əˌfɔːdəˈbɪləti/
+691. the typical housing cycle | /ðə ˈtɪpɪkl ˈhaʊzɪŋ ˈsaɪkl/
+692. matches the stages of life | /ˈmætʃɪz ðə ˈsteɪdʒɪz əv laɪf/
+693. live at home for much longer than they once did | /lɪv ət həʊm fə mʌtʃ ˈlɒŋgə ðən ðeɪ wʌns dɪd/
+694. rent for longer | /rent fə ˈlɒŋgə/
+695. saddled with a mortgage into their retirement | /ˈsædld wɪð ə ˈmɔːɡɪdʒ ˈɪntə ðeə rɪˈtaɪəmənt/
+696. Affordable rent is an elusive right | /əˈfɔːdəbl rent ɪz ən iˈluːsɪv raɪt/
+697. low rental vacancies | /ləʊ ˈrentl ˈveɪkənsiz/
+698. less long-term or lifelong rental | /les ˌlɒŋ ˈtɜːm ɔː ˈlaɪflɒŋ ˈrentl/
+
+## Child Language Acquisition
+699. child language acquisition | /tʃaɪld ˈlæŋgwɪdʒ ˌækwɪˈzɪʃn/
+700. start being a child | /stɑːt ˈbiːɪŋ ə tʃaɪld/
+701. the first year | /ðə fɜːst jɪə/
+702. perceive in the womb | /pəˈsiːv ɪn ðə wuːm/
+703. the language around you | /ðə ˈlæŋgwɪdʒ əˈraʊnd juː/
+704. language acquisition starts earlier | /ˈlæŋgwɪdʒ ˌækwɪˈzɪʃn stɑːts ˈɜːliə/
+705. no endpoint | /nəʊ ˈendpɔɪnt/
+706. learning grammar, vocabulary | /ˈlɜːnɪŋ ˈɡræmə vəˈkæbjələri/
+707. goes on for the rest of our lives | /ɡəʊz ɒn fə ðə rest əv ˈaʊə laɪvz/
+708. always something to learn | /ˈɔːlweɪz ˈsʌmθɪŋ tə lɜːn/
+709. more scope for studying it | /mɔː skəʊp fə ˈstʌdiɪŋ ɪt/
+
+## An Introduction to Psychology
+710. the general goals of this course | /ðə ˈdʒenrəl gəʊlz əv ðɪs kɔːs/
+711. provide a state-of-the-art introduction | /prəˈvaɪd ə ˌsteɪt əv ði ˈɑːt ˌɪntrəˈdʌkʃn/
+712. how the human mind works | /haʊ ðə ˈhjuːmən maɪnd wɜːks/
+713. psychology | /saɪˈkɒlədʒi/
+714. five sub-areas | /faɪv ˈsʌb eəriəz/
+715. neuroscience | /ˈnjʊərəʊsaɪəns/
+716. developmental | /dɪˌveləpˈmentl/
+717. cognitive psychology | /ˈkɒɡnətɪv saɪˈkɒlədʒi/
+718. social psychology | /ˈsəʊʃl saɪˈkɒlədʒi/
+719. clinical psychology | /ˈklɪnɪkl saɪˈkɒlədʒi/
+720. economics and game theory | /ˌiːkəˈnɒmɪks ənd ɡeɪm ˈθɪəri/
+721. many other domains | /ˈmeni ˈʌðə dəʊˈmeɪnz/
+722. a wide-ranging course | /ə ˌwaɪd ˈreɪndʒɪŋ kɔːs/
+
+## Online Self-Presentation
+723. how we present ourselves online | /haʊ wiː ˈpreznt ˌaʊəˈselvz ˌɒnˈlaɪn/
+724. personal social platforms | /ˈpɜːsənl ˈsəʊʃl ˈplætfɔːmz/
+725. presenting who we are | /prɪˈzentɪŋ huː wiː ə/
+726. share our daily lives, thoughts, and experiences | /ʃeə ˈaʊə ˈdeɪli laɪvz θɔːts ənd ɪkˈspɪəriənsɪz/
+727. write posts | /raɪt pəʊsts/
+728. design our profiles | /dɪˈzaɪn ˈaʊə ˈprəʊfaɪlz/
+729. a way to show our identity | /ə weɪ tə ʃəʊ ˈaʊə aɪˈdentəti/
+730. online sharing | /ˌɒnˈlaɪn ˈʃeərɪŋ/
+
+## Variations in Gravity on Earth
+731. gravity on Earth | /ˈɡrævəti ɒn ɜːθ/
+732. not the same | /nɒt ðə seɪm/
+733. the planet | /ðə ˈplænɪt/
+734. depends on where you are | /dɪˈpendz ɒn weə juː ə/
+735. if you're on a mountain, the gravity is weaker | /ɪf jɔː ɒn ə ˈmaʊntən ðə ˈɡrævəti ɪz ˈwiːkə/
+736. farther away from the center of the Earth | /ˈfɑːðə əˈweɪ frəm ðə ˈsentə əv ði ɜːθ/
+737. if you're at sea level, the gravity is a bit stronger | /ɪf jɔː ət siː ˈlevl ðə ˈɡrævəti ɪz ə bɪt ˈstrɒŋɡə/
+738. closer to the Earth's center | /ˈkləʊsər tə ði ˈɜːθs ˈsentə/
+739. the higher you go, the less gravity you feel | /ðə ˈhaɪə juː ɡəʊ ðə les ˈɡrævəti juː fiːl/
+
+## How Neurons Encode Sensory Intensity
+740. neurons | /ˈnjʊərɒnz/
+741. like a gun | /laɪk ə ɡʌn/
+742. neurons are all or nothing | /ˈnjʊərɒnz ə ɔːl ɔː ˈnʌθɪŋ/
+743. sensation is very graded | /senˈseɪʃn ɪz ˈveri ˈɡreɪdɪd/
+744. ways to code intensity | /weɪz tə kəʊd ɪnˈtensəti/
+745. the number of neurons firing | /ðə ˈnʌmbə əv ˈnjʊərɒnz ˈfaɪərɪŋ/
+746. the more neurons the more intense | /ðə mɔː ˈnjʊərɒnz ðə mɔː ɪnˈtens/
+747. the frequency of firing | /ðə ˈfriːkwənsi əv ˈfaɪərɪŋ/
+
+## Genes and Evolution
+748. the pace at which human minds have evolved | /ðə peɪs ət wɪtʃ ˈhjuːmən maɪndz həv iˈvɒlvd/
+749. frighteningly rapid | /ˈfraɪtnɪŋli ˈræpɪd/
+750. the evolution of cognitive function and perception | /ði ˌiːvəˈluːʃn əv ˈkɒɡnətɪv ˈfʌŋkʃn ənd pəˈsepʃn/
+751. a small number of genes | /ə smɔːl ˈnʌmbə əv dʒiːnz/
+752. the genetic differences between people | /ðə dʒəˈnetɪk ˈdɪfrənsɪz bɪˈtwiːn ˈpiːpl/
+753. the difference between their cognitive functions | /ðə ˈdɪfrəns bɪˈtwiːn ðeə ˈkɒɡnətɪv ˈfʌŋkʃnz/
+754. responsible for the powerful minds | /rɪˈspɒnsəbl fə ðə ˈpaʊəfl maɪndz/

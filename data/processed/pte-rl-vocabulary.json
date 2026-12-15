@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated": "2026-07-23T09:22:58.760Z",
-    "totalTerms": 466,
+    "generated": "2026-12-15T07:57:39.874Z",
+    "totalTerms": 668,
     "source": "pte-rl-vocabulary-with-ipa",
     "description": "RL Vocabulary with IPA",
     "version": "1.0",
@@ -165,166 +165,6 @@
         },
         "american": {
           "ipa": "stɪl ə ˈbaɪəs bɪlt ɪn",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "Civilization and Art",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˌsɪvəlaɪˈzeɪʃn ənd ɑːt",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˌsɪvəlaɪˈzeɪʃn ənd ɑːt",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "great production of culture and art",
-      "pronunciation": {
-        "british": {
-          "ipa": "greɪt prəˈdʌkʃn əv ˈkʌltʃər ənd ɑːt",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "greɪt prəˈdʌkʃn əv ˈkʌltʃər ənd ɑːt",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "their ability to look at themselves",
-      "pronunciation": {
-        "british": {
-          "ipa": "ðeər əˈbɪləti tə lʊk ət ðəmˈselvz",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ðeər əˈbɪləti tə lʊk ət ðəmˈselvz",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "the core of the society",
-      "pronunciation": {
-        "british": {
-          "ipa": "ðə kɔː əv ðə səˈsaɪəti",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ðə kɔː əv ðə səˈsaɪəti",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "thinking of themselves",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈθɪŋkɪŋ əv ðəmˈselvz",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈθɪŋkɪŋ əv ðəmˈselvz",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "social structure",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈsəʊʃl ˈstrʌktʃə",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈsəʊʃl ˈstrʌktʃə",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "art is the vehicle",
-      "pronunciation": {
-        "british": {
-          "ipa": "ɑːt ɪz ðə ˈviːəkl",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ɑːt ɪz ðə ˈviːəkl",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "understand what was going on in Paris",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˌʌndəˈstænd wɒt wəz ˈgəʊɪŋ ɒn ɪn ˈpærɪs",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˌʌndəˈstænd wɒt wəz ˈgəʊɪŋ ɒn ɪn ˈpærɪs",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "see in a completely different way",
-      "pronunciation": {
-        "british": {
-          "ipa": "siː ɪn ə kəmˈpliːtli ˈdɪfrənt weɪ",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "siː ɪn ə kəmˈpliːtli ˈdɪfrənt weɪ",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "considered as radical",
-      "pronunciation": {
-        "british": {
-          "ipa": "kənˈsɪdəd əz ˈrædɪkl",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "kənˈsɪdəd əz ˈrædɪkl",
           "phonetic": ""
         }
       },
@@ -869,166 +709,6 @@
         },
         "american": {
           "ipa": "ðə həʊl əv baɪˈɒlədʒi",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "Venus",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈviːnəs",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈviːnəs",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "easy",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "before the space age",
-      "pronunciation": {
-        "british": {
-          "ipa": "bɪˈfɔː ðə speɪs eɪdʒ",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "bɪˈfɔː ðə speɪs eɪdʒ",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "surface looking at the planet Venus",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈsɜːfɪs ˈlʊkɪŋ ət ðə ˈplænɪt ˈviːnəs",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈsɜːfɪs ˈlʊkɪŋ ət ðə ˈplænɪt ˈviːnəs",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "it wasn't completely disproved",
-      "pronunciation": {
-        "british": {
-          "ipa": "ɪt ˈwɒznt kəmˈpliːtli ˌdɪsˈpruːvd",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ɪt ˈwɒznt kəmˈpliːtli ˌdɪsˈpruːvd",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "the first measurements in detail",
-      "pronunciation": {
-        "british": {
-          "ipa": "ðə fɜːst ˈmeʒəmənts ɪn ˈdiːteɪl",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ðə fɜːst ˈmeʒəmənts ɪn ˈdiːteɪl",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "the feeling from an earlier space mission",
-      "pronunciation": {
-        "british": {
-          "ipa": "ðə ˈfiːlɪŋ frəm ən ˈɜːliə speɪs ˈmɪʃn",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ðə ˈfiːlɪŋ frəm ən ˈɜːliə speɪs ˈmɪʃn",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "extremely hot",
-      "pronunciation": {
-        "british": {
-          "ipa": "ɪkˈstriːmli hɒt",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ɪkˈstriːmli hɒt",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "not a nice water cycle",
-      "pronunciation": {
-        "british": {
-          "ipa": "nɒt ə naɪs ˈwɔːtə ˈsaɪkl",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "nɒt ə naɪs ˈwɔːtə ˈsaɪkl",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "measurements by space craft",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈmeʒəmənts baɪ speɪs krɑːft",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈmeʒəmənts baɪ speɪs krɑːft",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "not to be quite as Earth",
-      "pronunciation": {
-        "british": {
-          "ipa": "nɒt tə bi kwaɪt əz ɜːθ",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "nɒt tə bi kwaɪt əz ɜːθ",
           "phonetic": ""
         }
       },
@@ -1901,166 +1581,6 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "Reducing Black Carbon",
-      "pronunciation": {
-        "british": {
-          "ipa": "rɪˈdjuːsɪŋ blæk ˈkɑːbən",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "rɪˈdjuːsɪŋ blæk ˈkɑːbən",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "soot",
-      "pronunciation": {
-        "british": {
-          "ipa": "sʊt",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "sʊt",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "easy",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "black carbon",
-      "pronunciation": {
-        "british": {
-          "ipa": "blæk ˈkɑːbən",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "blæk ˈkɑːbən",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "illnesses like lung cancer",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈɪlnəsɪz laɪk lʌŋ ˈkænsə",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈɪlnəsɪz laɪk lʌŋ ˈkænsə",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "global sea levels rise",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈgləʊbl siː ˈlevlz raɪz",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈgləʊbl siː ˈlevlz raɪz",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "climate change",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈklaɪmət tʃeɪndʒ",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈklaɪmət tʃeɪndʒ",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "carbon dioxide",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈkɑːbən daɪˈɒksaɪd",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈkɑːbən daɪˈɒksaɪd",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "the impact of this tiny particle",
-      "pronunciation": {
-        "british": {
-          "ipa": "ði ˈɪmpækt əv ðɪs ˈtaɪni ˈpɑːtɪkl",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ði ˈɪmpækt əv ðɪs ˈtaɪni ˈpɑːtɪkl",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "produce results immediately",
-      "pronunciation": {
-        "british": {
-          "ipa": "prəˈdjuːs rɪˈzʌlts ɪˈmiːdiətli",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "prəˈdjuːs rɪˈzʌlts ɪˈmiːdiətli",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "tighten our standards at home",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈtaɪtn ˈaʊə ˈstændədz ət həʊm",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈtaɪtn ˈaʊə ˈstændədz ət həʊm",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
       "english": "Soot",
       "pronunciation": {
         "british": {
@@ -2325,214 +1845,6 @@
         },
         "american": {
           "ipa": "ˌmæθəˈmætɪkli ˈpɒsəbl",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "Open Border",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈəʊpən ˈbɔːdə",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈəʊpən ˈbɔːdə",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "borders open",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈbɔːdəz ˈəʊpən",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈbɔːdəz ˈəʊpən",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "developing countries",
-      "pronunciation": {
-        "british": {
-          "ipa": "dɪˈveləpɪŋ ˈkʌntriz",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "dɪˈveləpɪŋ ˈkʌntriz",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "completely open",
-      "pronunciation": {
-        "british": {
-          "ipa": "kəmˈpliːtli ˈəʊpən",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "kəmˈpliːtli ˈəʊpən",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "free migration",
-      "pronunciation": {
-        "british": {
-          "ipa": "friː maɪˈgreɪʃn",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "friː maɪˈgreɪʃn",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "freedom",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈfriːdəm",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈfriːdəm",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "normal",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "injustice",
-      "pronunciation": {
-        "british": {
-          "ipa": "ɪnˈdʒʌstɪs",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ɪnˈdʒʌstɪs",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "normal",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "an economic case",
-      "pronunciation": {
-        "british": {
-          "ipa": "ən ˌiːkəˈnɒmɪk keɪs",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ən ˌiːkəˈnɒmɪk keɪs",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "everyone's interest",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈevriwʌnz ˈɪntrəst",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈevriwʌnz ˈɪntrəst",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "human rights",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈhjuːmən raɪts",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈhjuːmən raɪts",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "opening our borders",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈəʊpənɪŋ ˈaʊə ˈbɔːdəz",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈəʊpənɪŋ ˈaʊə ˈbɔːdəz",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "move freely",
-      "pronunciation": {
-        "british": {
-          "ipa": "muːv ˈfriːli",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "muːv ˈfriːli",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "The Increasing Productivity",
-      "pronunciation": {
-        "british": {
-          "ipa": "ði ɪnˈkriːsɪŋ ˌprɒdʌkˈtɪvəti",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ði ɪnˈkriːsɪŋ ˌprɒdʌkˈtɪvəti",
           "phonetic": ""
         }
       },
@@ -5053,118 +4365,6 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "Arctic and Antarctic",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈɑːktɪk ənd ænˈtɑːktɪk",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈɑːktɪk ənd ænˈtɑːktɪk",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "the polar regions",
-      "pronunciation": {
-        "british": {
-          "ipa": "ðə ˈpəʊlə ˈriːdʒənz",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ðə ˈpəʊlə ˈriːdʒənz",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "the Arctic at the top and the Antarctic at the bottom",
-      "pronunciation": {
-        "british": {
-          "ipa": "ði ˈɑːktɪk ət ðə tɒp ənd ði ænˈtɑːktɪk ət ðə ˈbɒtəm",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ði ˈɑːktɪk ət ðə tɒp ənd ði ænˈtɑːktɪk ət ðə ˈbɒtəm",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "can be seen in the sky",
-      "pronunciation": {
-        "british": {
-          "ipa": "kən bi siːn ɪn ðə skaɪ",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "kən bi siːn ɪn ðə skaɪ",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "discovered until much later on",
-      "pronunciation": {
-        "british": {
-          "ipa": "dɪˈskʌvəd ʌnˈtɪl mʌtʃ ˈleɪtər ɒn",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "dɪˈskʌvəd ʌnˈtɪl mʌtʃ ˈleɪtər ɒn",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "these regions are opposite in many ways",
-      "pronunciation": {
-        "british": {
-          "ipa": "ðiːz ˈriːdʒənz ɑː ˈɒpəzɪt ɪn ˈmeni weɪz",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ðiːz ˈriːdʒənz ɑː ˈɒpəzɪt ɪn ˈmeni weɪz",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "a bit of land cover in our ice",
-      "pronunciation": {
-        "british": {
-          "ipa": "ə bɪt əv lænd ˈkʌvə ɪn ˈaʊər aɪs",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ə bɪt əv lænd ˈkʌvə ɪn ˈaʊər aɪs",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
       "english": "Tutorial and Lecture",
       "pronunciation": {
         "british": {
@@ -5477,166 +4677,6 @@
         },
         "american": {
           "ipa": "ˌgləʊbəlaɪˈzeɪʃn",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "Agriculture and Climate Change",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈægrɪkʌltʃər ənd ˈklaɪmət tʃeɪndʒ",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈægrɪkʌltʃər ənd ˈklaɪmət tʃeɪndʒ",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "climate change",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈklaɪmət tʃeɪndʒ",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈklaɪmət tʃeɪndʒ",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "agricultural productions",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˌægrɪˈkʌltʃərəl prəˈdʌkʃnz",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˌægrɪˈkʌltʃərəl prəˈdʌkʃnz",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "facing hunger in Africa",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈfeɪsɪŋ ˈhʌŋgər ɪn ˈæfrɪkə",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈfeɪsɪŋ ˈhʌŋgər ɪn ˈæfrɪkə",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "less production and less food",
-      "pronunciation": {
-        "british": {
-          "ipa": "les prəˈdʌkʃn ənd les fuːd",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "les prəˈdʌkʃn ənd les fuːd",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "difficult to deal with climate change",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈdɪfɪkəlt tə diːl wɪð ˈklaɪmət tʃeɪndʒ",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈdɪfɪkəlt tə diːl wɪð ˈklaɪmət tʃeɪndʒ",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "effects on world economy",
-      "pronunciation": {
-        "british": {
-          "ipa": "ɪˈfekts ɒn wɜːld iˈkɒnəmi",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ɪˈfekts ɒn wɜːld iˈkɒnəmi",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "not suitable for food production",
-      "pronunciation": {
-        "british": {
-          "ipa": "nɒt ˈsuːtəbl fə fuːd prəˈdʌkʃn",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "nɒt ˈsuːtəbl fə fuːd prəˈdʌkʃn",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "extreme weather conditions",
-      "pronunciation": {
-        "british": {
-          "ipa": "ɪkˈstriːm ˈweðə kənˈdɪʃnz",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ɪkˈstriːm ˈweðə kənˈdɪʃnz",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "a continuous decline in food supply",
-      "pronunciation": {
-        "british": {
-          "ipa": "ə kənˈtɪnjuəs dɪˈklaɪn ɪn fuːd səˈplaɪ",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ə kənˈtɪnjuəs dɪˈklaɪn ɪn fuːd səˈplaɪ",
           "phonetic": ""
         }
       },
@@ -6109,134 +5149,6 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "Overfishing",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˌəʊvəˈfɪʃɪŋ",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˌəʊvəˈfɪʃɪŋ",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "aquaculture",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈækwəkʌltʃə",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈækwəkʌltʃə",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "the farming of fish",
-      "pronunciation": {
-        "british": {
-          "ipa": "ðə ˈfɑːmɪŋ əv fɪʃ",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ðə ˈfɑːmɪŋ əv fɪʃ",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "the sources of human protein",
-      "pronunciation": {
-        "british": {
-          "ipa": "ðə ˈsɔːsɪz əv ˈhjuːmən ˈprəʊtiːn",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ðə ˈsɔːsɪz əv ˈhjuːmən ˈprəʊtiːn",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "growth in aquaculture production",
-      "pronunciation": {
-        "british": {
-          "ipa": "grəʊθ ɪn ˈækwəkʌltʃə prəˈdʌkʃn",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "grəʊθ ɪn ˈækwəkʌltʃə prəˈdʌkʃn",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "modern food supply",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈmɒdn fuːd səˈplaɪ",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈmɒdn fuːd səˈplaɪ",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "food production activity",
-      "pronunciation": {
-        "british": {
-          "ipa": "fuːd prəˈdʌkʃn ækˈtɪvəti",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "fuːd prəˈdʌkʃn ækˈtɪvəti",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "contributions to human diet",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˌkɒntrɪˈbjuːʃnz tə ˈhjuːmən ˈdaɪət",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˌkɒntrɪˈbjuːʃnz tə ˈhjuːmən ˈdaɪət",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
       "english": "Happiness & Social Relations",
       "pronunciation": {
         "british": {
@@ -6597,22 +5509,6 @@
         },
         "american": {
           "ipa": "ə hɑːd ˈprɒbləm",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "A New Weapon",
-      "pronunciation": {
-        "british": {
-          "ipa": "ə njuː ˈwepən",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ə njuː ˈwepən",
           "phonetic": ""
         }
       },
@@ -7149,22 +6045,6 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "Visual Description",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˌvɪʒuəl dɪˈskrɪpʃn",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˌvɪʒuəl dɪˈskrɪpʃn",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
       "english": "Early Robot",
       "pronunciation": {
         "british": {
@@ -7173,38 +6053,6 @@
         },
         "american": {
           "ipa": "ˈɜːli ˈrəʊbɒt",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "The Best Rice",
-      "pronunciation": {
-        "british": {
-          "ipa": "ðə best raɪs",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ðə best raɪs",
-          "phonetic": ""
-        }
-      },
-      "difficulty": "hard",
-      "category": "pte-rl-vocabulary",
-      "source": "pte-rl-vocabulary-with-ipa"
-    },
-    {
-      "english": "Solar Energy",
-      "pronunciation": {
-        "british": {
-          "ipa": "ˈsəʊlər ˈenədʒi",
-          "phonetic": ""
-        },
-        "american": {
-          "ipa": "ˈsəʊlər ˈenədʒi",
           "phonetic": ""
         }
       },
@@ -7245,14 +6093,14 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "Prices of Semiconductors",
+      "english": "the Straight Salary plans",
       "pronunciation": {
         "british": {
-          "ipa": "ˈpraɪsɪz əv ˌsemikənˈdʌktəz",
+          "ipa": "ðə streɪt ˈsæləri plænz",
           "phonetic": ""
         },
         "american": {
-          "ipa": "ˈpraɪsɪz əv ˌsemikənˈdʌktəz",
+          "ipa": "ðə streɪt ˈsæləri plænz",
           "phonetic": ""
         }
       },
@@ -7261,14 +6109,14 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "economic growth",
+      "english": "pay the sales people",
       "pronunciation": {
         "british": {
-          "ipa": "ˌiːkəˈnɒmɪk grəʊθ",
+          "ipa": "peɪ ðə seɪlz ˈpiːpl",
           "phonetic": ""
         },
         "american": {
-          "ipa": "ˌiːkəˈnɒmɪk grəʊθ",
+          "ipa": "peɪ ðə seɪlz ˈpiːpl",
           "phonetic": ""
         }
       },
@@ -7277,14 +6125,14 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "flash chips",
+      "english": "normal people",
       "pronunciation": {
         "british": {
-          "ipa": "flæʃ tʃɪps",
+          "ipa": "ˈnɔːml ˈpiːpl",
           "phonetic": ""
         },
         "american": {
-          "ipa": "flæʃ tʃɪps",
+          "ipa": "ˈnɔːml ˈpiːpl",
           "phonetic": ""
         }
       },
@@ -7293,14 +6141,14 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "store data",
+      "english": "without any bonus or commissions",
       "pronunciation": {
         "british": {
-          "ipa": "stɔː ˈdeɪtə",
+          "ipa": "wɪˈðaʊt ˈeni ˈbəʊnəs ɔː kəˈmɪʃnz",
           "phonetic": ""
         },
         "american": {
-          "ipa": "stɔː ˈdeɪtə",
+          "ipa": "wɪˈðaʊt ˈeni ˈbəʊnəs ɔː kəˈmɪʃnz",
           "phonetic": ""
         }
       },
@@ -7309,14 +6157,14 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "home prices",
+      "english": "smaller sales teams",
       "pronunciation": {
         "british": {
-          "ipa": "həʊm ˈpraɪsɪz",
+          "ipa": "ˈsmɔːlə seɪlz tiːmz",
           "phonetic": ""
         },
         "american": {
-          "ipa": "həʊm ˈpraɪsɪz",
+          "ipa": "ˈsmɔːlə seɪlz tiːmz",
           "phonetic": ""
         }
       },
@@ -7325,14 +6173,14 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "oversupply",
+      "english": "offer no motivation",
       "pronunciation": {
         "british": {
-          "ipa": "ˌəʊvəsəˈplaɪ",
+          "ipa": "ˈɒfə nəʊ ˌməʊtɪˈveɪʃn",
           "phonetic": ""
         },
         "american": {
-          "ipa": "ˌəʊvəsəˈplaɪ",
+          "ipa": "ˈɒfə nəʊ ˌməʊtɪˈveɪʃn",
           "phonetic": ""
         }
       },
@@ -7341,14 +6189,14 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "shrinking demand",
+      "english": "the Commission Only plans",
       "pronunciation": {
         "british": {
-          "ipa": "ˈʃrɪŋkɪŋ dɪˈmɑːnd",
+          "ipa": "ðə kəˈmɪʃn ˈəʊnli plænz",
           "phonetic": ""
         },
         "american": {
-          "ipa": "ˈʃrɪŋkɪŋ dɪˈmɑːnd",
+          "ipa": "ðə kəˈmɪʃn ˈəʊnli plænz",
           "phonetic": ""
         }
       },
@@ -7357,14 +6205,14 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "a gloomy economic outlook",
+      "english": "no guarantee of income",
       "pronunciation": {
         "british": {
-          "ipa": "ə ˈgluːmi ˌiːkəˈnɒmɪk ˈaʊtlʊk",
+          "ipa": "nəʊ ˌɡærənˈtiː əv ˈɪnkʌm",
           "phonetic": ""
         },
         "american": {
-          "ipa": "ə ˈgluːmi ˌiːkəˈnɒmɪk ˈaʊtlʊk",
+          "ipa": "nəʊ ˌɡærənˈtiː əv ˈɪnkʌm",
           "phonetic": ""
         }
       },
@@ -7373,14 +6221,14 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "factors behind this price fall",
+      "english": "provide better value",
       "pronunciation": {
         "british": {
-          "ipa": "ˈfæktəz bɪˈhaɪnd ðɪs praɪs fɔːl",
+          "ipa": "prəˈvaɪd ˈbetə ˈvæljuː",
           "phonetic": ""
         },
         "american": {
-          "ipa": "ˈfæktəz bɪˈhaɪnd ðɪs praɪs fɔːl",
+          "ipa": "prəˈvaɪd ˈbetə ˈvæljuː",
           "phonetic": ""
         }
       },
@@ -7389,14 +6237,14 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "the average price",
+      "english": "attract the most top-performing sales professionals",
       "pronunciation": {
         "british": {
-          "ipa": "ði ˈævərɪdʒ praɪs",
+          "ipa": "əˈtrækt ðə məʊst ˌtɒp pəˈfɔːmɪŋ seɪlz prəˈfeʃənlz",
           "phonetic": ""
         },
         "american": {
-          "ipa": "ði ˈævərɪdʒ praɪs",
+          "ipa": "əˈtrækt ðə məʊst ˌtɒp pəˈfɔːmɪŋ seɪlz prəˈfeʃənlz",
           "phonetic": ""
         }
       },
@@ -7405,14 +6253,14 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "chip makers",
+      "english": "lead to aggression",
       "pronunciation": {
         "british": {
-          "ipa": "tʃɪp ˈmeɪkəz",
+          "ipa": "liːd tə əˈɡreʃn",
           "phonetic": ""
         },
         "american": {
-          "ipa": "tʃɪp ˈmeɪkəz",
+          "ipa": "liːd tə əˈɡreʃn",
           "phonetic": ""
         }
       },
@@ -7421,14 +6269,14 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "chip production",
+      "english": "the low income security",
       "pronunciation": {
         "british": {
-          "ipa": "tʃɪp prəˈdʌkʃn",
+          "ipa": "ðə ləʊ ˈɪnkʌm sɪˈkjʊərəti",
           "phonetic": ""
         },
         "american": {
-          "ipa": "tʃɪp prəˈdʌkʃn",
+          "ipa": "ðə ləʊ ˈɪnkʌm sɪˈkjʊərəti",
           "phonetic": ""
         }
       },
@@ -7437,14 +6285,14 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "price could rise",
+      "english": "Salary plus commission sales compensation plans",
       "pronunciation": {
         "british": {
-          "ipa": "praɪs kʊd raɪz",
+          "ipa": "ˈsæləri plʌs kəˈmɪʃn seɪlz ˌkɒmpenˈseɪʃn plænz",
           "phonetic": ""
         },
         "american": {
-          "ipa": "praɪs kʊd raɪz",
+          "ipa": "ˈsæləri plʌs kəˈmɪʃn seɪlz ˌkɒmpenˈseɪʃn plænz",
           "phonetic": ""
         }
       },
@@ -7453,14 +6301,4398 @@
       "source": "pte-rl-vocabulary-with-ipa"
     },
     {
-      "english": "a growing demand",
+      "english": "a lower base salary",
       "pronunciation": {
         "british": {
-          "ipa": "ə ˈgrəʊɪŋ dɪˈmɑːnd",
+          "ipa": "ə ˈləʊə beɪs ˈsæləri",
           "phonetic": ""
         },
         "american": {
-          "ipa": "ə ˈgrəʊɪŋ dɪˈmɑːnd",
+          "ipa": "ə ˈləʊə beɪs ˈsæləri",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the majority of the total compensation",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə məˈdʒɒrəti əv ðə ˈtəʊtl ˌkɒmpenˈseɪʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə məˈdʒɒrəti əv ðə ˈtəʊtl ˌkɒmpenˈseɪʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "increase productivity",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪnˈkriːs ˌprɒdʌkˈtɪvəti",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɪnˈkriːs ˌprɒdʌkˈtɪvəti",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "more stability",
+      "pronunciation": {
+        "british": {
+          "ipa": "mɔː stəˈbɪləti",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "mɔː stəˈbɪləti",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "more complex to administrate",
+      "pronunciation": {
+        "british": {
+          "ipa": "mɔː ˈkɒmpleks tə ədˈmɪnɪstreɪt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "mɔː ˈkɒmpleks tə ədˈmɪnɪstreɪt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a great surgeon in Britain",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə greɪt ˈsɜːdʒən ɪn ˈbrɪtn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə greɪt ˈsɜːdʒən ɪn ˈbrɪtn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "Joseph Lister",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdʒəʊzɪf ˈlɪstə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈdʒəʊzɪf ˈlɪstə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "well known",
+      "pronunciation": {
+        "british": {
+          "ipa": "wel nəʊn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "wel nəʊn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "introduced carbolic acid",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɪntrəˈdjuːst kɑːˈbɒlɪk ˈæsɪd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌɪntrəˈdjuːst kɑːˈbɒlɪk ˈæsɪd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "sterilize surgical instruments",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsterəlaɪz ˈsɜːdʒɪkl ˈɪnstrəmənts",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈsterəlaɪz ˈsɜːdʒɪkl ˈɪnstrəmənts",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "clean wounds",
+      "pronunciation": {
+        "british": {
+          "ipa": "kliːn wuːndz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "kliːn wuːndz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a reduction in infections",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə rɪˈdʌkʃn ɪn ɪnˈfekʃnz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə rɪˈdʌkʃn ɪn ɪnˈfekʃnz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "made surgery safer",
+      "pronunciation": {
+        "british": {
+          "ipa": "meɪd ˈsɜːdʒəri ˈseɪfə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "meɪd ˈsɜːdʒəri ˈseɪfə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the father of modern surgery",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈfɑːðə əv ˈmɒdn ˈsɜːdʒəri",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈfɑːðə əv ˈmɒdn ˈsɜːdʒəri",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "achievement in medicine",
+      "pronunciation": {
+        "british": {
+          "ipa": "əˈtʃiːvmənt ɪn ˈmedsn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "əˈtʃiːvmənt ɪn ˈmedsn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the change",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə tʃeɪndʒ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə tʃeɪndʒ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "economic structure in Europe",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌiːkəˈnɒmɪk ˈstrʌktʃə ɪn ˈjʊərəp",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌiːkəˈnɒmɪk ˈstrʌktʃə ɪn ˈjʊərəp",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the 19th century",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˌnaɪnˈtiːnθ ˈsentʃəri",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˌnaɪnˈtiːnθ ˈsentʃəri",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the industrial revolution",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði ɪnˈdʌstriəl ˌrevəˈluːʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ði ɪnˈdʌstriəl ˌrevəˈluːʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "changed dramatically",
+      "pronunciation": {
+        "british": {
+          "ipa": "tʃeɪndʒd drəˈmætɪkli",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "tʃeɪndʒd drəˈmætɪkli",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "lots of machinery",
+      "pronunciation": {
+        "british": {
+          "ipa": "lɒts əv məˈʃiːnəri",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "lɒts əv məˈʃiːnəri",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "manufacturing",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌmænjəˈfæktʃərɪŋ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌmænjəˈfæktʃərɪŋ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the circulation for goods and services",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˌsɜːkjəˈleɪʃn fə ɡʊdz ənd ˈsɜːvɪsɪz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˌsɜːkjəˈleɪʃn fə ɡʊdz ənd ˈsɜːvɪsɪz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "increased significantly",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪnˈkriːst sɪɡˈnɪfɪkəntli",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɪnˈkriːst sɪɡˈnɪfɪkəntli",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the middle class expansion",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈmɪdl klɑːs ɪkˈspænʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈmɪdl klɑːs ɪkˈspænʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "further accumulation",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈfɜːðə əˌkjuːmjəˈleɪʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈfɜːðə əˌkjuːmjəˈleɪʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "social wealth",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsəʊʃl welθ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈsəʊʃl welθ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a four-dimension space",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˈfɔː daɪˈmenʃn speɪs",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə ˈfɔː daɪˈmenʃn speɪs",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "longitude",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈlɒŋɡɪtjuːd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈlɒŋɡɪtjuːd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "altitude",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈæltɪtjuːd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈæltɪtjuːd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "latitude",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈlætɪtjuːd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈlætɪtjuːd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "time",
+      "pronunciation": {
+        "british": {
+          "ipa": "taɪm",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "taɪm",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "describe anything in space",
+      "pronunciation": {
+        "british": {
+          "ipa": "dɪˈskraɪb ˈeniθɪŋ ɪn speɪs",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "dɪˈskraɪb ˈeniθɪŋ ɪn speɪs",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "at any time",
+      "pronunciation": {
+        "british": {
+          "ipa": "ət ˈeni taɪm",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ət ˈeni taɪm",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "describe an event",
+      "pronunciation": {
+        "british": {
+          "ipa": "dɪˈskraɪb ən ɪˈvent",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "dɪˈskraɪb ən ɪˈvent",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "date",
+      "pronunciation": {
+        "british": {
+          "ipa": "deɪt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "deɪt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "The Silk Road",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə sɪlk rəʊd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə sɪlk rəʊd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "what we thought",
+      "pronunciation": {
+        "british": {
+          "ipa": "wɒt wiː θɔːt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "wɒt wiː θɔːt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "travelled in groups",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈtrævld ɪn ɡruːps",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈtrævld ɪn ɡruːps",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "other countries",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈʌðə ˈkʌntriz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈʌðə ˈkʌntriz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "changed things",
+      "pronunciation": {
+        "british": {
+          "ipa": "tʃeɪndʒd θɪŋz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "tʃeɪndʒd θɪŋz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "came back",
+      "pronunciation": {
+        "british": {
+          "ipa": "keɪm bæk",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "keɪm bæk",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "side groups",
+      "pronunciation": {
+        "british": {
+          "ipa": "saɪd ɡruːps",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "saɪd ɡruːps",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "India",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɪndiə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈɪndiə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the Amber Route",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði ˈæmbə ruːt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ði ˈæmbə ruːt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "gift changing",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɡɪft ˈtʃeɪndʒɪŋ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɡɪft ˈtʃeɪndʒɪŋ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "live in a world",
+      "pronunciation": {
+        "british": {
+          "ipa": "lɪv ɪn ə wɜːld",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "lɪv ɪn ə wɜːld",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "affected by Sigmund Freud",
+      "pronunciation": {
+        "british": {
+          "ipa": "əˈfektɪd baɪ ˈsɪɡmənd frɔɪd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "əˈfektɪd baɪ ˈsɪɡmənd frɔɪd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the most famous psychologist",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə məʊst ˈfeɪməs saɪˈkɒlədʒɪst",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə məʊst ˈfeɪməs saɪˈkɒlədʒɪst",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a profound influence",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə prəˈfaʊnd ˈɪnfluəns",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə prəˈfaʊnd ˈɪnfluəns",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the 20th and 21st century",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈtwentiəθ ənd ˈtwenti ˈfɜːst ˈsentʃəri",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈtwentiəθ ənd ˈtwenti ˈfɜːst ˈsentʃəri",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "born in the 1850s",
+      "pronunciation": {
+        "british": {
+          "ipa": "bɔːn ɪn ðə ˌeɪtiːn ˈfɪftiz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "bɔːn ɪn ðə ˌeɪtiːn ˈfɪftiz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "Vienna",
+      "pronunciation": {
+        "british": {
+          "ipa": "viˈenə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "viˈenə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "London",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈlʌndən",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈlʌndən",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the beginning of World War two",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə bɪˈɡɪnɪŋ əv wɜːld wɔː tuː",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə bɪˈɡɪnɪŋ əv wɜːld wɔː tuː",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "an encompassing theory of mind",
+      "pronunciation": {
+        "british": {
+          "ipa": "ən ɪnˈkʌmpəsɪŋ ˈθɪəri əv maɪnd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ən ɪnˈkʌmpəsɪŋ ˈθɪəri əv maɪnd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the second edition",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈsekənd ɪˈdɪʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈsekənd ɪˈdɪʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "second part",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsekənd pɑːt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈsekənd pɑːt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "younger children",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈjʌŋɡə ˈtʃɪldrən",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈjʌŋɡə ˈtʃɪldrən",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "new part",
+      "pronunciation": {
+        "british": {
+          "ipa": "njuː pɑːt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "njuː pɑːt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "hard",
+      "pronunciation": {
+        "british": {
+          "ipa": "hɑːd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "hɑːd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a robot",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˈrəʊbɒt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə ˈrəʊbɒt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "complete a task",
+      "pronunciation": {
+        "british": {
+          "ipa": "kəmˈpliːt ə tɑːsk",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "kəmˈpliːt ə tɑːsk",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "easy for us",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈiːzi fə ʌs",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈiːzi fə ʌs",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "see a person",
+      "pronunciation": {
+        "british": {
+          "ipa": "siː ə ˈpɜːsn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "siː ə ˈpɜːsn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a camera",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˈkæmərə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə ˈkæmərə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "capture pixels",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈkæptʃə ˈpɪkslz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈkæptʃə ˈpɪkslz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "transform into an image",
+      "pronunciation": {
+        "british": {
+          "ipa": "trænsˈfɔːm ˈɪntə ən ˈɪmɪdʒ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "trænsˈfɔːm ˈɪntə ən ˈɪmɪdʒ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "not easy",
+      "pronunciation": {
+        "british": {
+          "ipa": "nɒt ˈiːzi",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "nɒt ˈiːzi",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "design a robot to do tasks",
+      "pronunciation": {
+        "british": {
+          "ipa": "dɪˈzaɪn ə ˈrəʊbɒt tə duː tɑːsks",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "dɪˈzaɪn ə ˈrəʊbɒt tə duː tɑːsks",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "two determinants",
+      "pronunciation": {
+        "british": {
+          "ipa": "tuː dɪˈtɜːmɪnənts",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "tuː dɪˈtɜːmɪnənts",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "human's behavior",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈhjuːmənz bɪˈheɪvjə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈhjuːmənz bɪˈheɪvjə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "internal and external factors",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪnˈtɜːnl ənd ɪkˈstɜːnl ˈfæktəz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɪnˈtɜːnl ənd ɪkˈstɜːnl ˈfæktəz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "personal factor",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈpɜːsənl ˈfæktə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈpɜːsənl ˈfæktə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "people's belief",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈpiːplz bɪˈliːf",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈpiːplz bɪˈliːf",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "individual thinking",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɪndɪˈvɪdʒuəl ˈθɪŋkɪŋ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌɪndɪˈvɪdʒuəl ˈθɪŋkɪŋ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "environmental factor",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪnˌvaɪrənˈmentl ˈfæktə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɪnˌvaɪrənˈmentl ˈfæktə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "temperature",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈtemprətʃə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈtemprətʃə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "air pressure",
+      "pronunciation": {
+        "british": {
+          "ipa": "eə ˈpreʃə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "eə ˈpreʃə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "think about them",
+      "pronunciation": {
+        "british": {
+          "ipa": "θɪŋk əˈbaʊt ðəm",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "θɪŋk əˈbaʊt ðəm",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "determined by themselves and the environment",
+      "pronunciation": {
+        "british": {
+          "ipa": "dɪˈtɜːmɪnd baɪ ðəmˈselvz ənd ði ɪnˈvaɪərənmənt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "dɪˈtɜːmɪnd baɪ ðəmˈselvz ənd ði ɪnˈvaɪərənmənt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "wind turbine",
+      "pronunciation": {
+        "british": {
+          "ipa": "wɪnd ˈtɜːbaɪn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "wɪnd ˈtɜːbaɪn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a device",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə dɪˈvaɪs",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə dɪˈvaɪs",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "convert wind into mechanical movement",
+      "pronunciation": {
+        "british": {
+          "ipa": "kənˈvɜːt wɪnd ˈɪntə mɪˈkænɪkl ˈmuːvmənt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "kənˈvɜːt wɪnd ˈɪntə mɪˈkænɪkl ˈmuːvmənt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "power water pump",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈpaʊər ˈwɔːtə pʌmp",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈpaʊər ˈwɔːtə pʌmp",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "electricity generator",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪˌlekˈtrɪsəti ˈdʒenəreɪtə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɪˌlekˈtrɪsəti ˈdʒenəreɪtə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "depend on the wind speed",
+      "pronunciation": {
+        "british": {
+          "ipa": "dɪˈpend ɒn ðə wɪnd spiːd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "dɪˈpend ɒn ðə wɪnd spiːd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the number of sails",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈnʌmbə əv seɪlz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈnʌmbə əv seɪlz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the area of the sails",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði ˈeəriə əv ðə seɪlz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ði ˈeəriə əv ðə seɪlz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the angle",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði ˈæŋɡl",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ði ˈæŋɡl",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "hits and turn the turbine blades",
+      "pronunciation": {
+        "british": {
+          "ipa": "hɪts ənd tɜːn ðə ˈtɜːbaɪn bleɪdz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "hɪts ənd tɜːn ðə ˈtɜːbaɪn bleɪdz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "bend",
+      "pronunciation": {
+        "british": {
+          "ipa": "bend",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "bend",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "wind power",
+      "pronunciation": {
+        "british": {
+          "ipa": "wɪnd ˈpaʊər",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "wɪnd ˈpaʊər",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the possibility",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˌpɒsəˈbɪləti",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˌpɒsəˈbɪləti",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "existence of other cosmic civilizations",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪɡˈzɪstəns əv ˈʌðə ˈkɒzmɪk ˌsɪvəlaɪˈzeɪʃnz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɪɡˈzɪstəns əv ˈʌðə ˈkɒzmɪk ˌsɪvəlaɪˈzeɪʃnz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "every year",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈevri jɪə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈevri jɪə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "7 stars be created",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsevn stɑːz bi kriˈeɪtɪd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈsevn stɑːz bi kriˈeɪtɪd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "most planets around them",
+      "pronunciation": {
+        "british": {
+          "ipa": "məʊst ˈplænɪts əˈraʊnd ðəm",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "məʊst ˈplænɪts əˈraʊnd ðəm",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "either too hot or too cold",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈaɪðə tuː hɒt ɔː tuː kəʊld",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈaɪðə tuː hɒt ɔː tuː kəʊld",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "20% of all planets",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈtwenti pə ˈsent əv ɔːl ˈplænɪts",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈtwenti pə ˈsent əv ɔːl ˈplænɪts",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "meet all necessary criteria",
+      "pronunciation": {
+        "british": {
+          "ipa": "miːt ɔːl ˈnesəsəri kraɪˈtɪəriə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "miːt ɔːl ˈnesəsəri kraɪˈtɪəriə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "have chance to have life",
+      "pronunciation": {
+        "british": {
+          "ipa": "həv tʃɑːns tə həv laɪf",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "həv tʃɑːns tə həv laɪf",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the change of appearance of life",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə tʃeɪndʒ əv əˈpɪərəns əv laɪf",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə tʃeɪndʒ əv əˈpɪərəns əv laɪf",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "hard to find",
+      "pronunciation": {
+        "british": {
+          "ipa": "hɑːd tə faɪnd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "hɑːd tə faɪnd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "car pollution in Washington",
+      "pronunciation": {
+        "british": {
+          "ipa": "kɑː pəˈluːʃn ɪn ˈwɒʃɪŋtən",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "kɑː pəˈluːʃn ɪn ˈwɒʃɪŋtən",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "change the transportation",
+      "pronunciation": {
+        "british": {
+          "ipa": "tʃeɪndʒ ðə ˌtrænspɔːˈteɪʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "tʃeɪndʒ ðə ˌtrænspɔːˈteɪʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the need",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə niːd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə niːd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "reduce the use of cars",
+      "pronunciation": {
+        "british": {
+          "ipa": "rɪˈdjuːs ði juːz əv kɑːz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "rɪˈdjuːs ði juːz əv kɑːz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "glass ceiling",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɡlɑːs ˈsiːlɪŋ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɡlɑːs ˈsiːlɪŋ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a metaphor",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˈmetəfə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə ˈmetəfə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "represent an invisible barrier",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌreprɪˈzent ən ɪnˈvɪzəbl ˈbæriə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌreprɪˈzent ən ɪnˈvɪzəbl ˈbæriə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a given demographic",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˈɡɪvn ˌdeməˈɡræfɪk",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə ˈɡɪvn ˌdeməˈɡræfɪk",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "minorities",
+      "pronunciation": {
+        "british": {
+          "ipa": "maɪˈnɒrətiz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "maɪˈnɒrətiz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "rising beyond a certain level",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈraɪzɪŋ bɪˈjɒnd ə ˈsɜːtn ˈlevl",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈraɪzɪŋ bɪˈjɒnd ə ˈsɜːtn ˈlevl",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "hierarchy",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈhaɪərɑːki",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈhaɪərɑːki",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "women role",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈwɪmɪn rəʊl",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈwɪmɪn rəʊl",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "leadership in surgery",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈliːdəʃɪp ɪn ˈsɜːdʒəri",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈliːdəʃɪp ɪn ˈsɜːdʒəri",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "making decisions",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈmeɪkɪŋ dɪˈsɪʒnz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈmeɪkɪŋ dɪˈsɪʒnz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "many kinds of equipment",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈmeni kaɪndz əv ɪˈkwɪpmənt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈmeni kaɪndz əv ɪˈkwɪpmənt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "telescope",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈtelɪskəʊp",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈtelɪskəʊp",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "placed in deserts and mountains",
+      "pronunciation": {
+        "british": {
+          "ipa": "pleɪst ɪn ˈdezəts ənd ˈmaʊntənz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "pleɪst ɪn ˈdezəts ənd ˈmaʊntənz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "as high as possible",
+      "pronunciation": {
+        "british": {
+          "ipa": "əz haɪ əz ˈpɒsəbl",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "əz haɪ əz ˈpɒsəbl",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the space",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə speɪs",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə speɪs",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "Hubble Telescope",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈhʌbl ˈtelɪskəʊp",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈhʌbl ˈtelɪskəʊp",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "transmitted much information",
+      "pronunciation": {
+        "british": {
+          "ipa": "trænzˈmɪtɪd mʌtʃ ˌɪnfəˈmeɪʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "trænzˈmɪtɪd mʌtʃ ˌɪnfəˈmeɪʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the universe",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði ˈjuːnɪvɜːs",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ði ˈjuːnɪvɜːs",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a better understanding",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˈbetə ˌʌndəˈstændɪŋ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə ˈbetə ˌʌndəˈstændɪŋ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "forget things everyday",
+      "pronunciation": {
+        "british": {
+          "ipa": "fəˈɡet θɪŋz ˈevrideɪ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "fəˈɡet θɪŋz ˈevrideɪ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "experiences",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪkˈspɪəriənsɪz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɪkˈspɪəriənsɪz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "biological forgetting",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌbaɪəˈlɒdʒɪkl fəˈɡetɪŋ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌbaɪəˈlɒdʒɪkl fəˈɡetɪŋ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "remembering is hard",
+      "pronunciation": {
+        "british": {
+          "ipa": "rɪˈmembərɪŋ ɪz hɑːd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "rɪˈmembərɪŋ ɪz hɑːd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "overcome",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌəʊvəˈkʌm",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌəʊvəˈkʌm",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "humans' memory",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈhjuːmənz ˈmeməri",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈhjuːmənz ˈmeməri",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "not fixed",
+      "pronunciation": {
+        "british": {
+          "ipa": "nɒt fɪkst",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "nɒt fɪkst",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "be reconstructed",
+      "pronunciation": {
+        "british": {
+          "ipa": "bi ˌriːkənˈstrʌktɪd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "bi ˌriːkənˈstrʌktɪd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the past",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə pɑːst",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə pɑːst",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the ancestors",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði ˈænsestəz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ði ˈænsestəz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "improve memory",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪmˈpruːv ˈmeməri",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɪmˈpruːv ˈmeməri",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "studying animal behavior",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈstʌdiɪŋ ˈænɪml bɪˈheɪvjə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈstʌdiɪŋ ˈænɪml bɪˈheɪvjə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "reasons",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈriːznz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈriːznz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "interested in understanding",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɪntrəstɪd ɪn ˌʌndəˈstændɪŋ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈɪntrəstɪd ɪn ˌʌndəˈstændɪŋ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "why animals do what they do",
+      "pronunciation": {
+        "british": {
+          "ipa": "waɪ ˈænɪmlz duː wɒt ðeɪ duː",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "waɪ ˈænɪmlz duː wɒt ðeɪ duː",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "conservation biologist",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌkɒnsəˈveɪʃn baɪˈɒlədʒɪst",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌkɒnsəˈveɪʃn baɪˈɒlədʒɪst",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "save animals",
+      "pronunciation": {
+        "british": {
+          "ipa": "seɪv ˈænɪmlz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "seɪv ˈænɪmlz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "social or solitary",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsəʊʃl ɔː ˈsɒlətri",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈsəʊʃl ɔː ˈsɒlətri",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "predict the research outcome",
+      "pronunciation": {
+        "british": {
+          "ipa": "prɪˈdɪkt ðə rɪˈsɜːtʃ ˈaʊtkʌm",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "prɪˈdɪkt ðə rɪˈsɜːtʃ ˈaʊtkʌm",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "lead to the revolution of neuron biology",
+      "pronunciation": {
+        "british": {
+          "ipa": "liːd tə ðə ˌrevəˈluːʃn əv ˈnjʊərɒn baɪˈɒlədʒi",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "liːd tə ðə ˌrevəˈluːʃn əv ˈnjʊərɒn baɪˈɒlədʒi",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the ninth edition",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə naɪnθ ɪˈdɪʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə naɪnθ ɪˈdɪʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "how fast this field is developing",
+      "pronunciation": {
+        "british": {
+          "ipa": "haʊ fɑːst ðɪs fiːld ɪz dɪˈveləpɪŋ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "haʊ fɑːst ðɪs fiːld ɪz dɪˈveləpɪŋ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a lot of new developments",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə lɒt əv njuː dɪˈveləpmənts",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə lɒt əv njuː dɪˈveləpmənts",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "celebrity portrait",
+      "pronunciation": {
+        "british": {
+          "ipa": "səˈlebrəti ˈpɔːtreɪt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "səˈlebrəti ˈpɔːtreɪt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the reason for its fame",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈriːzn fə ɪts feɪm",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈriːzn fə ɪts feɪm",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a portrait of Julius Caesar",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˈpɔːtreɪt əv ˈdʒuːliəs ˈsiːzə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə ˈpɔːtreɪt əv ˈdʒuːliəs ˈsiːzə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "carved from life in his own lifetime",
+      "pronunciation": {
+        "british": {
+          "ipa": "kɑːvd frəm laɪf ɪn hɪz əʊn ˈlaɪftaɪm",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "kɑːvd frəm laɪf ɪn hɪz əʊn ˈlaɪftaɪm",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "doesn't look like",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdʌznt lʊk laɪk",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈdʌznt lʊk laɪk",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "other Caesar's portraits",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈʌðə ˈsiːzəz ˈpɔːtreɪts",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈʌðə ˈsiːzəz ˈpɔːtreɪts",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "taken to be a sign",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈteɪkən tə bi ə saɪn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈteɪkən tə bi ə saɪn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the statue's authenticity",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈstætʃuːz ˌɔːθenˈtɪsəti",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈstætʃuːz ˌɔːθenˈtɪsəti",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the system of law",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈsɪstəm əv lɔː",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈsɪstəm əv lɔː",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "independence",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɪndɪˈpendəns",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌɪndɪˈpendəns",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "justice",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdʒʌstɪs",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈdʒʌstɪs",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "procedural fairness",
+      "pronunciation": {
+        "british": {
+          "ipa": "prəˈsiːdʒərəl ˈfeənəs",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "prəˈsiːdʒərəl ˈfeənəs",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "hand in evidence",
+      "pronunciation": {
+        "british": {
+          "ipa": "hænd ɪn ˈevɪdəns",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "hænd ɪn ˈevɪdəns",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "question the other party",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈkwestʃən ði ˈʌðə ˈpɑːti",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈkwestʃən ði ˈʌðə ˈpɑːti",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "new evidence",
+      "pronunciation": {
+        "british": {
+          "ipa": "njuː ˈevɪdəns",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "njuː ˈevɪdəns",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "guarantee justice",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɡærənˈtiː ˈdʒʌstɪs",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌɡærənˈtiː ˈdʒʌstɪs",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "pictures of London's fog",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈpɪktʃəz əv ˈlʌndənz fɒɡ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈpɪktʃəz əv ˈlʌndənz fɒɡ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the city's air pollution",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈsɪtiz eə pəˈluːʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈsɪtiz eə pəˈluːʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "steam and smoke",
+      "pronunciation": {
+        "british": {
+          "ipa": "stiːm ənd sməʊk",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "stiːm ənd sməʊk",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "shot tower",
+      "pronunciation": {
+        "british": {
+          "ipa": "ʃɒt ˈtaʊə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ʃɒt ˈtaʊə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "heavily polluting industries",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈhevɪli pəˈluːtɪŋ ˈɪndəstriz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈhevɪli pəˈluːtɪŋ ˈɪndəstriz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "steamship",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈstiːmʃɪp",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈstiːmʃɪp",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "black smoke",
+      "pronunciation": {
+        "british": {
+          "ipa": "blæk sməʊk",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "blæk sməʊk",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "symbolize a thriving economy",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsɪmbəlaɪz ə ˈθraɪvɪŋ iˈkɒnəmi",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈsɪmbəlaɪz ə ˈθraɪvɪŋ iˈkɒnəmi",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "dirt and pollution",
+      "pronunciation": {
+        "british": {
+          "ipa": "dɜːt ənd pəˈluːʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "dɜːt ənd pəˈluːʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "industrial development",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪnˈdʌstriəl dɪˈveləpmənt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɪnˈdʌstriəl dɪˈveləpmənt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the purpose of museums",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈpɜːpəs əv mjuˈziːəmz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈpɜːpəs əv mjuˈziːəmz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the information age",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði ˌɪnfəˈmeɪʃn eɪdʒ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ði ˌɪnfəˈmeɪʃn eɪdʒ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a warehouse full of old, remarkable, untouchable objects",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˈweəhaʊs fʊl əv əʊld rɪˈmɑːkəbl ʌnˈtʌtʃəbl ˈɒbdʒɪkts",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə ˈweəhaʊs fʊl əv əʊld rɪˈmɑːkəbl ʌnˈtʌtʃəbl ˈɒbdʒɪkts",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "museum professionals",
+      "pronunciation": {
+        "british": {
+          "ipa": "mjuˈziːəm prəˈfeʃənlz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "mjuˈziːəm prəˈfeʃənlz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "make collections and programs work towards the purpose of education",
+      "pronunciation": {
+        "british": {
+          "ipa": "meɪk kəˈlekʃnz ənd ˈprəʊɡræmz wɜːk təˈwɔːdz ðə ˈpɜːpəs əv ˌedʒuˈkeɪʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "meɪk kəˈlekʃnz ənd ˈprəʊɡræmz wɜːk təˈwɔːdz ðə ˈpɜːpəs əv ˌedʒuˈkeɪʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "more hands-on exhibits",
+      "pronunciation": {
+        "british": {
+          "ipa": "mɔː ˌhændz ˈɒn ɪɡˈzɪbɪts",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "mɔː ˌhændz ˈɒn ɪɡˈzɪbɪts",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "becoming involved with other community organizations",
+      "pronunciation": {
+        "british": {
+          "ipa": "bɪˈkʌmɪŋ ɪnˈvɒlvd wɪð ˈʌðə kəˈmjuːnəti ˌɔːɡənaɪˈzeɪʃnz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "bɪˈkʌmɪŋ ɪnˈvɒlvd wɪð ˈʌðə kəˈmjuːnəti ˌɔːɡənaɪˈzeɪʃnz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "engage visitors and educate",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪnˈɡeɪdʒ ˈvɪzɪtəz ənd ˈedʒukeɪt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɪnˈɡeɪdʒ ˈvɪzɪtəz ənd ˈedʒukeɪt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "instruments of social change",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɪnstrəmənts əv ˈsəʊʃl tʃeɪndʒ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈɪnstrəmənts əv ˈsəʊʃl tʃeɪndʒ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "knowledge and understanding of the people",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈnɒlɪdʒ ənd ˌʌndəˈstændɪŋ əv ðə ˈpiːpl",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈnɒlɪdʒ ənd ˌʌndəˈstændɪŋ əv ðə ˈpiːpl",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "providing exhibitions and services that are relevant to people's lives",
+      "pronunciation": {
+        "british": {
+          "ipa": "prəˈvaɪdɪŋ ˌeksɪˈbɪʃnz ənd ˈsɜːvɪsɪz ðət ə ˈreləvənt tə ˈpiːplz laɪvz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "prəˈvaɪdɪŋ ˌeksɪˈbɪʃnz ənd ˈsɜːvɪsɪz ðət ə ˈreləvənt tə ˈpiːplz laɪvz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the Massive Open Online Course, or MOOC",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈmæsɪv ˈəʊpən ˌɒnˈlaɪn kɔːs ɔː muːk",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈmæsɪv ˈəʊpən ˌɒnˈlaɪn kɔːs ɔː muːk",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "teachers upload course materials online",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈtiːtʃəz ˌʌpˈləʊd kɔːs məˈtɪəriəlz ˌɒnˈlaɪn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈtiːtʃəz ˌʌpˈləʊd kɔːs məˈtɪəriəlz ˌɒnˈlaɪn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "students learn remotely",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈstjuːdnts lɜːn rɪˈməʊtli",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈstjuːdnts lɜːn rɪˈməʊtli",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "integrate book and journal information",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɪntɪɡreɪt bʊk ənd ˈdʒɜːnl ˌɪnfəˈmeɪʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈɪntɪɡreɪt bʊk ənd ˈdʒɜːnl ˌɪnfəˈmeɪʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "make resources accessible digitally",
+      "pronunciation": {
+        "british": {
+          "ipa": "meɪk rɪˈzɔːsɪz əkˈsesəbl ˈdɪdʒɪtəli",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "meɪk rɪˈzɔːsɪz əkˈsesəbl ˈdɪdʒɪtəli",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "online social interaction",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɒnˈlaɪn ˈsəʊʃl ˌɪntərˈækʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌɒnˈlaɪn ˈsəʊʃl ˌɪntərˈækʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "connect and collaborate",
+      "pronunciation": {
+        "british": {
+          "ipa": "kəˈnekt ənd kəˈlæbəreɪt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "kəˈnekt ənd kəˈlæbəreɪt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "virtual learning environments",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈvɜːtʃuəl ˈlɜːnɪŋ ɪnˈvaɪərənmənts",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈvɜːtʃuəl ˈlɜːnɪŋ ɪnˈvaɪərənmənts",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "space",
+      "pronunciation": {
+        "british": {
+          "ipa": "speɪs",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "speɪs",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the first view of Earth",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə fɜːst vjuː əv ɜːθ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə fɜːst vjuː əv ɜːθ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the blue of the oceans",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə bluː əv ði ˈəʊʃnz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə bluː əv ði ˈəʊʃnz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "orbiting the Earth every ninety minutes",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɔːbɪtɪŋ ði ɜːθ ˈevri ˈnaɪnti ˈmɪnɪts",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈɔːbɪtɪŋ ði ɜːθ ˈevri ˈnaɪnti ˈmɪnɪts",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "forty-five minutes of daylight and darkness",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌfɔːti ˈfaɪv ˈmɪnɪts əv ˈdeɪlaɪt ənd ˈdɑːknəs",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌfɔːti ˈfaɪv ˈmɪnɪts əv ˈdeɪlaɪt ənd ˈdɑːknəs",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "sixteen sunrises and sunsets",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌsɪkˈstiːn ˈsʌnraɪzɪz ənd ˈsʌnsets",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌsɪkˈstiːn ˈsʌnraɪzɪz ənd ˈsʌnsets",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "atmosphere produced the band of colors",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈætməsfɪə prəˈdjuːst ðə bænd əv ˈkʌləz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈætməsfɪə prəˈdjuːst ðə bænd əv ˈkʌləz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "west coast of Africa",
+      "pronunciation": {
+        "british": {
+          "ipa": "west kəʊst əv ˈæfrɪkə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "west kəʊst əv ˈæfrɪkə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "boundaries",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈbaʊndriz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈbaʊndriz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the immensity",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði ɪˈmensəti",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ði ɪˈmensəti",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a tiny speck of dust",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˈtaɪni spek əv dʌst",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə ˈtaɪni spek əv dʌst",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "insignificant divisions",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɪnsɪɡˈnɪfɪkənt dɪˈvɪʒnz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌɪnsɪɡˈnɪfɪkənt dɪˈvɪʒnz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "inhabitants of the same fragile planet",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪnˈhæbɪtənts əv ðə seɪm ˈfrædʒaɪl ˈplænɪt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɪnˈhæbɪtənts əv ðə seɪm ˈfrædʒaɪl ˈplænɪt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a responsibility shared by humanity",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə rɪˌspɒnsəˈbɪləti ʃeəd baɪ hjuːˈmænəti",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə rɪˌspɒnsəˈbɪləti ʃeəd baɪ hjuːˈmænəti",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "young Australians interested in buying a home",
+      "pronunciation": {
+        "british": {
+          "ipa": "jʌŋ ɒˈstreɪliənz ˈɪntrəstɪd ɪn ˈbaɪɪŋ ə həʊm",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "jʌŋ ɒˈstreɪliənz ˈɪntrəstɪd ɪn ˈbaɪɪŋ ə həʊm",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "Australia's housing affordability",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɒˈstreɪliəz ˈhaʊzɪŋ əˌfɔːdəˈbɪləti",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɒˈstreɪliəz ˈhaʊzɪŋ əˌfɔːdəˈbɪləti",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the typical housing cycle",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈtɪpɪkl ˈhaʊzɪŋ ˈsaɪkl",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈtɪpɪkl ˈhaʊzɪŋ ˈsaɪkl",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "matches the stages of life",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈmætʃɪz ðə ˈsteɪdʒɪz əv laɪf",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈmætʃɪz ðə ˈsteɪdʒɪz əv laɪf",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "live at home for much longer than they once did",
+      "pronunciation": {
+        "british": {
+          "ipa": "lɪv ət həʊm fə mʌtʃ ˈlɒŋgə ðən ðeɪ wʌns dɪd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "lɪv ət həʊm fə mʌtʃ ˈlɒŋgə ðən ðeɪ wʌns dɪd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "rent for longer",
+      "pronunciation": {
+        "british": {
+          "ipa": "rent fə ˈlɒŋgə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "rent fə ˈlɒŋgə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "saddled with a mortgage into their retirement",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsædld wɪð ə ˈmɔːɡɪdʒ ˈɪntə ðeə rɪˈtaɪəmənt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈsædld wɪð ə ˈmɔːɡɪdʒ ˈɪntə ðeə rɪˈtaɪəmənt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "Affordable rent is an elusive right",
+      "pronunciation": {
+        "british": {
+          "ipa": "əˈfɔːdəbl rent ɪz ən iˈluːsɪv raɪt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "əˈfɔːdəbl rent ɪz ən iˈluːsɪv raɪt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "low rental vacancies",
+      "pronunciation": {
+        "british": {
+          "ipa": "ləʊ ˈrentl ˈveɪkənsiz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ləʊ ˈrentl ˈveɪkənsiz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "less long-term or lifelong rental",
+      "pronunciation": {
+        "british": {
+          "ipa": "les ˌlɒŋ ˈtɜːm ɔː ˈlaɪflɒŋ ˈrentl",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "les ˌlɒŋ ˈtɜːm ɔː ˈlaɪflɒŋ ˈrentl",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "child language acquisition",
+      "pronunciation": {
+        "british": {
+          "ipa": "tʃaɪld ˈlæŋgwɪdʒ ˌækwɪˈzɪʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "tʃaɪld ˈlæŋgwɪdʒ ˌækwɪˈzɪʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "start being a child",
+      "pronunciation": {
+        "british": {
+          "ipa": "stɑːt ˈbiːɪŋ ə tʃaɪld",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "stɑːt ˈbiːɪŋ ə tʃaɪld",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the first year",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə fɜːst jɪə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə fɜːst jɪə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "perceive in the womb",
+      "pronunciation": {
+        "british": {
+          "ipa": "pəˈsiːv ɪn ðə wuːm",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "pəˈsiːv ɪn ðə wuːm",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the language around you",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈlæŋgwɪdʒ əˈraʊnd juː",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈlæŋgwɪdʒ əˈraʊnd juː",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "language acquisition starts earlier",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈlæŋgwɪdʒ ˌækwɪˈzɪʃn stɑːts ˈɜːliə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈlæŋgwɪdʒ ˌækwɪˈzɪʃn stɑːts ˈɜːliə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "no endpoint",
+      "pronunciation": {
+        "british": {
+          "ipa": "nəʊ ˈendpɔɪnt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "nəʊ ˈendpɔɪnt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "learning grammar, vocabulary",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈlɜːnɪŋ ˈɡræmə vəˈkæbjələri",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈlɜːnɪŋ ˈɡræmə vəˈkæbjələri",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "goes on for the rest of our lives",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɡəʊz ɒn fə ðə rest əv ˈaʊə laɪvz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɡəʊz ɒn fə ðə rest əv ˈaʊə laɪvz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "always something to learn",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɔːlweɪz ˈsʌmθɪŋ tə lɜːn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈɔːlweɪz ˈsʌmθɪŋ tə lɜːn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "more scope for studying it",
+      "pronunciation": {
+        "british": {
+          "ipa": "mɔː skəʊp fə ˈstʌdiɪŋ ɪt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "mɔː skəʊp fə ˈstʌdiɪŋ ɪt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the general goals of this course",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈdʒenrəl gəʊlz əv ðɪs kɔːs",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈdʒenrəl gəʊlz əv ðɪs kɔːs",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "provide a state-of-the-art introduction",
+      "pronunciation": {
+        "british": {
+          "ipa": "prəˈvaɪd ə ˌsteɪt əv ði ˈɑːt ˌɪntrəˈdʌkʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "prəˈvaɪd ə ˌsteɪt əv ði ˈɑːt ˌɪntrəˈdʌkʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "how the human mind works",
+      "pronunciation": {
+        "british": {
+          "ipa": "haʊ ðə ˈhjuːmən maɪnd wɜːks",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "haʊ ðə ˈhjuːmən maɪnd wɜːks",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "psychology",
+      "pronunciation": {
+        "british": {
+          "ipa": "saɪˈkɒlədʒi",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "saɪˈkɒlədʒi",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "five sub-areas",
+      "pronunciation": {
+        "british": {
+          "ipa": "faɪv ˈsʌb eəriəz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "faɪv ˈsʌb eəriəz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "neuroscience",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈnjʊərəʊsaɪəns",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈnjʊərəʊsaɪəns",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "developmental",
+      "pronunciation": {
+        "british": {
+          "ipa": "dɪˌveləpˈmentl",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "dɪˌveləpˈmentl",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "cognitive psychology",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈkɒɡnətɪv saɪˈkɒlədʒi",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈkɒɡnətɪv saɪˈkɒlədʒi",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "social psychology",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsəʊʃl saɪˈkɒlədʒi",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈsəʊʃl saɪˈkɒlədʒi",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "clinical psychology",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈklɪnɪkl saɪˈkɒlədʒi",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈklɪnɪkl saɪˈkɒlədʒi",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "economics and game theory",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌiːkəˈnɒmɪks ənd ɡeɪm ˈθɪəri",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌiːkəˈnɒmɪks ənd ɡeɪm ˈθɪəri",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "many other domains",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈmeni ˈʌðə dəʊˈmeɪnz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈmeni ˈʌðə dəʊˈmeɪnz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a wide-ranging course",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə ˌwaɪd ˈreɪndʒɪŋ kɔːs",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə ˌwaɪd ˈreɪndʒɪŋ kɔːs",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "how we present ourselves online",
+      "pronunciation": {
+        "british": {
+          "ipa": "haʊ wiː ˈpreznt ˌaʊəˈselvz ˌɒnˈlaɪn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "haʊ wiː ˈpreznt ˌaʊəˈselvz ˌɒnˈlaɪn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "personal social platforms",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈpɜːsənl ˈsəʊʃl ˈplætfɔːmz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈpɜːsənl ˈsəʊʃl ˈplætfɔːmz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "presenting who we are",
+      "pronunciation": {
+        "british": {
+          "ipa": "prɪˈzentɪŋ huː wiː ə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "prɪˈzentɪŋ huː wiː ə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "share our daily lives, thoughts, and experiences",
+      "pronunciation": {
+        "british": {
+          "ipa": "ʃeə ˈaʊə ˈdeɪli laɪvz θɔːts ənd ɪkˈspɪəriənsɪz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ʃeə ˈaʊə ˈdeɪli laɪvz θɔːts ənd ɪkˈspɪəriənsɪz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "write posts",
+      "pronunciation": {
+        "british": {
+          "ipa": "raɪt pəʊsts",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "raɪt pəʊsts",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "design our profiles",
+      "pronunciation": {
+        "british": {
+          "ipa": "dɪˈzaɪn ˈaʊə ˈprəʊfaɪlz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "dɪˈzaɪn ˈaʊə ˈprəʊfaɪlz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a way to show our identity",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə weɪ tə ʃəʊ ˈaʊə aɪˈdentəti",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə weɪ tə ʃəʊ ˈaʊə aɪˈdentəti",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "online sharing",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɒnˈlaɪn ˈʃeərɪŋ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˌɒnˈlaɪn ˈʃeərɪŋ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "gravity on Earth",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɡrævəti ɒn ɜːθ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈɡrævəti ɒn ɜːθ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "not the same",
+      "pronunciation": {
+        "british": {
+          "ipa": "nɒt ðə seɪm",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "nɒt ðə seɪm",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the planet",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈplænɪt",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈplænɪt",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "depends on where you are",
+      "pronunciation": {
+        "british": {
+          "ipa": "dɪˈpendz ɒn weə juː ə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "dɪˈpendz ɒn weə juː ə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "if you're on a mountain, the gravity is weaker",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪf jɔː ɒn ə ˈmaʊntən ðə ˈɡrævəti ɪz ˈwiːkə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɪf jɔː ɒn ə ˈmaʊntən ðə ˈɡrævəti ɪz ˈwiːkə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "farther away from the center of the Earth",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈfɑːðə əˈweɪ frəm ðə ˈsentə əv ði ɜːθ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈfɑːðə əˈweɪ frəm ðə ˈsentə əv ði ɜːθ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "if you're at sea level, the gravity is a bit stronger",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪf jɔː ət siː ˈlevl ðə ˈɡrævəti ɪz ə bɪt ˈstrɒŋɡə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ɪf jɔː ət siː ˈlevl ðə ˈɡrævəti ɪz ə bɪt ˈstrɒŋɡə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "closer to the Earth's center",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈkləʊsər tə ði ˈɜːθs ˈsentə",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈkləʊsər tə ði ˈɜːθs ˈsentə",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the higher you go, the less gravity you feel",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈhaɪə juː ɡəʊ ðə les ˈɡrævəti juː fiːl",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈhaɪə juː ɡəʊ ðə les ˈɡrævəti juː fiːl",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "neurons",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈnjʊərɒnz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈnjʊərɒnz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "like a gun",
+      "pronunciation": {
+        "british": {
+          "ipa": "laɪk ə ɡʌn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "laɪk ə ɡʌn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "neurons are all or nothing",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈnjʊərɒnz ə ɔːl ɔː ˈnʌθɪŋ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈnjʊərɒnz ə ɔːl ɔː ˈnʌθɪŋ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "sensation is very graded",
+      "pronunciation": {
+        "british": {
+          "ipa": "senˈseɪʃn ɪz ˈveri ˈɡreɪdɪd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "senˈseɪʃn ɪz ˈveri ˈɡreɪdɪd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "ways to code intensity",
+      "pronunciation": {
+        "british": {
+          "ipa": "weɪz tə kəʊd ɪnˈtensəti",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "weɪz tə kəʊd ɪnˈtensəti",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the number of neurons firing",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈnʌmbə əv ˈnjʊərɒnz ˈfaɪərɪŋ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈnʌmbə əv ˈnjʊərɒnz ˈfaɪərɪŋ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the more neurons the more intense",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə mɔː ˈnjʊərɒnz ðə mɔː ɪnˈtens",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə mɔː ˈnjʊərɒnz ðə mɔː ɪnˈtens",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the frequency of firing",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈfriːkwənsi əv ˈfaɪərɪŋ",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈfriːkwənsi əv ˈfaɪərɪŋ",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the pace at which human minds have evolved",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə peɪs ət wɪtʃ ˈhjuːmən maɪndz həv iˈvɒlvd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə peɪs ət wɪtʃ ˈhjuːmən maɪndz həv iˈvɒlvd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "frighteningly rapid",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈfraɪtnɪŋli ˈræpɪd",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ˈfraɪtnɪŋli ˈræpɪd",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the evolution of cognitive function and perception",
+      "pronunciation": {
+        "british": {
+          "ipa": "ði ˌiːvəˈluːʃn əv ˈkɒɡnətɪv ˈfʌŋkʃn ənd pəˈsepʃn",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ði ˌiːvəˈluːʃn əv ˈkɒɡnətɪv ˈfʌŋkʃn ənd pəˈsepʃn",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "a small number of genes",
+      "pronunciation": {
+        "british": {
+          "ipa": "ə smɔːl ˈnʌmbə əv dʒiːnz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ə smɔːl ˈnʌmbə əv dʒiːnz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the genetic differences between people",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə dʒəˈnetɪk ˈdɪfrənsɪz bɪˈtwiːn ˈpiːpl",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə dʒəˈnetɪk ˈdɪfrənsɪz bɪˈtwiːn ˈpiːpl",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "the difference between their cognitive functions",
+      "pronunciation": {
+        "british": {
+          "ipa": "ðə ˈdɪfrəns bɪˈtwiːn ðeə ˈkɒɡnətɪv ˈfʌŋkʃnz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "ðə ˈdɪfrəns bɪˈtwiːn ðeə ˈkɒɡnətɪv ˈfʌŋkʃnz",
+          "phonetic": ""
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-rl-vocabulary",
+      "source": "pte-rl-vocabulary-with-ipa"
+    },
+    {
+      "english": "responsible for the powerful minds",
+      "pronunciation": {
+        "british": {
+          "ipa": "rɪˈspɒnsəbl fə ðə ˈpaʊəfl maɪndz",
+          "phonetic": ""
+        },
+        "american": {
+          "ipa": "rɪˈspɒnsəbl fə ðə ˈpaʊəfl maɪndz",
           "phonetic": ""
         }
       },

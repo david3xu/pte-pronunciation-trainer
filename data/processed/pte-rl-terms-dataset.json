@@ -1,0 +1,1818 @@
+{
+  "metadata": {
+    "generated": "2026-12-15T07:57:40.017Z",
+    "source": "pte-rl-terms",
+    "description": "RL term typing practice targets, one topic per item",
+    "totalTopics": 86,
+    "totalTerms": 668,
+    "version": "1.0"
+  },
+  "items": [
+    {
+      "id": "rl-terms-australian-export",
+      "title": "RL 1: Australian Export",
+      "passage": "Australian Export",
+      "answer": "Australian Export",
+      "wordCount": 2,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 1,
+        "topicTitle": "Australian Export",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-flipping-a-coin",
+      "title": "RL 2: Flipping a Coin",
+      "passage": "Flipping a Coin",
+      "answer": "Flipping a Coin, settle disputes, the outcome, a matter of chance, a mechanical coin flipper, launched and lands the same way, sloppy humans, giving different outcomes, still a bias built in",
+      "wordCount": 31,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 2,
+        "topicTitle": "Flipping a Coin",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "rl-terms-inventions",
+      "title": "RL 3: Inventions",
+      "passage": "Inventions",
+      "answer": "Inventions, my research, their need to learn, along the way and the result, byproducts of the learning process, help us in teaching the subject, the vehicle for the teaching, the most stimulating and motivating to students, teaching assumption, close connection and the benefits",
+      "wordCount": 43,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 3,
+        "topicTitle": "Inventions",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "rl-terms-melatonin",
+      "title": "RL 4: Melatonin",
+      "passage": "Melatonin",
+      "answer": "Melatonin, hormone, synthesis, very small, the size of a pea in your brain, where melatonin is made, it peaks at night, darkness hormone, occurs at night, prepares you for the things, sleep and awake, darkness behavior",
+      "wordCount": 36,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 4,
+        "topicTitle": "Melatonin",
+        "termCount": 12
+      }
+    },
+    {
+      "id": "rl-terms-animal-behavior",
+      "title": "RL 5: Animal Behavior",
+      "passage": "Animal Behavior",
+      "answer": "Animal Behavior, 2 fundamental questions, proximate questions, mechanisms, ultimate questions, the evolution of behavior, how does behavior develop, what causes the behavior, the adaptive of significance of behavior, the founding fathers, different ways of studying animal behaviors, the whole of biology",
+      "wordCount": 41,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 5,
+        "topicTitle": "Animal Behavior",
+        "termCount": 12
+      }
+    },
+    {
+      "id": "rl-terms-the-option-of-having-one-marshmallow",
+      "title": "RL 6: The Option of Having One Marshmallow",
+      "passage": "The Option of Having One Marshmallow",
+      "answer": "The Option of Having One Marshmallow, this experiment, a very simple and direct way of measuring a competence, without eating the marshmallows, wait longer, powerful implications, more discipline and more self-control, achieve their life goals, better relationships, pursue your goals, a very important skill",
+      "wordCount": 44,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 6,
+        "topicTitle": "The Option of Having One Marshmallow",
+        "termCount": 11
+      }
+    },
+    {
+      "id": "rl-terms-chest-x-ray",
+      "title": "RL 7: Chest X-Ray",
+      "passage": "Chest X-Ray",
+      "answer": "Chest X-Ray, biomedical engineering, a physical principle, interact with the tissues of your body, develop a picture",
+      "wordCount": 17,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 7,
+        "topicTitle": "Chest X-Ray",
+        "termCount": 5
+      }
+    },
+    {
+      "id": "rl-terms-brain-development",
+      "title": "RL 8: Brain Development",
+      "passage": "Brain Development",
+      "answer": "Brain Development",
+      "wordCount": 2,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 8,
+        "topicTitle": "Brain Development",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-darkness-between-galaxies",
+      "title": "RL 9: Darkness Between Galaxies",
+      "passage": "Darkness Between Galaxies",
+      "answer": "Darkness Between Galaxies, dark in space, no as simple as it may sound, our side of Earth faces away from the Sun, stars in the night sky, entire universe, galaxies, possible to count all the starts, the universe was infinite, stars should overlap each other, a paradox is a statement, dust clouds absorb energy, the universe is not infinite",
+      "wordCount": 59,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 9,
+        "topicTitle": "Darkness Between Galaxies",
+        "termCount": 13
+      }
+    },
+    {
+      "id": "rl-terms-bomb-calorimeter",
+      "title": "RL 10: Bomb Calorimeter",
+      "passage": "Bomb Calorimeter",
+      "answer": "Bomb Calorimeter, calculate the energy content, calculate the amount of energy, how is the energy collected, a closed system, warm the water, measure the change in temperature, make a combustion reaction",
+      "wordCount": 31,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 10,
+        "topicTitle": "Bomb Calorimeter",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "rl-terms-pavlov-s-conditioning-experiment",
+      "title": "RL 11: Pavlov's Conditioning Experiment",
+      "passage": "Pavlov's Conditioning Experiment",
+      "answer": "Pavlov's Conditioning Experiment, the phenomenon, emotion, some very old questions, how does motivation and emotion work, Pavlov's study, trying to capture, competitive state",
+      "wordCount": 23,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 11,
+        "topicTitle": "Pavlov's Conditioning Experiment",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "rl-terms-wages-growth-consumption-and-household-debt",
+      "title": "RL 12: Wages Growth, Consumption and Household Debt",
+      "passage": "Wages Growth, Consumption and Household Debt",
+      "answer": "Wages Growth, Consumption and Household Debt, the wage growth, very weak, consumption growth seems decent, housing debt increase is unusual, understandable, far from sufficient to cover, people are borrowing more money to buy homes",
+      "wordCount": 34,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 12,
+        "topicTitle": "Wages Growth, Consumption and Household Debt",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "rl-terms-soot",
+      "title": "RL 13: Soot",
+      "passage": "Soot",
+      "answer": "Soot, combustion, a strong absorber, second only to CO2, their lifetimes are so much shorter, reduce soot, reduce the greenhouse gases, buy us some time",
+      "wordCount": 25,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 13,
+        "topicTitle": "Soot",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "rl-terms-monkey-and-typewriter",
+      "title": "RL 14: Monkey and Typewriter",
+      "passage": "Monkey and Typewriter",
+      "answer": "Monkey and Typewriter, the claim, time long enough you will get life, produces the complete work of Shakespeare, run the numbers, to be or not to be that is the question, how long it takes my monkey friend, complexity, mathematically possible",
+      "wordCount": 41,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 14,
+        "topicTitle": "Monkey and Typewriter",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "rl-terms-mars",
+      "title": "RL 15: Mars",
+      "passage": "Mars",
+      "answer": "Mars",
+      "wordCount": 1,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 15,
+        "topicTitle": "Mars",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-wilson",
+      "title": "RL 16: Wilson",
+      "passage": "Wilson",
+      "answer": "Wilson, a different world, American culture, modern literature, read by ordinary people, a major player in his generation, American life, a product of a narrow American studies, a very various man",
+      "wordCount": 31,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 16,
+        "topicTitle": "Wilson",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "rl-terms-dissociation-of-a-personality",
+      "title": "RL 17: Dissociation of a Personality",
+      "passage": "Dissociation of a Personality",
+      "answer": "Dissociation of a Personality, suffering from multiple personality disorder, hidden memory, strongest personality, take over the others, main personality, crime investigation",
+      "wordCount": 21,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 17,
+        "topicTitle": "Dissociation of a Personality",
+        "termCount": 7
+      }
+    },
+    {
+      "id": "rl-terms-children-obesity",
+      "title": "RL 18: Children Obesity",
+      "passage": "Children Obesity",
+      "answer": "Children Obesity, the growing issue, a serious health crisis, heart disease, a stark departure, health problems earlier and earlier, uncommon to common, this normalization is dangerous, less urgent in our response, need for action, overweight problem",
+      "wordCount": 36,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 18,
+        "topicTitle": "Children Obesity",
+        "termCount": 11
+      }
+    },
+    {
+      "id": "rl-terms-food-labelling",
+      "title": "RL 19: Food Labelling",
+      "passage": "Food Labelling",
+      "answer": "Food Labelling, traffic light colors, food's nutritional value, healthy standard, food types, determine, certain types of nutrient, responsibility, label food properly, be aware of food, make decisions",
+      "wordCount": 27,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 19,
+        "topicTitle": "Food Labelling",
+        "termCount": 11
+      }
+    },
+    {
+      "id": "rl-terms-civilization",
+      "title": "RL 20: Civilization",
+      "passage": "Civilization",
+      "answer": "Civilization, the abilities of her crew, too many shipwrecks, the future of everything, the wisdom of our actions, by trial and error, no longer afford, forgive us any big mistakes",
+      "wordCount": 30,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 20,
+        "topicTitle": "Civilization",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "rl-terms-library-introduction",
+      "title": "RL 21: Library Introduction",
+      "passage": "Library Introduction",
+      "answer": "Library Introduction, functional areas and services, the service desk, computers with special software, access to internet, printers, instructions, student cards, charge your card, at the front desk",
+      "wordCount": 27,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 21,
+        "topicTitle": "Library Introduction",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "rl-terms-biomedical-engineering",
+      "title": "RL 22: Biomedical Engineering",
+      "passage": "Biomedical Engineering",
+      "answer": "Biomedical Engineering",
+      "wordCount": 2,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 22,
+        "topicTitle": "Biomedical Engineering",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-gene-protein",
+      "title": "RL 23: Gene & Protein",
+      "passage": "Gene & Protein",
+      "answer": "Gene & Protein",
+      "wordCount": 3,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 23,
+        "topicTitle": "Gene & Protein",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-britain-experience",
+      "title": "RL 24: Britain Experience",
+      "passage": "Britain Experience",
+      "answer": "Britain Experience, the development of a free and vibrant press, the British press, its origins, freedom of speech, British policy, a new culture of public debate and information sharing, government policies, revolutionary, a great sign of public freedom",
+      "wordCount": 38,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 24,
+        "topicTitle": "Britain Experience",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "rl-terms-loggerhead-turtles",
+      "title": "RL 25: Loggerhead Turtles",
+      "passage": "Loggerhead Turtles",
+      "answer": "Loggerhead Turtles, remarkable creatures, short necks, life cycle is migration, an important study, monitor and locate its migration route, travel to different locations, the entire migration spanned three months, migration abilities",
+      "wordCount": 31,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 25,
+        "topicTitle": "Loggerhead Turtles",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "rl-terms-government-blogging",
+      "title": "RL 26: Government Blogging",
+      "passage": "Government Blogging",
+      "answer": "Government Blogging, blogging, a two-way interaction, content, readers, challenge the author, governments, White House, comment areas, the comments, citizens, what should be said, what should be shown",
+      "wordCount": 27,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 26,
+        "topicTitle": "Government Blogging",
+        "termCount": 13
+      }
+    },
+    {
+      "id": "rl-terms-superman-superpower",
+      "title": "RL 27: Superman & Superpower",
+      "passage": "Superman & Superpower",
+      "answer": "Superman & Superpower",
+      "wordCount": 3,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 27,
+        "topicTitle": "Superman & Superpower",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-mars-and-earth",
+      "title": "RL 28: Mars and Earth",
+      "passage": "Mars and Earth",
+      "answer": "Mars and Earth",
+      "wordCount": 3,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 28,
+        "topicTitle": "Mars and Earth",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-linguistics-and-authority-of-language",
+      "title": "RL 29: Linguistics and Authority of Language",
+      "passage": "Linguistics and Authority of Language",
+      "answer": "Linguistics and Authority of Language, linguistic training, authority on your chosen subject, a career woman expressed this very nicely, very narrow areas of language, knowledge that community produces, languages are lost in the first place",
+      "wordCount": 35,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 29,
+        "topicTitle": "Linguistics and Authority of Language",
+        "termCount": 7
+      }
+    },
+    {
+      "id": "rl-terms-us-economy",
+      "title": "RL 30: US Economy",
+      "passage": "US Economy",
+      "answer": "US Economy",
+      "wordCount": 2,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 30,
+        "topicTitle": "US Economy",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-language-disorder",
+      "title": "RL 31: Language Disorder",
+      "passage": "Language Disorder",
+      "answer": "Language Disorder, a human essence, children's disability to produce speech, this problem seriously, should be dealt with separately, a psychological issue, a logic issue, solve this problem, how language is learned",
+      "wordCount": 31,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 31,
+        "topicTitle": "Language Disorder",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "rl-terms-new-media-survey",
+      "title": "RL 32: New Media Survey",
+      "passage": "New Media Survey",
+      "answer": "New Media Survey, which source do you use to get information, the survey shows people chose internet, the survey is conducted on the website, frequent users of internet, a biased sample",
+      "wordCount": 31,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 32,
+        "topicTitle": "New Media Survey",
+        "termCount": 6
+      }
+    },
+    {
+      "id": "rl-terms-cloud-formation",
+      "title": "RL 33: Cloud Formation",
+      "passage": "Cloud Formation",
+      "answer": "Cloud Formation, what forms those clouds, a particle, grow a cloud drop, the key questions, ocean, sea salt, a really good chance, pollution come from all kinds of sources, contributing to the clouds, important players in climate change, keeping things much cooler, a huge role in regional weather, affecting weather patterns, the amount of precipitation",
+      "wordCount": 55,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 33,
+        "topicTitle": "Cloud Formation",
+        "termCount": 15
+      }
+    },
+    {
+      "id": "rl-terms-underwater-remote-detector",
+      "title": "RL 34: Underwater Remote Detector",
+      "passage": "Underwater Remote Detector",
+      "answer": "Underwater Remote Detector, Antares, camera, fish monitoring, an advanced system of remote technology, detect surrounding environments as well as fish, stop feeding",
+      "wordCount": 22,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 34,
+        "topicTitle": "Underwater Remote Detector",
+        "termCount": 7
+      }
+    },
+    {
+      "id": "rl-terms-warning-label",
+      "title": "RL 35: Warning Label",
+      "passage": "Warning Label",
+      "answer": "Warning Label",
+      "wordCount": 2,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 35,
+        "topicTitle": "Warning Label",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-the-politics-of-happiness",
+      "title": "RL 36: The Politics of Happiness",
+      "passage": "The Politics of Happiness",
+      "answer": "The Politics of Happiness, only one country, China, happiness, index of government policy, economic growth, the effects of different policies on people's happiness, happiness research, Australia, publishing regular statistics",
+      "wordCount": 29,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 36,
+        "topicTitle": "The Politics of Happiness",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "rl-terms-deliberate-practice-and-performance",
+      "title": "RL 37: Deliberate Practice and Performance",
+      "passage": "Deliberate Practice and Performance",
+      "answer": "Deliberate Practice and Performance, find and solve problems, a high performance, identify your weakness, focus on it, carry out further deliberate practice, talents, achieve the high international level of recognition",
+      "wordCount": 30,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 37,
+        "topicTitle": "Deliberate Practice and Performance",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "rl-terms-tutorial-and-lecture",
+      "title": "RL 38: Tutorial and Lecture",
+      "passage": "Tutorial and Lecture",
+      "answer": "Tutorial and Lecture",
+      "wordCount": 3,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 38,
+        "topicTitle": "Tutorial and Lecture",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-bilingual-parents",
+      "title": "RL 39: Bilingual Parents",
+      "passage": "Bilingual Parents",
+      "answer": "Bilingual Parents, communicate and educate, two languages, benefit their children's language learning, get confused, use different languages to describe the same object",
+      "wordCount": 22,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 39,
+        "topicTitle": "Bilingual Parents",
+        "termCount": 6
+      }
+    },
+    {
+      "id": "rl-terms-never-get-to-absolute-zero",
+      "title": "RL 40: Never Get to Absolute Zero",
+      "passage": "Never Get to Absolute Zero",
+      "answer": "Never Get to Absolute Zero, a law of physics, third law, we don't really know it's true, the following reason, get energy out, putting the energy in, can't completely stop the energy from going in, keep it going down, 10 times colder, not a zero, get closer and closer",
+      "wordCount": 49,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 40,
+        "topicTitle": "Never Get to Absolute Zero",
+        "termCount": 12
+      }
+    },
+    {
+      "id": "rl-terms-globalization",
+      "title": "RL 41: Globalization",
+      "passage": "Globalization",
+      "answer": "Globalization",
+      "wordCount": 1,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 41,
+        "topicTitle": "Globalization",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-social-identity",
+      "title": "RL 42: Social Identity",
+      "passage": "Social Identity",
+      "answer": "Social Identity",
+      "wordCount": 2,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 42,
+        "topicTitle": "Social Identity",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-aging-population",
+      "title": "RL 43: Aging Population",
+      "passage": "Aging Population",
+      "answer": "Aging Population, not just a future concern, happening right now, the situation is more severe in Japan, these figures reveal a clear trend, the ageing problem, industrialized societies, live longer, birth rates often decline",
+      "wordCount": 34,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 43,
+        "topicTitle": "Aging Population",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "rl-terms-the-sound-of-a-cracking-knee",
+      "title": "RL 44: The Sound of a Cracking Knee",
+      "passage": "The Sound of a Cracking Knee",
+      "answer": "The Sound of a Cracking Knee, makes me excited, some real information in them, experience with cracking knees, better tech for knee injuries, the surfaces inside the knee, built a prototype, sounds the device picks up, track healing after surgery, give people a decision aid",
+      "wordCount": 45,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 44,
+        "topicTitle": "The Sound of a Cracking Knee",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "rl-terms-the-springtime-phenomena",
+      "title": "RL 45: The Springtime Phenomena",
+      "passage": "The Springtime Phenomena",
+      "answer": "The Springtime Phenomena",
+      "wordCount": 3,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 45,
+        "topicTitle": "The Springtime Phenomena",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-science-and-scientists",
+      "title": "RL 46: Science and Scientists",
+      "passage": "Science and Scientists",
+      "answer": "Science and Scientists, science is all about evidence, scientists find what is true, interesting situations, hard for general readers to understand, not strictly scientific, understand a science fiction, question the situation about why they have failed",
+      "wordCount": 36,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 46,
+        "topicTitle": "Science and Scientists",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "rl-terms-happiness-social-relations",
+      "title": "RL 47: Happiness & Social Relations",
+      "passage": "Happiness & Social Relations",
+      "answer": "Happiness & Social Relations, frequency and quality of social relation, more happiness relations with friends and family, evidence people feel more satisfied, feel happier, social more with friends, more interaction, social activities, happy personalities",
+      "wordCount": 34,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 47,
+        "topicTitle": "Happiness & Social Relations",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "rl-terms-oracle",
+      "title": "RL 48: Oracle",
+      "passage": "Oracle",
+      "answer": "Oracle",
+      "wordCount": 1,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 48,
+        "topicTitle": "Oracle",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-fatherhood",
+      "title": "RL 49: Fatherhood",
+      "passage": "Fatherhood",
+      "answer": "Fatherhood",
+      "wordCount": 1,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 49,
+        "topicTitle": "Fatherhood",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-face-recognition",
+      "title": "RL 50: Face Recognition",
+      "passage": "Face Recognition",
+      "answer": "Face Recognition, recognize objects, how difficult the problem is, extract that information, take the visual stuff, different things in our environment, a special class of objects, the human face, recognizing faces, take the visual information, put a name to a face, a hard problem",
+      "wordCount": 44,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 50,
+        "topicTitle": "Face Recognition",
+        "termCount": 12
+      }
+    },
+    {
+      "id": "rl-terms-advanced-machine",
+      "title": "RL 51: Advanced Machine",
+      "passage": "Advanced Machine",
+      "answer": "Advanced Machine, biotech engineering, simple machines, understand ourselves, make complicated devices, more complicated machines, show the human brain's functions, X-ray picture, health problems",
+      "wordCount": 23,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 51,
+        "topicTitle": "Advanced Machine",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "rl-terms-london-taxi-service",
+      "title": "RL 52: London Taxi Service",
+      "passage": "London Taxi Service",
+      "answer": "London Taxi Service",
+      "wordCount": 3,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 52,
+        "topicTitle": "London Taxi Service",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-win-win-solution",
+      "title": "RL 53: Win-win Solution",
+      "passage": "Win-win Solution",
+      "answer": "Win-win Solution, economic growth, cut poverty, damaging the biodiversity, protest biodiversity, the risk of hurting the poor, run the risk, reducing the economic growth, wildlife conservation society, wilderness refuge, developing world",
+      "wordCount": 31,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 53,
+        "topicTitle": "Win-win Solution",
+        "termCount": 11
+      }
+    },
+    {
+      "id": "rl-terms-leadership-and-management",
+      "title": "RL 54: Leadership and Management",
+      "passage": "Leadership and Management",
+      "answer": "Leadership and Management, a leader can define goals, mobilize people's energies, use of deadly force, the power of example, leadership as a spectrum, the most visible, casual and low-key leadership, make a significant difference to the individuals, men leading from behind, top leaders, women behind the scenes",
+      "wordCount": 47,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 54,
+        "topicTitle": "Leadership and Management",
+        "termCount": 12
+      }
+    },
+    {
+      "id": "rl-terms-early-robot",
+      "title": "RL 55: Early Robot",
+      "passage": "Early Robot",
+      "answer": "Early Robot",
+      "wordCount": 2,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 55,
+        "topicTitle": "Early Robot",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-the-smell-of-library",
+      "title": "RL 56: The Smell of Library",
+      "passage": "The Smell of Library",
+      "answer": "The Smell of Library",
+      "wordCount": 4,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 56,
+        "topicTitle": "The Smell of Library",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-music-and-well-being",
+      "title": "RL 57: Music and Well-being",
+      "passage": "Music and Well-being",
+      "answer": "Music and Well-being",
+      "wordCount": 3,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 57,
+        "topicTitle": "Music and Well-being",
+        "termCount": 1
+      }
+    },
+    {
+      "id": "rl-terms-incentives-for-sales-people",
+      "title": "RL 58: Incentives for Sales People",
+      "passage": "Incentives for Sales People",
+      "answer": "the Straight Salary plans, pay the sales people, normal people, without any bonus or commissions, smaller sales teams, offer no motivation, the Commission Only plans, no guarantee of income, provide better value, attract the most top-performing sales professionals, lead to aggression, the low income security, Salary plus commission sales compensation plans, a lower base salary, the majority of the total compensation, increase productivity, more stability, more complex to administrate",
+      "wordCount": 69,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 58,
+        "topicTitle": "Incentives for Sales People",
+        "termCount": 18
+      }
+    },
+    {
+      "id": "rl-terms-joseph-lister",
+      "title": "RL 59: Joseph Lister",
+      "passage": "Joseph Lister",
+      "answer": "a great surgeon in Britain, Joseph Lister, well known, introduced carbolic acid, sterilize surgical instruments, clean wounds, a reduction in infections, made surgery safer, the father of modern surgery, achievement in medicine",
+      "wordCount": 32,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 59,
+        "topicTitle": "Joseph Lister",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "rl-terms-europe-economic-structure",
+      "title": "RL 60: Europe Economic Structure",
+      "passage": "Europe Economic Structure",
+      "answer": "the change, economic structure in Europe, the 19th century, the industrial revolution, changed dramatically, lots of machinery, manufacturing, the circulation for goods and services, increased significantly, the middle class expansion, further accumulation, social wealth",
+      "wordCount": 34,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 60,
+        "topicTitle": "Europe Economic Structure",
+        "termCount": 12
+      }
+    },
+    {
+      "id": "rl-terms-the-fourth-dimension",
+      "title": "RL 61: The Fourth Dimension",
+      "passage": "The Fourth Dimension",
+      "answer": "a four-dimension space, longitude, altitude, latitude, time, describe anything in space, at any time, describe an event, date",
+      "wordCount": 18,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 61,
+        "topicTitle": "The Fourth Dimension",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "rl-terms-the-silk-road",
+      "title": "RL 62: The Silk Road",
+      "passage": "The Silk Road",
+      "answer": "The Silk Road, what we thought, travelled in groups, other countries, changed things, came back, side groups, India, the Amber Route, gift changing",
+      "wordCount": 23,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 62,
+        "topicTitle": "The Silk Road",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "rl-terms-sigmund-freud",
+      "title": "RL 63: Sigmund Freud",
+      "passage": "Sigmund Freud",
+      "answer": "live in a world, affected by Sigmund Freud, the most famous psychologist, a profound influence, the 20th and 21st century, born in the 1850s, Vienna, London, the beginning of World War two, an encompassing theory of mind",
+      "wordCount": 37,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 63,
+        "topicTitle": "Sigmund Freud",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "rl-terms-book-of-learning",
+      "title": "RL 64: Book of Learning",
+      "passage": "Book of Learning",
+      "answer": "the second edition, second part, younger children, new part",
+      "wordCount": 9,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 64,
+        "topicTitle": "Book of Learning",
+        "termCount": 4
+      }
+    },
+    {
+      "id": "rl-terms-robot",
+      "title": "RL 65: Robot",
+      "passage": "Robot",
+      "answer": "hard, a robot, complete a task, easy for us, see a person, a camera, capture pixels, transform into an image, not easy, design a robot to do tasks",
+      "wordCount": 28,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 65,
+        "topicTitle": "Robot",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "rl-terms-internal-and-external-factors",
+      "title": "RL 66: Internal and External Factors",
+      "passage": "Internal and External Factors",
+      "answer": "two determinants, human's behavior, internal and external factors, personal factor, people's belief, individual thinking, environmental factor, temperature, air pressure, think about them, determined by themselves and the environment",
+      "wordCount": 28,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 66,
+        "topicTitle": "Internal and External Factors",
+        "termCount": 11
+      }
+    },
+    {
+      "id": "rl-terms-wind-power",
+      "title": "RL 67: Wind Power",
+      "passage": "Wind Power",
+      "answer": "wind turbine, a device, convert wind into mechanical movement, power water pump, electricity generator, depend on the wind speed, the number of sails, the area of the sails, the angle, hits and turn the turbine blades, bend, wind power",
+      "wordCount": 39,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 67,
+        "topicTitle": "Wind Power",
+        "termCount": 12
+      }
+    },
+    {
+      "id": "rl-terms-cosmic-civilization",
+      "title": "RL 68: Cosmic Civilization",
+      "passage": "Cosmic Civilization",
+      "answer": "the possibility, existence of other cosmic civilizations, every year, 7 stars be created, most planets around them, either too hot or too cold, 20% of all planets, meet all necessary criteria, have chance to have life, the change of appearance of life, hard to find",
+      "wordCount": 45,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 68,
+        "topicTitle": "Cosmic Civilization",
+        "termCount": 11
+      }
+    },
+    {
+      "id": "rl-terms-cars-in-washington",
+      "title": "RL 69: Cars in Washington",
+      "passage": "Cars in Washington",
+      "answer": "car pollution in Washington, change the transportation, the need, reduce the use of cars",
+      "wordCount": 14,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 69,
+        "topicTitle": "Cars in Washington",
+        "termCount": 4
+      }
+    },
+    {
+      "id": "rl-terms-glass-ceiling",
+      "title": "RL 70: Glass Ceiling",
+      "passage": "Glass Ceiling",
+      "answer": "glass ceiling, a metaphor, represent an invisible barrier, a given demographic, minorities, rising beyond a certain level, hierarchy, women role, leadership in surgery, making decisions",
+      "wordCount": 25,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 70,
+        "topicTitle": "Glass Ceiling",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "rl-terms-the-hubble-space-telescope",
+      "title": "RL 71: The Hubble Space Telescope",
+      "passage": "The Hubble Space Telescope",
+      "answer": "many kinds of equipment, telescope, placed in deserts and mountains, as high as possible, the space, Hubble Telescope, transmitted much information, the universe, a better understanding",
+      "wordCount": 26,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 71,
+        "topicTitle": "The Hubble Space Telescope",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "rl-terms-biological-forgetting",
+      "title": "RL 72: Biological Forgetting",
+      "passage": "Biological Forgetting",
+      "answer": "forget things everyday, experiences, biological forgetting, remembering is hard, overcome, humans' memory, not fixed, be reconstructed, the past, the ancestors, improve memory",
+      "wordCount": 22,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 72,
+        "topicTitle": "Biological Forgetting",
+        "termCount": 11
+      }
+    },
+    {
+      "id": "rl-terms-animal-behaviors-why",
+      "title": "RL 73: Animal Behaviors [Why]",
+      "passage": "Animal Behaviors [Why]",
+      "answer": "studying animal behavior, reasons, interested in understanding, why animals do what they do, conservation biologist, save animals, social or solitary, predict the research outcome, lead to the revolution of neuron biology, the ninth edition, how fast this field is developing, a lot of new developments",
+      "wordCount": 45,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 73,
+        "topicTitle": "Animal Behaviors [Why]",
+        "termCount": 12
+      }
+    },
+    {
+      "id": "rl-terms-mistaken-identities",
+      "title": "RL 74: Mistaken Identities",
+      "passage": "Mistaken Identities",
+      "answer": "celebrity portrait, the reason for its fame, a portrait of Julius Caesar, carved from life in his own lifetime, doesn't look like, other Caesar's portraits, taken to be a sign, the statue's authenticity",
+      "wordCount": 33,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 74,
+        "topicTitle": "Mistaken Identities",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "rl-terms-kumar-case",
+      "title": "RL 75: Kumar Case",
+      "passage": "Kumar Case",
+      "answer": "the system of law, independence, justice, procedural fairness, hand in evidence, question the other party, new evidence, guarantee justice",
+      "wordCount": 19,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 75,
+        "topicTitle": "Kumar Case",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "rl-terms-london-s-fog",
+      "title": "RL 76: London's Fog",
+      "passage": "London's Fog",
+      "answer": "pictures of London's fog, the city's air pollution, steam and smoke, shot tower, heavily polluting industries, steamship, black smoke, symbolize a thriving economy, dirt and pollution, industrial development",
+      "wordCount": 28,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 76,
+        "topicTitle": "London's Fog",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "rl-terms-the-purpose-of-museums",
+      "title": "RL 77: The Purpose of Museums",
+      "passage": "The Purpose of Museums",
+      "answer": "the purpose of museums, the information age, a warehouse full of old, remarkable, untouchable objects, museum professionals, make collections and programs work towards the purpose of education, more hands-on exhibits, becoming involved with other community organizations, engage visitors and educate, instruments of social change, knowledge and understanding of the people, providing exhibitions and services that are relevant to people's lives",
+      "wordCount": 60,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 77,
+        "topicTitle": "The Purpose of Museums",
+        "termCount": 11
+      }
+    },
+    {
+      "id": "rl-terms-massive-open-online-courses",
+      "title": "RL 78: Massive Open Online Courses",
+      "passage": "Massive Open Online Courses",
+      "answer": "the Massive Open Online Course, or MOOC, teachers upload course materials online, students learn remotely, integrate book and journal information, make resources accessible digitally, online social interaction, connect and collaborate, virtual learning environments",
+      "wordCount": 33,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 78,
+        "topicTitle": "Massive Open Online Courses",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "rl-terms-seeing-the-earth-from-space",
+      "title": "RL 79: Seeing the Earth from Space",
+      "passage": "Seeing the Earth from Space",
+      "answer": "space, the first view of Earth, the blue of the oceans, orbiting the Earth every ninety minutes, forty-five minutes of daylight and darkness, sixteen sunrises and sunsets, atmosphere produced the band of colors, west coast of Africa, boundaries, the immensity, a tiny speck of dust, insignificant divisions, inhabitants of the same fragile planet, a responsibility shared by humanity",
+      "wordCount": 58,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 79,
+        "topicTitle": "Seeing the Earth from Space",
+        "termCount": 14
+      }
+    },
+    {
+      "id": "rl-terms-housing-affordability",
+      "title": "RL 80: Housing Affordability",
+      "passage": "Housing Affordability",
+      "answer": "young Australians interested in buying a home, Australia's housing affordability, the typical housing cycle, matches the stages of life, live at home for much longer than they once did, rent for longer, saddled with a mortgage into their retirement, Affordable rent is an elusive right, low rental vacancies, less long-term or lifelong rental",
+      "wordCount": 53,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 80,
+        "topicTitle": "Housing Affordability",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "rl-terms-child-language-acquisition",
+      "title": "RL 81: Child Language Acquisition",
+      "passage": "Child Language Acquisition",
+      "answer": "child language acquisition, start being a child, the first year, perceive in the womb, the language around you, language acquisition starts earlier, no endpoint, learning grammar, vocabulary, goes on for the rest of our lives, always something to learn, more scope for studying it",
+      "wordCount": 44,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 81,
+        "topicTitle": "Child Language Acquisition",
+        "termCount": 11
+      }
+    },
+    {
+      "id": "rl-terms-an-introduction-to-psychology",
+      "title": "RL 82: An Introduction to Psychology",
+      "passage": "An Introduction to Psychology",
+      "answer": "the general goals of this course, provide a state-of-the-art introduction, how the human mind works, psychology, five sub-areas, neuroscience, developmental, cognitive psychology, social psychology, clinical psychology, economics and game theory, many other domains, a wide-ranging course",
+      "wordCount": 36,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 82,
+        "topicTitle": "An Introduction to Psychology",
+        "termCount": 13
+      }
+    },
+    {
+      "id": "rl-terms-online-self-presentation",
+      "title": "RL 83: Online Self-Presentation",
+      "passage": "Online Self-Presentation",
+      "answer": "how we present ourselves online, personal social platforms, presenting who we are, share our daily lives, thoughts, and experiences, write posts, design our profiles, a way to show our identity, online sharing",
+      "wordCount": 32,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 83,
+        "topicTitle": "Online Self-Presentation",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "rl-terms-variations-in-gravity-on-earth",
+      "title": "RL 84: Variations in Gravity on Earth",
+      "passage": "Variations in Gravity on Earth",
+      "answer": "gravity on Earth, not the same, the planet, depends on where you are, if you're on a mountain, the gravity is weaker, farther away from the center of the Earth, if you're at sea level, the gravity is a bit stronger, closer to the Earth's center, the higher you go, the less gravity you feel",
+      "wordCount": 55,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 84,
+        "topicTitle": "Variations in Gravity on Earth",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "rl-terms-how-neurons-encode-sensory-intensity",
+      "title": "RL 85: How Neurons Encode Sensory Intensity",
+      "passage": "How Neurons Encode Sensory Intensity",
+      "answer": "neurons, like a gun, neurons are all or nothing, sensation is very graded, ways to code intensity, the number of neurons firing, the more neurons the more intense, the frequency of firing",
+      "wordCount": 32,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 85,
+        "topicTitle": "How Neurons Encode Sensory Intensity",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "rl-terms-genes-and-evolution",
+      "title": "RL 86: Genes and Evolution",
+      "passage": "Genes and Evolution",
+      "answer": "the pace at which human minds have evolved, frighteningly rapid, the evolution of cognitive function and perception, a small number of genes, the genetic differences between people, the difference between their cognitive functions, responsible for the powerful minds",
+      "wordCount": 38,
+      "sourceSet": "pte-rl-vocabulary",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-rl-terms",
+        "source": "pte-rl-terms",
+        "tags": [
+          "rl-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 86,
+        "topicTitle": "Genes and Evolution",
+        "termCount": 7
+      }
+    }
+  ]
+}

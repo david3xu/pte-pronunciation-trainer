@@ -371,6 +371,71 @@ class EssayB1TermsMarkdownExtractor {
   }
 }
 
+// Topic grouped vocabulary sources that also feed exact text typing drills.
+// Each topic becomes one typing item whose target is its terms on one line.
+const TOPIC_TERMS_TASKS = [
+  {
+    id: 'sst-terms',
+    label: 'SST',
+    inputSubdir: 'vocabs',
+    sourceFile: 'pte-sst-complete-with-ipa.md',
+    output: 'pte-sst-terms-dataset.json',
+  },
+  {
+    id: 'rl-terms',
+    label: 'RL',
+    inputSubdir: 'rl',
+    sourceFile: 'pte-rl-vocabulary.md',
+    output: 'pte-rl-terms-dataset.json',
+  },
+];
+// "## Topic 12: Market Economy 市场经济" (SST) or "## Flipping a Coin" (RL).
+const TOPIC_HEADING_PATTERN = /^##\s+(?:Topic\s+\d+\s*:\s*)?(.+?)\s*$/;
+// "12. the term | /IPA/ ...": the term is everything before the first pipe.
+const TOPIC_TERM_LINE_PATTERN = /^\d+\.\s+(.+?)\s+\|/;
+
+/**
+ * Parses a vocabulary source that groups numbered terms under one level two
+ * heading per topic, keeping source order and every term. Lines commented out
+ * with <!-- --> start with the marker, so they match neither pattern and drop
+ * out; headings with no terms (such as a template section) are left out.
+ */
+class TopicTermsMarkdownExtractor {
+  static extract(filePath, fsModule) {
+    if (!fsModule.existsSync(filePath)) {
+      throw new Error(`Topic terms source file not found: ${filePath}`);
+    }
+
+    const topics = [];
+    let currentTopic = null;
+
+    for (const line of fsModule.readFileSync(filePath, 'utf-8').split('\n')) {
+      const trimmedLine = line.trim();
+
+      const headingMatch = trimmedLine.match(TOPIC_HEADING_PATTERN);
+      if (headingMatch) {
+        currentTopic = { title: headingMatch[1], terms: [] };
+        topics.push(currentTopic);
+        continue;
+      }
+
+      const termMatch = currentTopic && trimmedLine.match(TOPIC_TERM_LINE_PATTERN);
+      if (termMatch) currentTopic.terms.push(termMatch[1].trim());
+    }
+
+    return topics.filter((topic) => topic.terms.length > 0);
+  }
+}
+
+/** Stable, URL safe item id from a topic title, so progress survives reordering. */
+function slugifyTopicTitle(title) {
+  const slug = title
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+  return slug || 'topic';
+}
+
 // ==========================================
 // PIPELINE CLASS
 // ==========================================
@@ -405,6 +470,11 @@ class PTEDataPipeline {
 
       // Stage 2.7: Generate Essay B1 terms typing dataset
       await this.generateEssayB1TermsDataset();
+
+      // Stage 2.8: Generate SST and RL topic terms typing datasets
+      for (const task of TOPIC_TERMS_TASKS) {
+        this.generateTopicTermsDataset(task);
+      }
 
       // Stage 3: Report
       this.generateReport();
@@ -473,6 +543,59 @@ class PTEDataPipeline {
 
     this.saveDataset('pte-essay-b1-terms-dataset.json', dataset);
     console.log(`\n📊 Stage 2.7 Summary: Generated ${items.length} essay B1 topic items\n`);
+  }
+
+  /**
+   * Generate a topic terms typing dataset (SST, RL). One item is one topic,
+   * typed as that topic's terms joined onto a single line.
+   */
+  generateTopicTermsDataset(task) {
+    console.log(`\n📝 STAGE 2.8: Generating ${task.label} Terms Dataset`);
+
+    const filePath = path.join(this.config.inputDir, task.inputSubdir, task.sourceFile);
+    const topics = TopicTermsMarkdownExtractor.extract(filePath, fs);
+    const sourceSet = task.sourceFile.replace(/\.md$/, '');
+    const usedIds = new Set();
+
+    const items = topics.map((topic, index) => {
+      const baseId = `${task.id}-${slugifyTopicTitle(topic.title)}`;
+      let id = baseId;
+      for (let suffix = 2; usedIds.has(id); suffix += 1) id = `${baseId}-${suffix}`;
+      usedIds.add(id);
+
+      const target = topic.terms.join(ESSAY_B1_TERMS_SEPARATOR);
+      return {
+        id,
+        title: `${task.label} ${index + 1}: ${topic.title}`,
+        passage: topic.title,
+        answer: target,
+        wordCount: target.split(/\s+/).filter(Boolean).length,
+        sourceSet,
+        metadata: {
+          difficulty: 'normal',
+          category: `pte-${task.id}`,
+          source: `pte-${task.id}`,
+          tags: [task.id, 'answer-typing', 'monkeytype'],
+          topicNumber: index + 1,
+          topicTitle: topic.title,
+          termCount: topic.terms.length,
+        },
+      };
+    });
+
+    const totalTerms = topics.reduce((sum, topic) => sum + topic.terms.length, 0);
+    this.saveDataset(task.output, {
+      metadata: {
+        generated: new Date().toISOString(),
+        source: `pte-${task.id}`,
+        description: `${task.label} term typing practice targets, one topic per item`,
+        totalTopics: items.length,
+        totalTerms,
+        version: '1.0',
+      },
+      items,
+    });
+    console.log(`   📊 Generated ${items.length} ${task.label} topic items with ${totalTerms} terms`);
   }
 
   /**
@@ -678,5 +801,7 @@ export {
   PTEPronunciationTableExtractor,
   EssayB1TermsMarkdownExtractor,
   ESSAY_B1_TERMS_SOURCE_FILE,
+  TopicTermsMarkdownExtractor,
+  TOPIC_TERMS_TASKS,
 };
 export default PTEDataPipeline;

@@ -9,7 +9,7 @@
 
 import type { TaskType } from '../types/database';
 
-export type TypingMode = 'essay-b1-terms';
+export type TypingMode = 'essay-b1-terms' | 'sst-terms' | 'rl-terms';
 
 export interface TypingTaskConfig {
   id: TypingMode;
@@ -31,6 +31,20 @@ export const TYPING_TASKS: Record<TypingMode, TypingTaskConfig> = {
     id: 'essay-b1-terms',
     title: 'Essay B1 Terms Typing',
     shortName: 'B1 Terms',
+    accuracyThresholdPercent: 95,
+    taskType: 'vocabulary',
+  },
+  'sst-terms': {
+    id: 'sst-terms',
+    title: 'SST Terms Typing',
+    shortName: 'SST Terms',
+    accuracyThresholdPercent: 95,
+    taskType: 'vocabulary',
+  },
+  'rl-terms': {
+    id: 'rl-terms',
+    title: 'RL Terms Typing',
+    shortName: 'RL Terms',
     accuracyThresholdPercent: 95,
     taskType: 'vocabulary',
   },

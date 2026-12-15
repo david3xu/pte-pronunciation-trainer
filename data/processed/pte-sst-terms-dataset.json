@@ -1,0 +1,1230 @@
+{
+  "metadata": {
+    "generated": "2026-12-15T07:51:46.825Z",
+    "source": "pte-sst-terms",
+    "description": "SST term typing practice targets, one topic per item",
+    "totalTopics": 58,
+    "totalTerms": 474,
+    "version": "1.0"
+  },
+  "items": [
+    {
+      "id": "sst-terms-biology-dna-rna-dna",
+      "title": "SST 1: Biology, DNA & RNA 生物与DNA",
+      "passage": "Biology, DNA & RNA 生物与DNA",
+      "answer": "biology, profound insights into the world, all creatures, similarity, relation, DNA, RNA, genetic and inherited information, cells, the fundamental building blocks, metabolism, similar basic chemistry",
+      "wordCount": 25,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 1,
+        "topicTitle": "Biology, DNA & RNA 生物与DNA",
+        "termCount": 12
+      }
+    },
+    {
+      "id": "sst-terms-vitamin-d-d-v1",
+      "title": "SST 2: Vitamin D 维他命D [V1: 阳光维他命]",
+      "passage": "Vitamin D 维他命D [V1: 阳光维他命]",
+      "answer": "Vitamin D, a sunshine vitamin, no dietary need, tropical climates, a prohormone, migration away from equatorial regions, sufficient skin exposure to sunlight",
+      "wordCount": 22,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 2,
+        "topicTitle": "Vitamin D 维他命D [V1: 阳光维他命]",
+        "termCount": 7
+      }
+    },
+    {
+      "id": "sst-terms-university-competition",
+      "title": "SST 3: University Competition 高校竞争",
+      "passage": "University Competition 高校竞争",
+      "answer": "universities, competition for the best students, the staff in the academic job market, universities in English-speaking countries, more intense competition, government funding, research contracts, philanthropy, a vice-chancellor",
+      "wordCount": 27,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 3,
+        "topicTitle": "University Competition 高校竞争",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "sst-terms-definition-of-globalization",
+      "title": "SST 4: Definition of Globalization 全球化的定义",
+      "passage": "Definition of Globalization 全球化的定义",
+      "answer": "the definition of globalization, the proliferation of international trade, more international communities, multinationals, an integrated economic system, a new era, the global post-industrial economy, nations' economy",
+      "wordCount": 26,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 4,
+        "topicTitle": "Definition of Globalization 全球化的定义",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "sst-terms-einstein",
+      "title": "SST 5: Einstein 爱因斯坦",
+      "passage": "Einstein 爱因斯坦",
+      "answer": "the world, a flat floor, the universe, the absolutely fixed and unchangeable universe, Einstein, continuous dynamic change, the honor of discovering this theory, Edwin Hubble, an astronomer",
+      "wordCount": 27,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 5,
+        "topicTitle": "Einstein 爱因斯坦",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "sst-terms-the-definition-of-risk",
+      "title": "SST 6: The Definition of Risk 定义风险",
+      "passage": "The Definition of Risk 定义风险",
+      "answer": "risk analysis, the definition of risk and safety, two literal definitions, the possibility of loss or injury, the consequences of some kinds of danger, being free from harm, a simple notion",
+      "wordCount": 31,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 6,
+        "topicTitle": "The Definition of Risk 定义风险",
+        "termCount": 7
+      }
+    },
+    {
+      "id": "sst-terms-wildlife-as-food-and-income",
+      "title": "SST 7: Wildlife as Food and Income 野生动物作为食物与经济来源",
+      "passage": "Wildlife as Food and Income 野生动物作为食物与经济来源",
+      "answer": "wildlife, livelihood, an important role, East and West Africa, a source of food and income, poverty, animal protein, the management of fish resources, wildlife tourism, the top source of income",
+      "wordCount": 30,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 7,
+        "topicTitle": "Wildlife as Food and Income 野生动物作为食物与经济来源",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "sst-terms-big-bang-theory",
+      "title": "SST 8: Big Bang Theory 宇宙大爆炸",
+      "passage": "Big Bang Theory 宇宙大爆炸",
+      "answer": "cosmology, the Big Bang, the universe, the law of physics, starting in a Big Bang, explaining how the stars work, fitting well, the universe being older than the oldest star, how the universe began, what will happen in the future",
+      "wordCount": 40,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 8,
+        "topicTitle": "Big Bang Theory 宇宙大爆炸",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "sst-terms-obese-women",
+      "title": "SST 9: Obese Women 女性体脂实验",
+      "passage": "Obese Women 女性体脂实验",
+      "answer": "thirty-one obese women, a Canadian experiment, testing changes in body fat, doing less exercise consciously or unconsciously, psychological reasons, strict daily dietary requirements, doing exercise as instructed, weight loss, staying the same, weight gain",
+      "wordCount": 34,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 9,
+        "topicTitle": "Obese Women 女性体脂实验",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "sst-terms-the-decline-of-bees",
+      "title": "SST 10: The Decline of Bees 蜜蜂数量减少",
+      "passage": "The Decline of Bees 蜜蜂数量减少",
+      "answer": "the decline of bees, a well-documented conclusion, variation across species, pollinator loss, a catastrophe, fixing the recognized problems, awareness of the problem, being supported by good, strong scientific evidence",
+      "wordCount": 29,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 10,
+        "topicTitle": "The Decline of Bees 蜜蜂数量减少",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "sst-terms-smart-consumers-and-brand",
+      "title": "SST 11: Smart Consumers and Brand 品牌与顾客需求",
+      "passage": "Smart Consumers and Brand 品牌与顾客需求",
+      "answer": "a brand, smart consumers, paying more for a better brand, the Second Moment of Truth, fundamental engineering contradictions, strong and soft products",
+      "wordCount": 22,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 11,
+        "topicTitle": "Smart Consumers and Brand 品牌与顾客需求",
+        "termCount": 6
+      }
+    },
+    {
+      "id": "sst-terms-misuse-of-drugs",
+      "title": "SST 12: Misuse of Drugs 用药不当的危害",
+      "passage": "Misuse of Drugs 用药不当的危害",
+      "answer": "keeping drugs at home, danger, being accidentally taken by children, the expiration date, taking the leftover drugs, an allergy, giving appropriate prescriptions, the wrong indications, prevention, physicians, completing the full course",
+      "wordCount": 31,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 12,
+        "topicTitle": "Misuse of Drugs 用药不当的危害",
+        "termCount": 11
+      }
+    },
+    {
+      "id": "sst-terms-genes-affect-human-behaviors",
+      "title": "SST 13: Genes Affect Human Behaviors 基因影响人类行为",
+      "passage": "Genes Affect Human Behaviors 基因影响人类行为",
+      "answer": "the discovery of the DNA structure, genes, people's physical structure, the study of mapping genes, physical and psychological behaviors, changing the way we understand our behavior, the research on genes, integrated information, biology, psychology, neuroscience",
+      "wordCount": 35,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 13,
+        "topicTitle": "Genes Affect Human Behaviors 基因影响人类行为",
+        "termCount": 11
+      }
+    },
+    {
+      "id": "sst-terms-market-economy",
+      "title": "SST 14: Market Economy 市场经济",
+      "passage": "Market Economy 市场经济",
+      "answer": "the notions of pragmatism and democracy, tempering the market economy, the Industrial Revolution, the working class, negative effects on the living standards, circumscribing the worst behaviors, legislation about working conditions, reversing some damage, widespread sharing",
+      "wordCount": 35,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 14,
+        "topicTitle": "Market Economy 市场经济",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "sst-terms-therapeutic-environment",
+      "title": "SST 15: Therapeutic Environment 治疗环境",
+      "passage": "Therapeutic Environment 治疗环境",
+      "answer": "the therapeutic environment, positive impacts on patients' recovery",
+      "wordCount": 8,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 15,
+        "topicTitle": "Therapeutic Environment 治疗环境",
+        "termCount": 2
+      }
+    },
+    {
+      "id": "sst-terms-babies-just-want-to-be-smiled-at",
+      "title": "SST 16: Babies Just Want to Be Smiled at 婴儿喜欢笑容",
+      "passage": "Babies Just Want to Be Smiled at 婴儿喜欢笑容",
+      "answer": "interactions between babies and their mothers, babies' smiles, strategic smiles, not spontaneous smiles, a manner of sophisticated timing, wanting to be smiled at",
+      "wordCount": 23,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 16,
+        "topicTitle": "Babies Just Want to Be Smiled at 婴儿喜欢笑容",
+        "termCount": 6
+      }
+    },
+    {
+      "id": "sst-terms-newspaper-industry",
+      "title": "SST 17: Newspaper Industry 新闻业下滑",
+      "passage": "Newspaper Industry 新闻业下滑",
+      "answer": "the economic models of newspapers, crumbling, the newspaper industry, shrinking, newspaper publishers' red cash flow, the breakeven point, the decreasing number of advertising and buyers, being online only",
+      "wordCount": 28,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 17,
+        "topicTitle": "Newspaper Industry 新闻业下滑",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "sst-terms-automated-vehicles",
+      "title": "SST 18: Automated Vehicles 自动化汽车",
+      "passage": "Automated Vehicles 自动化汽车",
+      "answer": "automation technology in vehicles, a hot topic, fuel-efficient technology, different levels of automation, being completely under vehicle control, conditional automation, intervening under circumstances, more acceptable technology to most of the public",
+      "wordCount": 31,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 18,
+        "topicTitle": "Automated Vehicles 自动化汽车",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "sst-terms-chimpanzees",
+      "title": "SST 19: Chimpanzees 拯救大猩猩",
+      "passage": "Chimpanzees 拯救大猩猩",
+      "answer": "the Nonhuman Rights Project, animals, legal rights, an organization, the plaintiff, Tommy, the New York Court, releasing him, being locked in a cage for research purposes, chimpanzees, cognitive capacities, not approving the appeal, cognitive skills",
+      "wordCount": 35,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 19,
+        "topicTitle": "Chimpanzees 拯救大猩猩",
+        "termCount": 13
+      }
+    },
+    {
+      "id": "sst-terms-fight-or-flight-response",
+      "title": "SST 20: Fight-or-flight Response 迎战或逃跑反应",
+      "passage": "Fight-or-flight Response 迎战或逃跑反应",
+      "answer": "fight-or-flight response, basic responses to stress, a survival mechanism, evolution, physiological changes, an increase in heart rate, blood pressure, the availability of energy, threatening situations, coping with stress",
+      "wordCount": 28,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 20,
+        "topicTitle": "Fight-or-flight Response 迎战或逃跑反应",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "sst-terms-globalization-detraditionalization",
+      "title": "SST 21: Globalization & Detraditionalization全球化导致传统文化丧失",
+      "passage": "Globalization & Detraditionalization全球化导致传统文化丧失",
+      "answer": "a global village, instant communications, the internet, a shrinking world, globalization, detraditionalization, the erosion of traditional culture and conventional ways of doing things, rejecting their own culture, imitating the Hollywood models",
+      "wordCount": 31,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 21,
+        "topicTitle": "Globalization & Detraditionalization全球化导致传统文化丧失",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "sst-terms-what-happened-to-journalism",
+      "title": "SST 22: What happened to Journalism 网络影响传媒",
+      "passage": "What happened to Journalism 网络影响传媒",
+      "answer": "the rise of the Internet, a great impact on journalism",
+      "wordCount": 10,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 22,
+        "topicTitle": "What happened to Journalism 网络影响传媒",
+        "termCount": 2
+      }
+    },
+    {
+      "id": "sst-terms-cultural-diversity-in-australia",
+      "title": "SST 23: Cultural Diversity in Australia 澳大利亚多元文化",
+      "passage": "Cultural Diversity in Australia 澳大利亚多元文化",
+      "answer": "Australia, cultural diversity",
+      "wordCount": 3,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 23,
+        "topicTitle": "Cultural Diversity in Australia 澳大利亚多元文化",
+        "termCount": 2
+      }
+    },
+    {
+      "id": "sst-terms-manager",
+      "title": "SST 24: Manager 经理应该自我提升",
+      "passage": "Manager 经理应该自我提升",
+      "answer": "the best manager, busy managers, reading more books, self-improvement, a professor of management, broad perspectives, a highlighted point",
+      "wordCount": 18,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 24,
+        "topicTitle": "Manager 经理应该自我提升",
+        "termCount": 7
+      }
+    },
+    {
+      "id": "sst-terms-credit-card-experiment",
+      "title": "SST 25: Credit Card Experiment 信用卡实验",
+      "passage": "Credit Card Experiment 信用卡实验",
+      "answer": "an experiment on customers' behaviors, inactive credit card users, a message offering benefits, a message implying a penalty, the benefits, a potential loss, a motivation",
+      "wordCount": 25,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 25,
+        "topicTitle": "Credit Card Experiment 信用卡实验",
+        "termCount": 7
+      }
+    },
+    {
+      "id": "sst-terms-the-history-of-software",
+      "title": "SST 26: The History of Software软件发展史",
+      "passage": "The History of Software软件发展史",
+      "answer": "the history of the software and IT industry, a new industry, a short time, a major new discipline, the rapid expansion, storage costs, the rapid fall, all areas of life, Moore's Law, a stampede, guiding the development in the future",
+      "wordCount": 40,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 26,
+        "topicTitle": "The History of Software软件发展史",
+        "termCount": 11
+      }
+    },
+    {
+      "id": "sst-terms-canned-food-during-the-great-depression",
+      "title": "SST 27: Canned Food during the Great Depression 大萧条时期的罐装食品",
+      "passage": "Canned Food during the Great Depression 大萧条时期的罐装食品",
+      "answer": "canned food, entering the market, the Great Depression, refrigerators, high popularity, cities and rural areas, purchasing appliances, the rise of frozen foods, freezer cases, supermarkets, the beginning of modern food technology",
+      "wordCount": 31,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 27,
+        "topicTitle": "Canned Food during the Great Depression 大萧条时期的罐装食品",
+        "termCount": 11
+      }
+    },
+    {
+      "id": "sst-terms-roman-city-planning",
+      "title": "SST 28: Roman City Planning 罗马城市规划",
+      "passage": "Roman City Planning 罗马城市规划",
+      "answer": "Rome, growing over time, Romans, their cities' structure, a very methodical way, military strategy and planning, camps, a geometric plan, square, rectangle, ideal Roman cities, military camp design",
+      "wordCount": 28,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 28,
+        "topicTitle": "Roman City Planning 罗马城市规划",
+        "termCount": 12
+      }
+    },
+    {
+      "id": "sst-terms-synthetic-biology-genetic-engineering",
+      "title": "SST 29: Synthetic Biology & Genetic Engineering 合成生物学与基因工程",
+      "passage": "Synthetic Biology & Genetic Engineering 合成生物学与基因工程",
+      "answer": "synthetic biology, the biological system, the next level of genetic engineering, synthesizing DNA, creating new organisms, building a cellular factory, getting billions of bacteria from one bacterium",
+      "wordCount": 27,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 29,
+        "topicTitle": "Synthetic Biology & Genetic Engineering 合成生物学与基因工程",
+        "termCount": 7
+      }
+    },
+    {
+      "id": "sst-terms-online-research",
+      "title": "SST 30: Online Research 线上调研",
+      "passage": "Online Research 线上调研",
+      "answer": "the rapid growth of the Internet, quality and quantity, online research, being quick, less expense, the access to hard-to-reach groups, drawbacks, no face-to-face communication or body language, not knowing who they are",
+      "wordCount": 32,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 30,
+        "topicTitle": "Online Research 线上调研",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "sst-terms-the-history-of-english",
+      "title": "SST 31: The History of English 英语语言发展史",
+      "passage": "The History of English 英语语言发展史",
+      "answer": "English, the history of the English language, a pure language, a variety of many languages, borrowing words from 350 other languages, Shakespeare's period, the hate of borrowed words, original English",
+      "wordCount": 30,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 31,
+        "topicTitle": "The History of English 英语语言发展史",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "sst-terms-food-crisis",
+      "title": "SST 32: Food Crisis 粮食危机",
+      "passage": "Food Crisis 粮食危机",
+      "answer": "projection, suffering from a serious food crisis, the next 30 years, 2030, doubling the yield of our production, feeding a growing global population, an urgent matter, elevating food production, scientists' predictions, an increase in food production by 30% to 50%, developing countries, the next three years",
+      "wordCount": 46,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 32,
+        "topicTitle": "Food Crisis 粮食危机",
+        "termCount": 12
+      }
+    },
+    {
+      "id": "sst-terms-great-ideas",
+      "title": "SST 33: Great Ideas 好想法",
+      "passage": "Great Ideas 好想法",
+      "answer": "a successful entrepreneur, good ideas, a great idea, the definition, varying definitions, novel and unique ideas, no one having thought about it before, productive ideas, transformative ideas",
+      "wordCount": 27,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 33,
+        "topicTitle": "Great Ideas 好想法",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "sst-terms-natural-selection-of-buildings",
+      "title": "SST 34: Natural Selection of Buildings 建筑的自然选择",
+      "passage": "Natural Selection of Buildings 建筑的自然选择",
+      "answer": "poorly designed buildings, falling down, being modified, design flaws of buildings that are 50 to 60 years old, being rectified, historic buildings that were modified, performing well, late 20th-century buildings, the process of natural selection, surviving or dying, criticizing design flaws, unfair criticism",
+      "wordCount": 43,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 34,
+        "topicTitle": "Natural Selection of Buildings 建筑的自然选择",
+        "termCount": 12
+      }
+    },
+    {
+      "id": "sst-terms-negativity-bias",
+      "title": "SST 35: Negativity Bias 消极偏差",
+      "passage": "Negativity Bias 消极偏差",
+      "answer": "negativity bias, paying more attention to negative emotions, positive emotions, content and pleasant feelings, survival in the face of life-threatening issues, the evaluation of the environment",
+      "wordCount": 26,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 35,
+        "topicTitle": "Negativity Bias 消极偏差",
+        "termCount": 6
+      }
+    },
+    {
+      "id": "sst-terms-water-recycling",
+      "title": "SST 36: Water Recycling 水的循环利用",
+      "passage": "Water Recycling 水的循环利用",
+      "answer": "the lack of generation of much new water, the process of generating water, a difficult process, water recycling, water recycling for industrial use, little water recycling technology in the home, a modern home, a lack of thought about recycling water",
+      "wordCount": 40,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 36,
+        "topicTitle": "Water Recycling 水的循环利用",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "sst-terms-misunderstanding-of-globalization",
+      "title": "SST 37: Misunderstanding of Globalization 对全球化的误解",
+      "passage": "Misunderstanding of Globalization 对全球化的误解",
+      "answer": "globalization, an overused and misunderstood concept, the starting point, a globalization process of industries and markets instead of countries, the integration of economic activities across borders, the rising interconnectedness between countries and markets",
+      "wordCount": 33,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 37,
+        "topicTitle": "Misunderstanding of Globalization 对全球化的误解",
+        "termCount": 6
+      }
+    },
+    {
+      "id": "sst-terms-inequality-in-children",
+      "title": "SST 38: Inequality in Children 儿童成长的不平等",
+      "passage": "Inequality in Children 儿童成长的不平等",
+      "answer": "the professor's sociology research, the capacity of well-educated parents, prosperous children, a very compelling and disturbing fact, obvious ways to address the deep-rooted inequality",
+      "wordCount": 24,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 38,
+        "topicTitle": "Inequality in Children 儿童成长的不平等",
+        "termCount": 5
+      }
+    },
+    {
+      "id": "sst-terms-the-industrial-revolution",
+      "title": "SST 39: The Industrial Revolution 工业革命",
+      "passage": "The Industrial Revolution 工业革命",
+      "answer": "the idea of the Industrial Revolution, the creation of machines, the textile and mining industries, industrialization, a situation of winners and losers, the rejection of the idea, the intensification of forms of production that were already there, the rapid rise, traditional forms of production",
+      "wordCount": 44,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 39,
+        "topicTitle": "The Industrial Revolution 工业革命",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "sst-terms-organization-studies",
+      "title": "SST 40: Organization Studies 组织研究",
+      "passage": "Organization Studies 组织研究",
+      "answer": "organization studies, a whole family of disciplines, sociology, cultural studies, enjoying doing organization studies, broad range and breadth, liberating ideas without disciplinary divisions",
+      "wordCount": 23,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 40,
+        "topicTitle": "Organization Studies 组织研究",
+        "termCount": 7
+      }
+    },
+    {
+      "id": "sst-terms-australian-immigration",
+      "title": "SST 41: Australian Immigration 澳大利亚移民",
+      "passage": "Australian Immigration 澳大利亚移民",
+      "answer": "the ancestors of the present indigenous people, the first inhabitants, Australia, 43000 years before present, the Aboriginal community, development, diversification and settlement, the 1970s and 1980s, refugees, the multiculturalism policy, 2004-2005, new settlers, the immigrant population, Asia, Sydney",
+      "wordCount": 38,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 41,
+        "topicTitle": "Australian Immigration 澳大利亚移民",
+        "termCount": 14
+      }
+    },
+    {
+      "id": "sst-terms-stock-market-and-modern-business",
+      "title": "SST 42: Stock Market and Modern Business 股票市场与现代企业",
+      "passage": "Stock Market and Modern Business 股票市场与现代企业",
+      "answer": "the stock market, manufacturing companies, the differential use of stocks, fundraising, the input of money into companies, the output of money, traditional companies",
+      "wordCount": 23,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 42,
+        "topicTitle": "Stock Market and Modern Business 股票市场与现代企业",
+        "termCount": 7
+      }
+    },
+    {
+      "id": "sst-terms-a-luxury-brand",
+      "title": "SST 43: A Luxury Brand 奢侈品",
+      "passage": "A Luxury Brand 奢侈品",
+      "answer": "what makes a luxury brand, how we distinguish it, the standard business response, exclusivity, reality, the dependence on whom you talk to",
+      "wordCount": 22,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 43,
+        "topicTitle": "A Luxury Brand 奢侈品",
+        "termCount": 6
+      }
+    },
+    {
+      "id": "sst-terms-the-stability-of-mood",
+      "title": "SST 44: The Stability of Mood 情绪稳定",
+      "passage": "The Stability of Mood 情绪稳定",
+      "answer": "the stability of mood, variation among different people, getting intense easily, riding a roller coaster, loose emotions, the secret of happiness, mild contentment, a balance between intense and loose emotions",
+      "wordCount": 30,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 44,
+        "topicTitle": "The Stability of Mood 情绪稳定",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "sst-terms-women-leadership",
+      "title": "SST 45: Women Leadership 领导力",
+      "passage": "Women Leadership 领导力",
+      "answer": "women's leadership, men's being out in front, women's being behind the scenes, women's beginning to come out in front",
+      "wordCount": 19,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 45,
+        "topicTitle": "Women Leadership 领导力",
+        "termCount": 4
+      }
+    },
+    {
+      "id": "sst-terms-social-difficulties-in-children",
+      "title": "SST 46: Social Difficulties in Children 儿童的社交困难",
+      "passage": "Social Difficulties in Children 儿童的社交困难",
+      "answer": "Children, social difficulties, particular risks, an experiment in a high school, a movie director, their choice of story structure, the involvement of lots of different skills, the cool movies they had made, the intervention effect, the improvement of their self-regulation and critical thinking skills",
+      "wordCount": 44,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 46,
+        "topicTitle": "Social Difficulties in Children 儿童的社交困难",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "sst-terms-paper-rejection",
+      "title": "SST 47: Paper Rejection 论文遭拒",
+      "passage": "Paper Rejection 论文遭拒",
+      "answer": "advice on paper rejection and publishing, young scientists, the chance of getting a paper published, a smaller and smaller chance, the positive impact on the career path, attracting and engaging young researchers",
+      "wordCount": 32,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 47,
+        "topicTitle": "Paper Rejection 论文遭拒",
+        "termCount": 6
+      }
+    },
+    {
+      "id": "sst-terms-bees-genes-and-darwin",
+      "title": "SST 48: Bees' Genes and Darwin 蜜蜂基因与达尔文",
+      "passage": "Bees' Genes and Darwin 蜜蜂基因与达尔文",
+      "answer": "the genes of bees, evolution",
+      "wordCount": 5,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 48,
+        "topicTitle": "Bees' Genes and Darwin 蜜蜂基因与达尔文",
+        "termCount": 2
+      }
+    },
+    {
+      "id": "sst-terms-machines-increase-unemployment",
+      "title": "SST 49: Machines Increase Unemployment 机器增加失业率",
+      "passage": "Machines Increase Unemployment 机器增加失业率",
+      "answer": "the development of machines, the increasing advancement, face recognition, language processing techniques, high dependence on machines, making a profit, increased unemployment rate, rising unemployment and redundancies, the creation of more jobs",
+      "wordCount": 31,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 49,
+        "topicTitle": "Machines Increase Unemployment 机器增加失业率",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "sst-terms-symmetry-in-mathematics",
+      "title": "SST 50: Symmetry in Mathematics 数学中的对称性",
+      "passage": "Symmetry in Mathematics 数学中的对称性",
+      "answer": "the historical objects in museums, mathematical significance, the stones discovered in Scotland, the first examples of humans exploring the concept of symmetry, what symmetry is in nature, what these stones are for, mathematicians, mathematical objects for joy and beauty",
+      "wordCount": 39,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 50,
+        "topicTitle": "Symmetry in Mathematics 数学中的对称性",
+        "termCount": 8
+      }
+    },
+    {
+      "id": "sst-terms-global-marketing",
+      "title": "SST 51: Global Marketing 全球市场营销",
+      "passage": "Global Marketing 全球市场营销",
+      "answer": "global marketing, the sale of products into the global market, identifying the comparative advantages of your products, companies, the innovation of products, the research and development of products, individuals, the improvement of their skills, meeting the requirements of the global market",
+      "wordCount": 41,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 51,
+        "topicTitle": "Global Marketing 全球市场营销",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "sst-terms-hook",
+      "title": "SST 52: Hook 议论文开篇",
+      "passage": "Hook 议论文开篇",
+      "answer": "a hook, writing a persuasive essay, grabbing the reader's attention, the controversial issue, provoking emotional interest, using statistics and facts, using strong wording, the urgency of the addressed topic, presenting hypothetical or worst-case scenarios",
+      "wordCount": 34,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 52,
+        "topicTitle": "Hook 议论文开篇",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "sst-terms-modern-poetry",
+      "title": "SST 53: Modern Poetry 现代诗歌",
+      "passage": "Modern Poetry 现代诗歌",
+      "answer": "modern poetry, the literature of a period, several poets, close reading, a sense of modernism, one of the richest fields, English language writing, enjoying poems, being puzzled by poems, learning from poems",
+      "wordCount": 32,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 53,
+        "topicTitle": "Modern Poetry 现代诗歌",
+        "termCount": 10
+      }
+    },
+    {
+      "id": "sst-terms-climate-change-predictions",
+      "title": "SST 54: Climate Change Predictions 气候变暖预测",
+      "passage": "Climate Change Predictions 气候变暖预测",
+      "answer": "the reality of global climate change, panic, criticizing the prediction of the population bomb, being unable to take the risk, wrong predictions, major precipitation changes",
+      "wordCount": 25,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 54,
+        "topicTitle": "Climate Change Predictions 气候变暖预测",
+        "termCount": 6
+      }
+    },
+    {
+      "id": "sst-terms-why-should-we-read-the-republic",
+      "title": "SST 55: Why Should We Read The Republic? 为什么要读《理想国》",
+      "passage": "Why Should We Read The Republic? 为什么要读《理想国》",
+      "answer": "the Republic, a readable book, the genius Plato, a living conversation, the fundamental question, \"why we should bother to be good\", a world where crime and injustice tread down good people",
+      "wordCount": 31,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 55,
+        "topicTitle": "Why Should We Read The Republic? 为什么要读《理想国》",
+        "termCount": 7
+      }
+    },
+    {
+      "id": "sst-terms-two-types-of-motivation",
+      "title": "SST 56: Two Types of Motivation 两类动机",
+      "passage": "Two Types of Motivation 两类动机",
+      "answer": "two types of motivation, approach motivation, avoidance motivation, vocational plans, driving away things that are negative, the reduction of anxiety, intense motivation",
+      "wordCount": 22,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 56,
+        "topicTitle": "Two Types of Motivation 两类动机",
+        "termCount": 7
+      }
+    },
+    {
+      "id": "sst-terms-bees-waggle-dance",
+      "title": "SST 57: Bees Waggle Dance (女生版) 蜜蜂摇摆舞",
+      "passage": "Bees Waggle Dance (女生版) 蜜蜂摇摆舞",
+      "answer": "bees, a waggle dance, communication system, a good food source, telling other bees, a behavior study, bees' dancing behaviors, the dance and the sounds, different flowers and the environment",
+      "wordCount": 29,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 57,
+        "topicTitle": "Bees Waggle Dance (女生版) 蜜蜂摇摆舞",
+        "termCount": 9
+      }
+    },
+    {
+      "id": "sst-terms-national-wealth-and-adam-smith",
+      "title": "SST 58: National wealth and Adam Smith 国家财富与亚当斯密",
+      "passage": "National wealth and Adam Smith 国家财富与亚当斯密",
+      "answer": "the Industrial Revolution, British economists, a nation's wealth, the money people could pile up, Adam Smith, agriculture, manufacturing, the ability to provide outputs, being equal to the nation's income, national output",
+      "wordCount": 31,
+      "sourceSet": "pte-sst-complete-with-ipa",
+      "metadata": {
+        "difficulty": "normal",
+        "category": "pte-sst-terms",
+        "source": "pte-sst-terms",
+        "tags": [
+          "sst-terms",
+          "answer-typing",
+          "monkeytype"
+        ],
+        "topicNumber": 58,
+        "topicTitle": "National wealth and Adam Smith 国家财富与亚当斯密",
+        "termCount": 10
+      }
+    }
+  ]
+}

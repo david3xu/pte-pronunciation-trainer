@@ -288,14 +288,17 @@ export interface UIConfig {
 /**
  * Settings defaults
  */
+/** Times a word is spoken during auto-play: at most 3. */
+export type RepeatCount = 1 | 2 | 3;
+
 export interface SettingsDefaults {
   autoPlayNext: boolean;
   repeatMode: 'off' | 'one' | 'all';
   showPhonetic: boolean;
   ttsRate: number;
   ttsVolume: number;
-  vocabRepeatCount: 1 | 3 | 5;
-  wordRepeatCount: Record<Difficulty, 1 | 3 | 5>;
+  vocabRepeatCount: RepeatCount;
+  wordRepeatCount: Record<Difficulty, RepeatCount>;
   practiceMode: PracticeMode | null;
   difficultyFilter: Difficulty | 'all';
   theme: 'light' | 'dark' | 'auto';

@@ -99,7 +99,7 @@ export interface SettingsState {
   showPhonetic: boolean;
   ttsRate: number;
   ttsVoice: string | null;
-  vocabRepeatCount: 1 | 3 | 5; // Fallback repeat count; vocabulary items default by difficulty
+  vocabRepeatCount: 1 | 2 | 3; // Fallback repeat count; items default by difficulty (easy 1, normal 2, hard 3)
 
   // Difficulty filter
   difficultyFilter: Difficulty | 'all';

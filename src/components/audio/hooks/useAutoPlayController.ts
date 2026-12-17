@@ -66,12 +66,14 @@ const getItemDifficultyAndCategory = (
   return { difficulty: item.difficulty, category: item.category };
 };
 
-const getDefaultRepeatCountForDifficulty = (difficulty?: Difficulty): 1 | 3 | 5 => {
-  const repeatDefaults = appConfig.get<Record<Difficulty, 1 | 3 | 5>>(
+/** Easy 1, normal 2, hard 3. Items without a difficulty return undefined, so
+ * the queue engine falls back to the Settings repeat count. */
+const getDefaultRepeatCountForDifficulty = (difficulty?: Difficulty): 1 | 2 | 3 | undefined => {
+  const repeatDefaults = appConfig.get<Record<Difficulty, 1 | 2 | 3>>(
     'settings.defaults.wordRepeatCount',
-    { easy: 1, normal: 3, hard: 5 }
+    { easy: 1, normal: 2, hard: 3 }
   );
-  return difficulty ? repeatDefaults[difficulty] : repeatDefaults.normal;
+  return difficulty ? repeatDefaults[difficulty] : undefined;
 };
 
 const toQueueItem = (
@@ -149,7 +151,7 @@ export const useAutoPlayController = () => {
 
   // Keep repeat settings in sync with engine
   useEffect(() => {
-    const fallbackRepeatCount = appConfig.get<1 | 3 | 5>('settings.defaults.vocabRepeatCount', 3);
+    const fallbackRepeatCount = appConfig.get<1 | 2 | 3>('settings.defaults.vocabRepeatCount', 2);
     queueEngine.setDefaultRepeatCount(settings.vocabRepeatCount || fallbackRepeatCount);
   }, [settings.vocabRepeatCount]);
 

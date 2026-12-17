@@ -65,11 +65,11 @@ describe('Config Validation', () => {
 
   describe('Repeat Count Defaults (single source of truth)', () => {
     it('defines fallback and difficulty-based word repeat defaults', () => {
-      expect(appConfig.get('settings.defaults.vocabRepeatCount')).toBe(3);
+      expect(appConfig.get('settings.defaults.vocabRepeatCount')).toBe(2);
       expect(appConfig.get('settings.defaults.wordRepeatCount')).toEqual({
         easy: 1,
-        normal: 3,
-        hard: 5,
+        normal: 2,
+        hard: 3,
       });
     });
   });

@@ -49,7 +49,12 @@ import type {
  */
 const DEFAULT_VOCABULARY_BOOK = appConfig.getDefaultVocabularyBookId();
 const DEFAULT_TTS_RATE = appConfig.get<number>('settings.defaults.ttsRate', 0.7);
-const DEFAULT_VOCAB_REPEAT_COUNT = appConfig.get<1 | 3 | 5>('settings.defaults.vocabRepeatCount', 3);
+const DEFAULT_VOCAB_REPEAT_COUNT = appConfig.get<1 | 2 | 3>('settings.defaults.vocabRepeatCount', 2);
+const isRepeatCount = (value: unknown): value is 1 | 2 | 3 => value === 1 || value === 2 || value === 3;
+// Before storage version 1, repeat counts were 1, 3 or 5. Saved choices map
+// once onto the 1, 2 or 3 scale; later choices of 3 are kept as they are.
+const LEGACY_REPEAT_COUNTS: Record<number, 1 | 2 | 3> = { 1: 1, 3: 2, 5: 3 };
+const STORAGE_VERSION = 1;
 const PREVIOUS_DEFAULT_TTS_RATES = new Set([1.0, 1.2]);
 
 /**
@@ -810,6 +815,18 @@ export const useAppStore = create<AppState>()(
         }),
         {
           name: 'pte-app-storage', // LocalStorage key
+          version: STORAGE_VERSION,
+          migrate: (persistedState, version) => {
+            const persisted = (persistedState ?? {}) as { settings?: { vocabRepeatCount?: unknown } };
+            if (version < 1 && persisted.settings) {
+              const saved = persisted.settings.vocabRepeatCount;
+              persisted.settings.vocabRepeatCount =
+                typeof saved === 'number' && saved in LEGACY_REPEAT_COUNTS
+                  ? LEGACY_REPEAT_COUNTS[saved]
+                  : DEFAULT_VOCAB_REPEAT_COUNT;
+            }
+            return persisted as unknown as AppState;
+          },
           partialize: (state) => ({
             // Persist settings, audio preferences, and progress
             settings: state.settings,
@@ -838,6 +855,9 @@ export const useAppStore = create<AppState>()(
               ttsRate: persistedSettings?.ttsRate !== undefined && PREVIOUS_DEFAULT_TTS_RATES.has(persistedSettings.ttsRate)
                 ? DEFAULT_TTS_RATE
                 : persistedSettings?.ttsRate ?? currentState.settings.ttsRate,
+              vocabRepeatCount: isRepeatCount(persistedSettings?.vocabRepeatCount)
+                ? persistedSettings.vocabRepeatCount
+                : currentState.settings.vocabRepeatCount,
             };
             return {
               ...currentState,

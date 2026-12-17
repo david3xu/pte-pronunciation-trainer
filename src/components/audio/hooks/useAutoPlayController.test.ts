@@ -193,11 +193,30 @@ describe('useAutoPlayController - queue engine delegation', () => {
     expect(engineMock.load).toHaveBeenCalledWith(
       [
         expect.objectContaining({ id: 'easy-word', repeatCount: 1 }),
-        expect.objectContaining({ id: 'normal-word', repeatCount: 3 }),
-        expect.objectContaining({ id: 'hard-word', repeatCount: 5 }),
+        expect.objectContaining({ id: 'normal-word', repeatCount: 2 }),
+        expect.objectContaining({ id: 'hard-word', repeatCount: 3 }),
       ],
       expect.any(Number)
     );
+  });
+
+  it('leaves words without a difficulty to the Settings repeat count', async () => {
+    const store = useAppStore.getState();
+    const dataset = [
+      { id: 'plain-word', english: 'plain word', category: 'test' },
+    ] as unknown as Parameters<typeof store.vocabulary.setDataset>[0];
+    store.vocabulary.setDataset(dataset, 'test');
+
+    const { result } = renderHook(() => useAutoPlayController());
+
+    act(() => {
+      result.current.handlePlay();
+    });
+    await flush();
+
+    const loaded = engineMock.load.mock.calls.at(-1)?.[0] as Array<{ id: string; repeatCount?: number }>;
+    expect(loaded[0]).toMatchObject({ id: 'plain-word' });
+    expect(loaded[0]?.repeatCount).toBeUndefined();
   });
 
   it('resumes instead of reloading the queue when the engine is already paused', async () => {

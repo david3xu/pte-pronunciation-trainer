@@ -111,6 +111,8 @@ export type QueueAudioService = Pick<
 
 /** Prefetch stays deliberately small: the next 1-2 clips only. */
 const PREFETCH_WINDOW = 2;
+/** No word is ever spoken more than this many times in a row. */
+const MAX_REPEAT_COUNT = 3;
 
 /**
  * Queue/state-machine layer over the shared background audio service.
@@ -833,7 +835,7 @@ export class AudioQueueEngine {
   }
 
   private normalizeRepeatCount(repeatCount: number): number {
-    return Math.max(1, Math.trunc(repeatCount));
+    return Math.min(MAX_REPEAT_COUNT, Math.max(1, Math.trunc(repeatCount)));
   }
 
   private requireCurrentItem(): QueueItem | null {

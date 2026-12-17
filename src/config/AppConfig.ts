@@ -291,11 +291,12 @@ export class AppConfig {
           showPhonetic: true,
           ttsRate: 0.7,
           ttsVolume: 1.0,
-          vocabRepeatCount: 3,
+          // Auto-play repeats per word by difficulty, never more than 3.
+          vocabRepeatCount: 2,
           wordRepeatCount: {
             easy: 1,
-            normal: 3,
-            hard: 5
+            normal: 2,
+            hard: 3
           },
           practiceMode: null,
           difficultyFilter: 'all',

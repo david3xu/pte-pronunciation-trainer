@@ -27,11 +27,11 @@ interface SettingsPanelProps {
 }
 
 const SettingsPanel: React.FC<SettingsPanelProps> = ({ isOpen, onClose }) => {
-  const repeatDefaults = appConfig.get<Record<'easy' | 'normal' | 'hard', 1 | 3 | 5>>(
+  const repeatDefaults = appConfig.get<Record<'easy' | 'normal' | 'hard', 1 | 2 | 3>>(
     'settings.defaults.wordRepeatCount',
-    { easy: 1, normal: 3, hard: 5 }
+    { easy: 1, normal: 2, hard: 3 }
   );
-  const fallbackRepeatCount = appConfig.get<1 | 3 | 5>('settings.defaults.vocabRepeatCount', repeatDefaults.normal);
+  const fallbackRepeatCount = appConfig.get<1 | 2 | 3>('settings.defaults.vocabRepeatCount', repeatDefaults.normal);
 
   // Get settings data using selectors
   const settings = useSettings();
@@ -430,19 +430,19 @@ const SettingsPanel: React.FC<SettingsPanelProps> = ({ isOpen, onClose }) => {
               <Flex direction="column" gap="2">
                 <Text size="3" weight="medium">Word Repeat Count</Text>
                 <Text size="2" color="gray" mb="1">
-                  Default auto-play repeats: easy words {repeatDefaults.easy} time, normal words {repeatDefaults.normal} times, hard words {repeatDefaults.hard} times
+                  Auto-play repeats each word by difficulty: easy {repeatDefaults.easy} time, normal {repeatDefaults.normal} times, hard {repeatDefaults.hard} times (3 at most). Words without a difficulty use the count below.
                 </Text>
                 <Select.Root
                   value={String(settings.vocabRepeatCount || fallbackRepeatCount)}
                   onValueChange={(value) =>
-                    updateSetting('vocabRepeatCount', Number(value) as 1 | 3 | 5)
+                    updateSetting('vocabRepeatCount', Number(value) as 1 | 2 | 3)
                   }
                 >
                   <Select.Trigger />
                   <Select.Content>
-                    <Select.Item value="1">1 time fallback</Select.Item>
-                    <Select.Item value="3">3 times fallback (normal default)</Select.Item>
-                    <Select.Item value="5">5 times fallback</Select.Item>
+                    <Select.Item value="1">1 time</Select.Item>
+                    <Select.Item value="2">2 times (default)</Select.Item>
+                    <Select.Item value="3">3 times</Select.Item>
                   </Select.Content>
                 </Select.Root>
               </Flex>

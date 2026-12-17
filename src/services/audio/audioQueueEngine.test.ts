@@ -214,6 +214,24 @@ describe('AudioQueueEngine', () => {
     expect(engine.getPlaybackState()).toBe('idle');
   });
 
+  it('never repeats an item more than 3 times', async () => {
+    const items = createItems();
+    items[0] = { ...items[0]!, repeatCount: 5 };
+    const onClipEnded = vi.fn();
+    const engine = new AudioQueueEngine();
+    engine.setListeners({ onClipEnded });
+    engine.load(items);
+    await engine.start();
+
+    for (let i = 0; i < 3; i += 1) {
+      getHandlers().onEnded?.();
+      await flushQueueWork();
+    }
+
+    expect(onClipEnded).toHaveBeenCalledWith(expect.objectContaining({ repeatIndex: 3, repeatCount: 3 }));
+    expect(engine.getCurrentIndex()).toBe(1);
+  });
+
   it('repeats an item before advancing after its natural end', async () => {
     const items = createItems();
     items[0] = { ...items[0]!, repeatCount: 2 };

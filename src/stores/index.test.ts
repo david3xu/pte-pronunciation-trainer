@@ -44,6 +44,39 @@ beforeEach(() => {
   }));
 });
 
+describe('repeat count migration', () => {
+  type Saved = { settings?: { vocabRepeatCount?: unknown } };
+  const options = () => useAppStore.persist.getOptions();
+  const migrateSaved = (vocabRepeatCount: unknown, version: number) =>
+    (options().migrate!({ settings: { vocabRepeatCount } }, version) as Saved).settings?.vocabRepeatCount;
+  const mergeSaved = (vocabRepeatCount: unknown) =>
+    (options().merge!({ settings: { vocabRepeatCount } }, useAppStore.getState()) as ReturnType<
+      typeof useAppStore.getState
+    >).settings.vocabRepeatCount;
+
+  it('defaults to 2 repeats', () => {
+    expect(useAppStore.getState().settings.vocabRepeatCount).toBe(2);
+  });
+
+  it('maps saved 1, 3 and 5 repeats from older storage onto 1, 2 and 3', () => {
+    expect(options().version).toBe(1);
+    expect(migrateSaved(1, 0)).toBe(1);
+    expect(migrateSaved(3, 0)).toBe(2);
+    expect(migrateSaved(5, 0)).toBe(3);
+    expect(migrateSaved(undefined, 0)).toBe(2);
+  });
+
+  it('keeps a saved 3 once storage is current', () => {
+    expect(mergeSaved(3)).toBe(3);
+    expect(mergeSaved(2)).toBe(2);
+  });
+
+  it('replaces invalid saved values with the default', () => {
+    expect(mergeSaved(5)).toBe(2);
+    expect(mergeSaved(undefined)).toBe(2);
+  });
+});
+
 describe('store audio settings', () => {
   it('uses settings.ttsRate as the single playback speed source with a 0.7x default', () => {
     const state = useAppStore.getState();

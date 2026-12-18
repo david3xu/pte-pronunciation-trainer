@@ -2,7 +2,7 @@
 
 **Category**: PTE WFD Essential Vocabulary
 **Difficulty**: Hard
-**Total**: 177 words for Write From Dictation
+**Total**: 243 words for Write From Dictation
 
 > WFD必备词汇。本单词本收集了真实考试中出现过的 Write From Dictation 难词。要求做到听到单词读音即可马上写出单词的正确拼写。
 
@@ -185,3 +185,69 @@
 175. erosion | /ɪˈrəʊʒən/ — sounds like **ih-ROH-zhun**
 176. divisions | /dɪˈvɪʒənz/ — sounds like **dih-VIZH-unz**
 177. advocating | /ˈædvəkeɪtɪŋ/ — sounds like **AD-vuh-kay-ting**
+178. architectural | /ˌɑːkɪˈtektʃərəl/ — sounds like **ar-kih-TEK-chur-ul**
+179. threatens | /ˈθretənz/ — sounds like **THRET-unz**
+180. sustainable development | /səˈsteɪnəbəl dɪˈveləpmənt/ — sounds like **suh-STAY-nuh-bul dih-VEL-up-munt**
+181. unavoidable | /ˌʌnəˈvɔɪdəbəl/ — sounds like **un-uh-VOY-duh-bul**
+182. convincing evidence | /kənˈvɪnsɪŋ ˈevɪdəns/ — sounds like **kun-VIN-sing EV-ih-duns**
+183. Roman Republic | /ˈrəʊmən rɪˈpʌblɪk/ — sounds like **ROH-mun rih-PUB-lik**
+184. seminars | /ˈsemɪnɑːz/ — sounds like **SEM-ih-narz**
+185. exempt | /ɪɡˈzempt/ — sounds like **ig-ZEMPT**
+186. clinical work | /ˈklɪnɪkəl wɜːk/ — sounds like **KLIN-ih-kul WURK**
+187. packaging | /ˈpækɪdʒɪŋ/ — sounds like **PAK-ij-ing**
+188. attendance | /əˈtendəns/ — sounds like **uh-TEN-duns**
+189. register | /ˈredʒɪstə/ — sounds like **REJ-ih-stur**
+190. circumstances | /ˈsɜːkəmstənsɪz/ — sounds like **SUR-kum-stun-siz**
+191. antibiotics | /ˌæntibaɪˈɒtɪks/ — sounds like **an-tee-by-OT-iks**
+192. nutritional | /njuːˈtrɪʃənəl/ — sounds like **nyoo-TRISH-uh-nul**
+193. cafeteria | /ˌkæfəˈtɪəriə/ — sounds like **kaf-uh-TEER-ee-uh**
+194. salads | /ˈsælədz/ — sounds like **SAL-udz**
+195. sandwiches | /ˈsænwɪdʒɪz/ — sounds like **SAN-wij-iz**
+196. chemistry | /ˈkemɪstri/ — sounds like **KEM-ih-stree**
+197. pronunciation | /prəˌnʌnsiˈeɪʃən/ — sounds like **pruh-nun-see-AY-shun**
+198. approachable | /əˈprəʊtʃəbəl/ — sounds like **uh-PROH-chuh-bul**
+199. insufficient | /ˌɪnsəˈfɪʃənt/ — sounds like **in-suh-FISH-unt**
+200. technician | /tekˈnɪʃən/ — sounds like **tek-NISH-un**
+201. microscope | /ˈmaɪkrəskəʊp/ — sounds like **MY-kruh-skohp**
+202. biology | /baɪˈɒlədʒi/ — sounds like **by-OL-uh-jee**
+203. theme | /θiːm/ — sounds like **theem**
+204. instrumental | /ˌɪnstrəˈmentəl/ — sounds like **in-struh-MEN-tul**
+205. exhibits | /ɪɡˈzɪbɪts/ — sounds like **ig-ZIB-its**
+206. demure | /dɪˈmjʊə/ — sounds like **dih-MYOOR**
+207. compositional | /ˌkɒmpəˈzɪʃənəl/ — sounds like **kom-puh-ZISH-uh-nul**
+208. thrived | /θraɪvd/ — sounds like **thryvd**
+209. plight | /plaɪt/ — sounds like **plyt**
+210. compound | /ˈkɒmpaʊnd/ — sounds like **KOM-pownd**
+211. carbon | /ˈkɑːbən/ — sounds like **KAR-bun**
+212. oxygen | /ˈɒksɪdʒən/ — sounds like **OK-sih-jun**
+213. hydrogen | /ˈhaɪdrədʒən/ — sounds like **HY-druh-jun**
+214. atoms | /ˈætəmz/ — sounds like **AT-umz**
+215. ceremony | /ˈserɪməni/ — sounds like **SER-ih-muh-nee**
+216. showcasing | /ˈʃəʊkeɪsɪŋ/ — sounds like **SHOH-kay-sing**
+217. ample | /ˈæmpəl/ — sounds like **AM-pul**
+218. calories | /ˈkæləriz/ — sounds like **KAL-uh-reez**
+219. vocational | /vəʊˈkeɪʃənəl/ — sounds like **voh-KAY-shuh-nul**
+220. journalism | /ˈdʒɜːnəlɪzəm/ — sounds like **JUR-nuh-liz-um**
+221. linguistics | /lɪŋˈɡwɪstɪks/ — sounds like **ling-GWIS-tiks**
+222. experiments | /ɪkˈsperɪmənts/ — sounds like **ik-SPER-ih-munts**
+223. extracurricular | /ˌekstrəkəˈrɪkjələ/ — sounds like **ek-struh-kuh-RIK-yuh-lur**
+224. eradicated | /ɪˈrædɪkeɪtɪd/ — sounds like **ih-RAD-ih-kay-tid**
+225. vitality | /vaɪˈtæləti/ — sounds like **vy-TAL-uh-tee**
+226. world-renowned | /ˌwɜːld rɪˈnaʊnd/ — sounds like **wurld-rih-NOWND**
+227. elaborate | /ɪˈlæbərət/ — sounds like **ih-LAB-uh-rut**
+228. composed | /kəmˈpəʊzd/ — sounds like **kum-POHZD**
+229. simultaneously | /ˌsɪməlˈteɪniəsli/ — sounds like **sim-ul-TAY-nee-us-lee**
+230. skeptical | /ˈskeptɪkəl/ — sounds like **SKEP-tih-kul**
+231. crash | /kræʃ/ — sounds like **krash**
+232. manual | /ˈmænjuəl/ — sounds like **MAN-yoo-ul**
+233. bookshelves | /ˈbʊkʃelvz/ — sounds like **BOOK-shelvz**
+234. vernacular | /vəˈnækjələ/ — sounds like **vur-NAK-yuh-lur**
+235. architecture | /ˈɑːkɪtektʃə/ — sounds like **AR-kih-tek-chur**
+236. drastically | /ˈdræstɪkli/ — sounds like **DRAS-tik-lee**
+237. organizational | /ˌɔːɡənaɪˈzeɪʃənəl/ — sounds like **or-guh-ny-ZAY-shuh-nul**
+238. confusing | /kənˈfjuːzɪŋ/ — sounds like **kun-FYOO-zing**
+239. textile | /ˈtekstaɪl/ — sounds like **TEK-styl**
+240. manufacturing | /ˌmænjuˈfæktʃərɪŋ/ — sounds like **man-yoo-FAK-chur-ing**
+241. transcended | /trænˈsendɪd/ — sounds like **tran-SEN-did**
+242. orientation | /ˌɔːriənˈteɪʃən/ — sounds like **or-ee-un-TAY-shun**
+243. laboratory | /ləˈbɒrətri/ — sounds like **luh-BOR-uh-tree**

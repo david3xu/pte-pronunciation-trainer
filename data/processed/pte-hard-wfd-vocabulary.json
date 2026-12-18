@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated": "2026-07-23T09:22:58.814Z",
-    "totalTerms": 177,
+    "generated": "2026-12-18T02:56:42.934Z",
+    "totalTerms": 243,
     "source": "pte-hard-wfd-vocabulary",
     "description": "Auto-discovered vocabulary book: pte-hard-wfd-vocabulary",
     "version": "1.0",
@@ -2838,6 +2838,1062 @@
         "american": {
           "ipa": "ˈædvəkeɪtɪŋ",
           "phonetic": "AD-vuh-kay-ting"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "architectural",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɑːkɪˈtektʃərəl",
+          "phonetic": "ar-kih-TEK-chur-ul"
+        },
+        "american": {
+          "ipa": "ˌɑːkɪˈtektʃərəl",
+          "phonetic": "ar-kih-TEK-chur-ul"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "threatens",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈθretənz",
+          "phonetic": "THRET-unz"
+        },
+        "american": {
+          "ipa": "ˈθretənz",
+          "phonetic": "THRET-unz"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "sustainable development",
+      "pronunciation": {
+        "british": {
+          "ipa": "səˈsteɪnəbəl dɪˈveləpmənt",
+          "phonetic": "suh-STAY-nuh-bul dih-VEL-up-munt"
+        },
+        "american": {
+          "ipa": "səˈsteɪnəbəl dɪˈveləpmənt",
+          "phonetic": "suh-STAY-nuh-bul dih-VEL-up-munt"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "unavoidable",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌʌnəˈvɔɪdəbəl",
+          "phonetic": "un-uh-VOY-duh-bul"
+        },
+        "american": {
+          "ipa": "ˌʌnəˈvɔɪdəbəl",
+          "phonetic": "un-uh-VOY-duh-bul"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "convincing evidence",
+      "pronunciation": {
+        "british": {
+          "ipa": "kənˈvɪnsɪŋ ˈevɪdəns",
+          "phonetic": "kun-VIN-sing EV-ih-duns"
+        },
+        "american": {
+          "ipa": "kənˈvɪnsɪŋ ˈevɪdəns",
+          "phonetic": "kun-VIN-sing EV-ih-duns"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "Roman Republic",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈrəʊmən rɪˈpʌblɪk",
+          "phonetic": "ROH-mun rih-PUB-lik"
+        },
+        "american": {
+          "ipa": "ˈrəʊmən rɪˈpʌblɪk",
+          "phonetic": "ROH-mun rih-PUB-lik"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "seminars",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsemɪnɑːz",
+          "phonetic": "SEM-ih-narz"
+        },
+        "american": {
+          "ipa": "ˈsemɪnɑːz",
+          "phonetic": "SEM-ih-narz"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "exempt",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪɡˈzempt",
+          "phonetic": "ig-ZEMPT"
+        },
+        "american": {
+          "ipa": "ɪɡˈzempt",
+          "phonetic": "ig-ZEMPT"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "clinical work",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈklɪnɪkəl wɜːk",
+          "phonetic": "KLIN-ih-kul WURK"
+        },
+        "american": {
+          "ipa": "ˈklɪnɪkəl wɜːk",
+          "phonetic": "KLIN-ih-kul WURK"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "packaging",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈpækɪdʒɪŋ",
+          "phonetic": "PAK-ij-ing"
+        },
+        "american": {
+          "ipa": "ˈpækɪdʒɪŋ",
+          "phonetic": "PAK-ij-ing"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "attendance",
+      "pronunciation": {
+        "british": {
+          "ipa": "əˈtendəns",
+          "phonetic": "uh-TEN-duns"
+        },
+        "american": {
+          "ipa": "əˈtendəns",
+          "phonetic": "uh-TEN-duns"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "register",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈredʒɪstə",
+          "phonetic": "REJ-ih-stur"
+        },
+        "american": {
+          "ipa": "ˈredʒɪstə",
+          "phonetic": "REJ-ih-stur"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "circumstances",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsɜːkəmstənsɪz",
+          "phonetic": "SUR-kum-stun-siz"
+        },
+        "american": {
+          "ipa": "ˈsɜːkəmstənsɪz",
+          "phonetic": "SUR-kum-stun-siz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "antibiotics",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌæntibaɪˈɒtɪks",
+          "phonetic": "an-tee-by-OT-iks"
+        },
+        "american": {
+          "ipa": "ˌæntibaɪˈɒtɪks",
+          "phonetic": "an-tee-by-OT-iks"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "nutritional",
+      "pronunciation": {
+        "british": {
+          "ipa": "njuːˈtrɪʃənəl",
+          "phonetic": "nyoo-TRISH-uh-nul"
+        },
+        "american": {
+          "ipa": "njuːˈtrɪʃənəl",
+          "phonetic": "nyoo-TRISH-uh-nul"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "cafeteria",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌkæfəˈtɪəriə",
+          "phonetic": "kaf-uh-TEER-ee-uh"
+        },
+        "american": {
+          "ipa": "ˌkæfəˈtɪəriə",
+          "phonetic": "kaf-uh-TEER-ee-uh"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "salads",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsælədz",
+          "phonetic": "SAL-udz"
+        },
+        "american": {
+          "ipa": "ˈsælədz",
+          "phonetic": "SAL-udz"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "sandwiches",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈsænwɪdʒɪz",
+          "phonetic": "SAN-wij-iz"
+        },
+        "american": {
+          "ipa": "ˈsænwɪdʒɪz",
+          "phonetic": "SAN-wij-iz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "chemistry",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈkemɪstri",
+          "phonetic": "KEM-ih-stree"
+        },
+        "american": {
+          "ipa": "ˈkemɪstri",
+          "phonetic": "KEM-ih-stree"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "pronunciation",
+      "pronunciation": {
+        "british": {
+          "ipa": "prəˌnʌnsiˈeɪʃən",
+          "phonetic": "pruh-nun-see-AY-shun"
+        },
+        "american": {
+          "ipa": "prəˌnʌnsiˈeɪʃən",
+          "phonetic": "pruh-nun-see-AY-shun"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "approachable",
+      "pronunciation": {
+        "british": {
+          "ipa": "əˈprəʊtʃəbəl",
+          "phonetic": "uh-PROH-chuh-bul"
+        },
+        "american": {
+          "ipa": "əˈprəʊtʃəbəl",
+          "phonetic": "uh-PROH-chuh-bul"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "insufficient",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɪnsəˈfɪʃənt",
+          "phonetic": "in-suh-FISH-unt"
+        },
+        "american": {
+          "ipa": "ˌɪnsəˈfɪʃənt",
+          "phonetic": "in-suh-FISH-unt"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "technician",
+      "pronunciation": {
+        "british": {
+          "ipa": "tekˈnɪʃən",
+          "phonetic": "tek-NISH-un"
+        },
+        "american": {
+          "ipa": "tekˈnɪʃən",
+          "phonetic": "tek-NISH-un"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "microscope",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈmaɪkrəskəʊp",
+          "phonetic": "MY-kruh-skohp"
+        },
+        "american": {
+          "ipa": "ˈmaɪkrəskəʊp",
+          "phonetic": "MY-kruh-skohp"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "biology",
+      "pronunciation": {
+        "british": {
+          "ipa": "baɪˈɒlədʒi",
+          "phonetic": "by-OL-uh-jee"
+        },
+        "american": {
+          "ipa": "baɪˈɒlədʒi",
+          "phonetic": "by-OL-uh-jee"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "theme",
+      "pronunciation": {
+        "british": {
+          "ipa": "θiːm",
+          "phonetic": "theem"
+        },
+        "american": {
+          "ipa": "θiːm",
+          "phonetic": "theem"
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "instrumental",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɪnstrəˈmentəl",
+          "phonetic": "in-struh-MEN-tul"
+        },
+        "american": {
+          "ipa": "ˌɪnstrəˈmentəl",
+          "phonetic": "in-struh-MEN-tul"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "exhibits",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪɡˈzɪbɪts",
+          "phonetic": "ig-ZIB-its"
+        },
+        "american": {
+          "ipa": "ɪɡˈzɪbɪts",
+          "phonetic": "ig-ZIB-its"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "demure",
+      "pronunciation": {
+        "british": {
+          "ipa": "dɪˈmjʊə",
+          "phonetic": "dih-MYOOR"
+        },
+        "american": {
+          "ipa": "dɪˈmjʊə",
+          "phonetic": "dih-MYOOR"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "compositional",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌkɒmpəˈzɪʃənəl",
+          "phonetic": "kom-puh-ZISH-uh-nul"
+        },
+        "american": {
+          "ipa": "ˌkɒmpəˈzɪʃənəl",
+          "phonetic": "kom-puh-ZISH-uh-nul"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "thrived",
+      "pronunciation": {
+        "british": {
+          "ipa": "θraɪvd",
+          "phonetic": "thryvd"
+        },
+        "american": {
+          "ipa": "θraɪvd",
+          "phonetic": "thryvd"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "plight",
+      "pronunciation": {
+        "british": {
+          "ipa": "plaɪt",
+          "phonetic": "plyt"
+        },
+        "american": {
+          "ipa": "plaɪt",
+          "phonetic": "plyt"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "compound",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈkɒmpaʊnd",
+          "phonetic": "KOM-pownd"
+        },
+        "american": {
+          "ipa": "ˈkɒmpaʊnd",
+          "phonetic": "KOM-pownd"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "carbon",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈkɑːbən",
+          "phonetic": "KAR-bun"
+        },
+        "american": {
+          "ipa": "ˈkɑːbən",
+          "phonetic": "KAR-bun"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "oxygen",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɒksɪdʒən",
+          "phonetic": "OK-sih-jun"
+        },
+        "american": {
+          "ipa": "ˈɒksɪdʒən",
+          "phonetic": "OK-sih-jun"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "hydrogen",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈhaɪdrədʒən",
+          "phonetic": "HY-druh-jun"
+        },
+        "american": {
+          "ipa": "ˈhaɪdrədʒən",
+          "phonetic": "HY-druh-jun"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "atoms",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈætəmz",
+          "phonetic": "AT-umz"
+        },
+        "american": {
+          "ipa": "ˈætəmz",
+          "phonetic": "AT-umz"
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "ceremony",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈserɪməni",
+          "phonetic": "SER-ih-muh-nee"
+        },
+        "american": {
+          "ipa": "ˈserɪməni",
+          "phonetic": "SER-ih-muh-nee"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "showcasing",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈʃəʊkeɪsɪŋ",
+          "phonetic": "SHOH-kay-sing"
+        },
+        "american": {
+          "ipa": "ˈʃəʊkeɪsɪŋ",
+          "phonetic": "SHOH-kay-sing"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "ample",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈæmpəl",
+          "phonetic": "AM-pul"
+        },
+        "american": {
+          "ipa": "ˈæmpəl",
+          "phonetic": "AM-pul"
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "calories",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈkæləriz",
+          "phonetic": "KAL-uh-reez"
+        },
+        "american": {
+          "ipa": "ˈkæləriz",
+          "phonetic": "KAL-uh-reez"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "vocational",
+      "pronunciation": {
+        "british": {
+          "ipa": "vəʊˈkeɪʃənəl",
+          "phonetic": "voh-KAY-shuh-nul"
+        },
+        "american": {
+          "ipa": "vəʊˈkeɪʃənəl",
+          "phonetic": "voh-KAY-shuh-nul"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "journalism",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdʒɜːnəlɪzəm",
+          "phonetic": "JUR-nuh-liz-um"
+        },
+        "american": {
+          "ipa": "ˈdʒɜːnəlɪzəm",
+          "phonetic": "JUR-nuh-liz-um"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "linguistics",
+      "pronunciation": {
+        "british": {
+          "ipa": "lɪŋˈɡwɪstɪks",
+          "phonetic": "ling-GWIS-tiks"
+        },
+        "american": {
+          "ipa": "lɪŋˈɡwɪstɪks",
+          "phonetic": "ling-GWIS-tiks"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "experiments",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪkˈsperɪmənts",
+          "phonetic": "ik-SPER-ih-munts"
+        },
+        "american": {
+          "ipa": "ɪkˈsperɪmənts",
+          "phonetic": "ik-SPER-ih-munts"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "extracurricular",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌekstrəkəˈrɪkjələ",
+          "phonetic": "ek-struh-kuh-RIK-yuh-lur"
+        },
+        "american": {
+          "ipa": "ˌekstrəkəˈrɪkjələ",
+          "phonetic": "ek-struh-kuh-RIK-yuh-lur"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "eradicated",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪˈrædɪkeɪtɪd",
+          "phonetic": "ih-RAD-ih-kay-tid"
+        },
+        "american": {
+          "ipa": "ɪˈrædɪkeɪtɪd",
+          "phonetic": "ih-RAD-ih-kay-tid"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "vitality",
+      "pronunciation": {
+        "british": {
+          "ipa": "vaɪˈtæləti",
+          "phonetic": "vy-TAL-uh-tee"
+        },
+        "american": {
+          "ipa": "vaɪˈtæləti",
+          "phonetic": "vy-TAL-uh-tee"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "world-renowned",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌwɜːld rɪˈnaʊnd",
+          "phonetic": "wurld-rih-NOWND"
+        },
+        "american": {
+          "ipa": "ˌwɜːld rɪˈnaʊnd",
+          "phonetic": "wurld-rih-NOWND"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "elaborate",
+      "pronunciation": {
+        "british": {
+          "ipa": "ɪˈlæbərət",
+          "phonetic": "ih-LAB-uh-rut"
+        },
+        "american": {
+          "ipa": "ɪˈlæbərət",
+          "phonetic": "ih-LAB-uh-rut"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "composed",
+      "pronunciation": {
+        "british": {
+          "ipa": "kəmˈpəʊzd",
+          "phonetic": "kum-POHZD"
+        },
+        "american": {
+          "ipa": "kəmˈpəʊzd",
+          "phonetic": "kum-POHZD"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "simultaneously",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌsɪməlˈteɪniəsli",
+          "phonetic": "sim-ul-TAY-nee-us-lee"
+        },
+        "american": {
+          "ipa": "ˌsɪməlˈteɪniəsli",
+          "phonetic": "sim-ul-TAY-nee-us-lee"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "skeptical",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈskeptɪkəl",
+          "phonetic": "SKEP-tih-kul"
+        },
+        "american": {
+          "ipa": "ˈskeptɪkəl",
+          "phonetic": "SKEP-tih-kul"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "crash",
+      "pronunciation": {
+        "british": {
+          "ipa": "kræʃ",
+          "phonetic": "krash"
+        },
+        "american": {
+          "ipa": "kræʃ",
+          "phonetic": "krash"
+        }
+      },
+      "difficulty": "easy",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "manual",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈmænjuəl",
+          "phonetic": "MAN-yoo-ul"
+        },
+        "american": {
+          "ipa": "ˈmænjuəl",
+          "phonetic": "MAN-yoo-ul"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "bookshelves",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈbʊkʃelvz",
+          "phonetic": "BOOK-shelvz"
+        },
+        "american": {
+          "ipa": "ˈbʊkʃelvz",
+          "phonetic": "BOOK-shelvz"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "vernacular",
+      "pronunciation": {
+        "british": {
+          "ipa": "vəˈnækjələ",
+          "phonetic": "vur-NAK-yuh-lur"
+        },
+        "american": {
+          "ipa": "vəˈnækjələ",
+          "phonetic": "vur-NAK-yuh-lur"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "architecture",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈɑːkɪtektʃə",
+          "phonetic": "AR-kih-tek-chur"
+        },
+        "american": {
+          "ipa": "ˈɑːkɪtektʃə",
+          "phonetic": "AR-kih-tek-chur"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "drastically",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈdræstɪkli",
+          "phonetic": "DRAS-tik-lee"
+        },
+        "american": {
+          "ipa": "ˈdræstɪkli",
+          "phonetic": "DRAS-tik-lee"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "organizational",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɔːɡənaɪˈzeɪʃənəl",
+          "phonetic": "or-guh-ny-ZAY-shuh-nul"
+        },
+        "american": {
+          "ipa": "ˌɔːɡənaɪˈzeɪʃənəl",
+          "phonetic": "or-guh-ny-ZAY-shuh-nul"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "confusing",
+      "pronunciation": {
+        "british": {
+          "ipa": "kənˈfjuːzɪŋ",
+          "phonetic": "kun-FYOO-zing"
+        },
+        "american": {
+          "ipa": "kənˈfjuːzɪŋ",
+          "phonetic": "kun-FYOO-zing"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "textile",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˈtekstaɪl",
+          "phonetic": "TEK-styl"
+        },
+        "american": {
+          "ipa": "ˈtekstaɪl",
+          "phonetic": "TEK-styl"
+        }
+      },
+      "difficulty": "normal",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "manufacturing",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌmænjuˈfæktʃərɪŋ",
+          "phonetic": "man-yoo-FAK-chur-ing"
+        },
+        "american": {
+          "ipa": "ˌmænjuˈfæktʃərɪŋ",
+          "phonetic": "man-yoo-FAK-chur-ing"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "transcended",
+      "pronunciation": {
+        "british": {
+          "ipa": "trænˈsendɪd",
+          "phonetic": "tran-SEN-did"
+        },
+        "american": {
+          "ipa": "trænˈsendɪd",
+          "phonetic": "tran-SEN-did"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "orientation",
+      "pronunciation": {
+        "british": {
+          "ipa": "ˌɔːriənˈteɪʃən",
+          "phonetic": "or-ee-un-TAY-shun"
+        },
+        "american": {
+          "ipa": "ˌɔːriənˈteɪʃən",
+          "phonetic": "or-ee-un-TAY-shun"
+        }
+      },
+      "difficulty": "hard",
+      "category": "pte-hard-wfd-vocabulary",
+      "source": "pte-hard-wfd-vocabulary"
+    },
+    {
+      "english": "laboratory",
+      "pronunciation": {
+        "british": {
+          "ipa": "ləˈbɒrətri",
+          "phonetic": "luh-BOR-uh-tree"
+        },
+        "american": {
+          "ipa": "ləˈbɒrətri",
+          "phonetic": "luh-BOR-uh-tree"
         }
       },
       "difficulty": "hard",

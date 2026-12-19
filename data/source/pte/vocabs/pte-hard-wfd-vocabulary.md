@@ -2,7 +2,7 @@
 
 **Category**: PTE WFD Essential Vocabulary
 **Difficulty**: Hard
-**Total**: 243 words for Write From Dictation
+**Total**: 410 words for Write From Dictation
 
 > WFD必备词汇。本单词本收集了真实考试中出现过的 Write From Dictation 难词。要求做到听到单词读音即可马上写出单词的正确拼写。
 
@@ -251,3 +251,170 @@
 241. transcended | /trænˈsendɪd/ — sounds like **tran-SEN-did**
 242. orientation | /ˌɔːriənˈteɪʃən/ — sounds like **or-ee-un-TAY-shun**
 243. laboratory | /ləˈbɒrətri/ — sounds like **luh-BOR-uh-tree**
+244. exhaustion | /ɪɡˈzɔːstʃən/ — sounds like **ig-ZAWS-chun**
+245. wellbeing | /ˌwelˈbiːɪŋ/ — sounds like **wel-BEE-ing**
+246. celebrity | /səˈlebrəti/ — sounds like **suh-LEB-ruh-tee**
+247. mandatory | /ˈmændətəri/ — sounds like **MAN-duh-tuh-ree**
+248. prospects | /ˈprɒspekts/ — sounds like **PROS-pekts**
+249. restoration | /ˌrestəˈreɪʃən/ — sounds like **res-tuh-RAY-shun**
+250. linguistic | /lɪŋˈɡwɪstɪk/ — sounds like **ling-GWIS-tik**
+251. severe | /sɪˈvɪə/ — sounds like **sih-VEER**
+252. architects | /ˈɑːkɪtekts/ — sounds like **AR-kih-tekts**
+253. equilibrium | /ˌiːkwɪˈlɪbriəm/ — sounds like **ee-kwih-LIB-ree-um**
+254. video | /ˈvɪdiəʊ/ — sounds like **VID-ee-oh**
+255. addiction | /əˈdɪkʃən/ — sounds like **uh-DIK-shun**
+256. resistance | /rɪˈzɪstəns/ — sounds like **rih-ZIS-tuns**
+257. enforcement | /ɪnˈfɔːsmənt/ — sounds like **in-FORS-munt**
+258. inappropriate | /ˌɪnəˈprəʊpriət/ — sounds like **in-uh-PROH-pree-ut**
+259. themes | /θiːmz/ — sounds like **theemz**
+260. chronic | /ˈkrɒnɪk/ — sounds like **KRON-ik**
+261. opposition | /ˌɒpəˈzɪʃən/ — sounds like **op-uh-ZISH-un**
+262. resource depletion | /rɪˈzɔːs dɪˈpliːʃən/ — sounds like **rih-ZORS dih-PLEE-shun**
+263. worldviews | /ˈwɜːldvjuːz/ — sounds like **WURLD-vyooz**
+264. promotional | /prəˈməʊʃənəl/ — sounds like **pruh-MOH-shuh-nul**
+265. renewable | /rɪˈnjuːəbəl/ — sounds like **rih-NYOO-uh-bul**
+266. solar panel | /ˈsəʊlə ˈpænəl/ — sounds like **SOH-lur PAN-ul**
+267. sustainable | /səˈsteɪnəbəl/ — sounds like **suh-STAY-nuh-bul**
+268. drama | /ˈdrɑːmə/ — sounds like **DRAH-muh**
+269. fulfillment | /fʊlˈfɪlmənt/ — sounds like **fool-FIL-munt**
+270. congestion | /kənˈdʒestʃən/ — sounds like **kun-JES-chun**
+271. vehicle | /ˈviːəkəl/ — sounds like **VEE-uh-kul**
+272. preservation | /ˌprezəˈveɪʃən/ — sounds like **prez-ur-VAY-shun**
+273. nutrition | /njuːˈtrɪʃən/ — sounds like **nyoo-TRISH-un**
+274. adaptability | /əˌdæptəˈbɪləti/ — sounds like **uh-dap-tuh-BIL-uh-tee**
+275. medium | /ˈmiːdiəm/ — sounds like **MEE-dee-um**
+276. companionship | /kəmˈpænjənʃɪp/ — sounds like **kum-PAN-yun-ship**
+277. excessive | /ɪkˈsesɪv/ — sounds like **ik-SES-iv**
+278. experiential | /ɪkˌspɪəriˈenʃəl/ — sounds like **ik-speer-ee-EN-shul**
+279. engagement | /ɪnˈɡeɪdʒmənt/ — sounds like **in-GAYJ-munt**
+280. penalties | /ˈpenəltiz/ — sounds like **PEN-ul-teez**
+281. discipline | /ˈdɪsəplɪn/ — sounds like **DIS-uh-plin**
+282. emergency | /ɪˈmɜːdʒənsi/ — sounds like **ih-MUR-jun-see**
+283. distractions | /dɪˈstrækʃənz/ — sounds like **dih-STRAK-shunz**
+284. habitat | /ˈhæbɪtæt/ — sounds like **HAB-ih-tat**
+285. discomfort | /dɪsˈkʌmfət/ — sounds like **dis-KUM-furt**
+286. English-speaking | /ˈɪŋɡlɪʃ ˈspiːkɪŋ/ — sounds like **ING-glish SPEE-king**
+287. philanthropy | /fɪˈlænθrəpi/ — sounds like **fih-LAN-thruh-pee**
+288. vice-chancellor | /ˌvaɪs ˈtʃɑːnsələ/ — sounds like **vys-CHAHN-suh-lur**
+289. protein | /ˈprəʊtiːn/ — sounds like **PROH-teen**
+290. cosmology | /kɒzˈmɒlədʒi/ — sounds like **koz-MOL-uh-jee**
+291. well-documented | /ˌwel ˈdɒkjʊmentɪd/ — sounds like **wel-DOK-yoo-men-tid**
+292. pollinator | /ˈpɒlɪneɪtə/ — sounds like **POL-ih-nay-tur**
+293. catastrophe | /kəˈtæstrəfi/ — sounds like **kuh-TAS-truh-fee**
+294. contradictions | /ˌkɒntrəˈdɪkʃənz/ — sounds like **kon-truh-DIK-shunz**
+295. allergy | /ˈælədʒi/ — sounds like **AL-ur-jee**
+296. appropriate | /əˈprəʊpriət/ — sounds like **uh-PROH-pree-ut**
+297. prescriptions | /prɪˈskrɪpʃənz/ — sounds like **prih-SKRIP-shunz**
+298. physicians | /fɪˈzɪʃənz/ — sounds like **fih-ZISH-unz**
+299. leftover | /ˈleftəʊvə/ — sounds like **LEFT-oh-vur**
+300. accidentally | /ˌæksɪˈdentəli/ — sounds like **ak-sih-DEN-tuh-lee**
+301. ingested | /ɪnˈdʒestɪd/ — sounds like **in-JES-tid**
+302. integrated | /ˈɪntɪɡreɪtɪd/ — sounds like **IN-tih-gray-tid**
+303. widespread | /ˈwaɪdspred/ — sounds like **WYD-spred**
+304. patients | /ˈpeɪʃənts/ — sounds like **PAY-shunts**
+305. advertising | /ˈædvətaɪzɪŋ/ — sounds like **AD-vur-ty-zing**
+306. online-only | /ˌɒnˈlaɪn ˈəʊnli/ — sounds like **on-LYN OHN-lee**
+307. automation | /ˌɔːtəˈmeɪʃən/ — sounds like **aw-tuh-MAY-shun**
+308. fuel-efficient | /ˈfjuːəl ɪˈfɪʃənt/ — sounds like **FYOO-ul ih-FISH-unt**
+309. intervening | /ˌɪntəˈviːnɪŋ/ — sounds like **in-tur-VEE-ning**
+310. Tommy | /ˈtɒmi/ — sounds like **TOM-ee**
+311. chimpanzees | /ˌtʃɪmpænˈziːz/ — sounds like **chim-pan-ZEEZ**
+312. fight-or-flight | /ˌfaɪt ɔː ˈflaɪt/ — sounds like **fyt-or-FLYT**
+313. mechanism | /ˈmekənɪzəm/ — sounds like **MEK-uh-niz-um**
+314. threatening | /ˈθretənɪŋ/ — sounds like **THRET-uh-ning**
+315. self-preservation | /ˌself prezəˈveɪʃən/ — sounds like **self-prez-ur-VAY-shun**
+316. primitive | /ˈprɪmətɪv/ — sounds like **PRIM-uh-tiv**
+317. instinctive | /ɪnˈstɪŋktɪv/ — sounds like **in-STINGK-tiv**
+318. imitating | /ˈɪmɪteɪtɪŋ/ — sounds like **IM-ih-tay-ting**
+319. Hollywood | /ˈhɒliwʊd/ — sounds like **HOL-ee-wood**
+320. bacteria | /bækˈtɪəriə/ — sounds like **bak-TEER-ee-uh**
+321. hatred | /ˈheɪtrɪd/ — sounds like **HAY-trid**
+322. projection | /prəˈdʒekʃən/ — sounds like **pruh-JEK-shun**
+323. yield | /jiːld/ — sounds like **yeeld**
+324. urgent | /ˈɜːdʒənt/ — sounds like **UR-junt**
+325. elevating | /ˈelɪveɪtɪŋ/ — sounds like **EL-ih-vay-ting**
+326. entrepreneur | /ˌɒntrəprəˈnɜː/ — sounds like **on-truh-pruh-NUR**
+327. transformative | /trænsˈfɔːmətɪv/ — sounds like **trans-FOR-muh-tiv**
+328. flaws | /flɔːz/ — sounds like **flawz**
+329. rectified | /ˈrektɪfaɪd/ — sounds like **REK-tih-fyd**
+330. 20th-century | /ˈtwentiəθ ˈsentʃəri/ — sounds like **TWEN-tee-uth SEN-chuh-ree**
+331. criticism | /ˈkrɪtɪsɪzəm/ — sounds like **KRIT-ih-siz-um**
+332. content | /ˈkɒntent/ — sounds like **KON-tent**
+333. life-threatening | /ˈlaɪf θretənɪŋ/ — sounds like **LYF-thret-uh-ning**
+334. recycling | /riːˈsaɪklɪŋ/ — sounds like **ree-SY-kling**
+335. integration | /ˌɪntɪˈɡreɪʃən/ — sounds like **in-tih-GRAY-shun**
+336. well-educated | /ˌwel ˈedʒukeɪtɪd/ — sounds like **wel-EJ-oo-kay-tid**
+337. prosperous | /ˈprɒspərəs/ — sounds like **PROS-pur-us**
+338. compelling | /kəmˈpelɪŋ/ — sounds like **kum-PEL-ing**
+339. disturbing | /dɪˈstɜːbɪŋ/ — sounds like **dih-STUR-bing**
+340. deep-rooted | /ˌdiːp ˈruːtɪd/ — sounds like **deep-ROO-tid**
+341. intensification | /ɪnˌtensɪfɪˈkeɪʃən/ — sounds like **in-ten-sih-fih-KAY-shun**
+342. inhabitants | /ɪnˈhæbɪtənts/ — sounds like **in-HAB-ih-tunts**
+343. settlement | /ˈsetəlmənt/ — sounds like **SET-ul-munt**
+344. multiculturalism | /ˌmʌltiˈkʌltʃərəlɪzəm/ — sounds like **mul-tee-KUL-chur-uh-liz-um**
+345. settlers | /ˈsetləz/ — sounds like **SET-lurz**
+346. Sydney | /ˈsɪdni/ — sounds like **SID-nee**
+347. fundraising | /ˈfʌndreɪzɪŋ/ — sounds like **FUND-ray-zing**
+348. roller coaster | /ˈrəʊlə ˈkəʊstə/ — sounds like **ROH-lur KOH-stur**
+349. mild | /maɪld/ — sounds like **myld**
+350. scenes | /siːnz/ — sounds like **seenz**
+351. spectrum | /ˈspektrəm/ — sounds like **SPEK-trum**
+352. involvement | /ɪnˈvɒlvmənt/ — sounds like **in-VOLV-munt**
+353. intervention | /ˌɪntəˈvenʃən/ — sounds like **in-tur-VEN-shun**
+354. self-regulation | /ˌself reɡjʊˈleɪʃən/ — sounds like **self-reg-yoo-LAY-shun**
+355. consequences | /ˈkɒnsɪkwənsɪz/ — sounds like **KON-sih-kwun-siz**
+356. livelihood | /ˈlaɪvlihʊd/ — sounds like **LYV-lee-hood**
+357. thirty-one | /ˌθɜːti ˈwʌn/ — sounds like **thur-tee-WUN**
+358. Canadian | /kəˈneɪdiən/ — sounds like **kuh-NAY-dee-un**
+359. essential | /ɪˈsenʃəl/ — sounds like **ih-SEN-shul**
+360. spontaneous | /spɒnˈteɪniəs/ — sounds like **spon-TAY-nee-us**
+361. non-spontaneous | /ˌnɒn spɒnˈteɪniəs/ — sounds like **non-spon-TAY-nee-us**
+362. crumbling | /ˈkrʌmblɪŋ/ — sounds like **KRUM-bling**
+363. vehicles | /ˈviːəkəlz/ — sounds like **VEE-uh-kulz**
+364. physiological | /ˌfɪziəˈlɒdʒɪkəl/ — sounds like **fiz-ee-uh-LOJ-ih-kul**
+365. anxiety | /æŋˈzaɪəti/ — sounds like **ang-ZY-uh-tee**
+366. village | /ˈvɪlɪdʒ/ — sounds like **VIL-ij**
+367. foreign-born | /ˈfɒrən bɔːn/ — sounds like **FOR-un-born**
+368. implying | /ɪmˈplaɪɪŋ/ — sounds like **im-PLY-ing**
+369. Moore's Law | /ˈmɔːz lɔː/ — sounds like **MORZ LAW**
+370. stampede | /stæmˈpiːd/ — sounds like **stam-PEED**
+371. appliances | /əˈplaɪənsɪz/ — sounds like **uh-PLY-un-siz**
+372. methodical | /məˈθɒdɪkəl/ — sounds like **muh-THOD-ih-kul**
+373. military | /ˈmɪlɪtəri/ — sounds like **MIL-ih-tuh-ree**
+374. geometric | /ˌdʒiːəˈmetrɪk/ — sounds like **jee-uh-MET-rik**
+375. rectangle | /ˈrektæŋɡəl/ — sounds like **REK-tang-gul**
+376. biological | /ˌbaɪəˈlɒdʒɪkəl/ — sounds like **by-uh-LOJ-ih-kul**
+377. hard-to-reach | /ˌhɑːd tə ˈriːtʃ/ — sounds like **hard-tuh-REECH**
+378. surviving | /səˈvaɪvɪŋ/ — sounds like **sur-VY-ving**
+379. negativity | /ˌneɡəˈtɪvəti/ — sounds like **neg-uh-TIV-uh-tee**
+380. inequality | /ˌɪnɪˈkwɒləti/ — sounds like **in-ih-KWOL-uh-tee**
+381. industrialization | /ɪnˌdʌstriəlaɪˈzeɪʃən/ — sounds like **in-dus-tree-uh-ly-ZAY-shun**
+382. intruders | /ɪnˈtruːdəz/ — sounds like **in-TROO-durz**
+383. hive | /haɪv/ — sounds like **hyv**
+384. Darwin | /ˈdɑːwɪn/ — sounds like **DAR-win**
+385. redundancies | /rɪˈdʌndənsiz/ — sounds like **rih-DUN-dun-seez**
+386. worst-case | /ˌwɜːst ˈkeɪs/ — sounds like **wurst-KAYS**
+387. scenarios | /sɪˈnɑːriəʊz/ — sounds like **sih-NAH-ree-ohz**
+388. paragraph | /ˈpærəɡrɑːf/ — sounds like **PAR-uh-grahf**
+389. poetry | /ˈpəʊətri/ — sounds like **POH-uh-tree**
+390. literature | /ˈlɪtrətʃə/ — sounds like **LIT-ruh-chur**
+391. poets | /ˈpəʊɪts/ — sounds like **POH-its**
+392. modernism | /ˈmɒdənɪzəm/ — sounds like **MOD-ur-niz-um**
+393. poems | /ˈpəʊɪmz/ — sounds like **POH-imz**
+394. puzzled | /ˈpʌzəld/ — sounds like **PUZ-uld**
+395. Republic | /rɪˈpʌblɪk/ — sounds like **rih-PUB-lik**
+396. Plato | /ˈpleɪtəʊ/ — sounds like **PLAY-toh**
+397. genius | /ˈdʒiːniəs/ — sounds like **JEE-nee-us**
+398. tread down | /tred daʊn/ — sounds like **TRED DOWN**
+399. waggle dance | /ˈwæɡəl dɑːns/ — sounds like **WAG-ul DAHNS**
+400. British | /ˈbrɪtɪʃ/ — sounds like **BRIT-ish**
+401. pile up | /paɪl ʌp/ — sounds like **PYL UP**
+402. Adam Smith | /ˈædəm smɪθ/ — sounds like **AD-um SMITH**
+403. profound | /prəˈfaʊnd/ — sounds like **pruh-FOWND**
+404. metabolism | /məˈtæbəlɪzəm/ — sounds like **muh-TAB-uh-liz-um**
+405. vitamin | /ˈvɪtəmɪn/ — sounds like **VIT-uh-min**
+406. tropical | /ˈtrɒpɪkəl/ — sounds like **TROP-ih-kul**
+407. prohormone | /prəʊˈhɔːməʊn/ — sounds like **proh-HOR-mohn**
+408. equatorial | /ˌekwəˈtɔːriəl/ — sounds like **ek-wuh-TOR-ee-ul**
+409. exposure | /ɪkˈspəʊʒə/ — sounds like **ik-SPOH-zhur**
+410. adequate | /ˈædɪkwət/ — sounds like **AD-ih-kwut**

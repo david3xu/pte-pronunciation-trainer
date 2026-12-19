@@ -85,6 +85,8 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
 
   // Maximum plays allowed
   const MAX_PLAYS = 5;
+  // After an exact match, show the result briefly, then move on.
+  const AUTO_ADVANCE_DELAY_MS = 800;
 
   // Handle audio playback
   const playCurrentItem = () => {
@@ -177,10 +179,10 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
   };
 
   // Handle submission
-  const handleSubmit = async () => {
-    if (!userInput.trim() || hasSubmitted) return;
+  const handleSubmit = async (text: string = userInput) => {
+    if (!text.trim() || hasSubmitted) return;
 
-    const feedbackData = compareWords(userInput, english);
+    const feedbackData = compareWords(text, english);
     setFeedback(feedbackData);
     setHasSubmitted(true);
 
@@ -192,7 +194,7 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
           item_id: itemId,
           item_type: 'word' as ItemType,
           item_text: english,
-          user_response: userInput.trim(),
+          user_response: text.trim(),
           score: feedbackData.accuracy,
           is_correct: feedbackData.isExactMatch,
           attempts: 1,
@@ -261,6 +263,24 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
     if (onPrevious) onPrevious();
   };
 
+  // An exact match submits itself, so there is no Submit click.
+  const handleInputChange = (value: string) => {
+    setUserInput(value);
+    if (!hasSubmitted && playCount > 0 && value.trim() !== '' && value.trim() === english.trim()) {
+      void handleSubmit(value);
+    }
+  };
+
+  // After an exact match, move to the next item on its own, so there is no
+  // Next click. Retry or navigation clears the feedback and cancels this.
+  const handleNextRef = useRef(handleNext);
+  handleNextRef.current = handleNext;
+  useEffect(() => {
+    if (!hasSubmitted || !feedback?.isExactMatch || !onNext) return undefined;
+    const timer = setTimeout(() => handleNextRef.current(), AUTO_ADVANCE_DELAY_MS);
+    return () => clearTimeout(timer);
+  }, [hasSubmitted, feedback, onNext]);
+
   // Handle Enter key submission (Input specific)
   const handleKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === 'Enter' && userInput.trim() && !hasSubmitted && playCount > 0) {
@@ -271,6 +291,13 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
   // Global keyboard navigation
   useEffect(() => {
     const handleGlobalKeyDown = (e: KeyboardEvent) => {
+      // Keys typed into the answer box (commas, full stops, arrows) are
+      // text, not navigation.
+      const target = e.target as HTMLElement | null;
+      if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable)) {
+        return;
+      }
+
       // Previous: ArrowLeft or < or ,
       if (e.key === 'ArrowLeft' || e.key === '<' || e.key === ',') {
         e.preventDefault(); // Prevent default behavior
@@ -319,8 +346,17 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
     };
   }, [hasUserInteracted]);
 
-  // Reset state and auto-play when item changes
+  // Reset state and auto-play when item changes. The effect also re-runs
+  // when the first user interaction is detected; that must not reset a play
+  // the user just started, so only a new item resets.
+  const lastItemRef = useRef(item);
   useEffect(() => {
+    const itemChanged = lastItemRef.current !== item;
+    lastItemRef.current = item;
+    if (!itemChanged && !isInitialMountRef.current) {
+      return undefined;
+    }
+
     setUserInput('');
     setFeedback(null);
     setHasSubmitted(false);
@@ -433,7 +469,7 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
               className="border border-gray-300 rounded px-3 py-2 bg-slate-800 text-white"
               placeholder="Type the word/phrase here..."
               value={userInput}
-              onChange={(e) => setUserInput(e.target.value)}
+              onChange={(e) => handleInputChange(e.target.value)}
               onKeyDown={handleKeyDown}
               disabled={isPlaying || playCount === 0}
               autoComplete="off"
@@ -444,7 +480,7 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
                 {userInput.trim().length} characters typed
               </Text>
               <Button
-                onClick={handleSubmit}
+                onClick={() => handleSubmit()}
                 disabled={!userInput.trim() || isPlaying || playCount === 0}
               >
                 Submit Answer

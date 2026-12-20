@@ -21,6 +21,7 @@ import {
 import { Badge, Button, Card, Flex, Separator, Text } from '@radix-ui/themes';
 import React, { useEffect, useRef, useState } from 'react';
 import { ttsEngine } from '../../services/audio/TTSEngine';
+import { prefetchTermAudio } from '../../services/audio/termAudio';
 import type { SessionManager } from '../../services/session/sessionManager';
 import { useSettings } from '../../stores';
 import type { ItemType } from '../../types/database';
@@ -35,6 +36,8 @@ interface VocabTypingInterfaceProps {
   onComplete?: (isCorrect?: boolean) => void;
   currentIndex?: number;
   totalItems?: number;
+  /** The next few items, whose audio is preloaded so it plays without waiting. */
+  upcomingItems?: readonly unknown[];
 }
 
 interface FeedbackData {
@@ -47,6 +50,19 @@ interface FeedbackData {
   isExactMatch: boolean;
 }
 
+/** The word or phrase an item asks for, without markdown bold markers. */
+function getItemEnglish(item: unknown): string {
+  if (!item || typeof item !== 'object') return '';
+  const raw = item as { word?: unknown; english?: unknown };
+  const text = typeof raw.word === 'string' ? raw.word : typeof raw.english === 'string' ? raw.english : '';
+  return text.replace(/\*\*/g, '').trim();
+}
+
+/** The exact text played for an item, so preloaded audio matches what is played. */
+function getSpokenText(english: string): string {
+  return ttsEngine.cleanTextForTTS(cleanText(english));
+}
+
 const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
   item,
   sessionManager,
@@ -55,6 +71,7 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
   onComplete,
   currentIndex,
   totalItems,
+  upcomingItems,
 }) => {
   const settings = useSettings();
   const [isPlaying, setIsPlaying] = useState(false);
@@ -70,8 +87,7 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
 
   // Get vocabulary data - handle markdown bold markers, supporting both data formats
   const rawItem = item as any;
-  const rawEnglish = rawItem.word || rawItem.english || '';
-  const english = rawEnglish.replace(/\*\*/g, '').trim(); // Remove ** markers
+  const english = getItemEnglish(item);
   const difficulty = item?.difficulty || 'normal';
   const category = item?.category || '';
 
@@ -85,8 +101,22 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
 
   // Maximum plays allowed
   const MAX_PLAYS = 5;
-  // After an exact match, show the result briefly, then move on.
-  const AUTO_ADVANCE_DELAY_MS = 800;
+
+  // Set when an exact match moves on, so the next item plays at once.
+  const playOnNextItemRef = useRef(false);
+
+  // Preload this item's audio and the next three, so playing does not wait
+  // for the server. Already saved audio is not fetched again.
+  const preloadKey = [english, ...(upcomingItems ?? []).map(getItemEnglish)]
+    .filter((text) => text)
+    .map(getSpokenText)
+    .join('\n');
+  useEffect(() => {
+    if (!preloadKey) return undefined;
+    const controller = new AbortController();
+    void prefetchTermAudio(preloadKey.split('\n'), controller.signal);
+    return () => controller.abort();
+  }, [preloadKey]);
 
   // Handle audio playback
   const playCurrentItem = () => {
@@ -178,15 +208,12 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
     };
   };
 
-  // Handle submission
-  const handleSubmit = async (text: string = userInput) => {
-    if (!text.trim() || hasSubmitted) return;
+  // Save the attempt to the session and mark the item done.
+  const recordAttempt = async (text: string, feedbackData: FeedbackData) => {
+    if (onComplete) {
+      onComplete(feedbackData.isExactMatch);
+    }
 
-    const feedbackData = compareWords(text, english);
-    setFeedback(feedbackData);
-    setHasSubmitted(true);
-
-    // Record session data
     if (sessionManager) {
       try {
         const itemId = `vocab-${english.replace(/\s+/g, '-').toLowerCase()}-${Date.now()}`;
@@ -205,10 +232,16 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
         console.error('[VocabTypingInterface] Failed to record session:', error);
       }
     }
+  };
 
-    if (onComplete) {
-      onComplete(feedbackData.isExactMatch);
-    }
+  // Handle submission
+  const handleSubmit = (text: string = userInput) => {
+    if (!text.trim() || hasSubmitted) return;
+
+    const feedbackData = compareWords(text, english);
+    setFeedback(feedbackData);
+    setHasSubmitted(true);
+    void recordAttempt(text, feedbackData);
   };
 
   // Handle retry
@@ -263,23 +296,23 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
     if (onPrevious) onPrevious();
   };
 
-  // An exact match submits itself, so there is no Submit click.
+  // An exact match is saved and goes straight to the next item, which plays
+  // at once: no Submit or Next click and no results screen. On the last item
+  // (nothing to move to) the result is shown instead.
   const handleInputChange = (value: string) => {
     setUserInput(value);
-    if (!hasSubmitted && playCount > 0 && value.trim() !== '' && value.trim() === english.trim()) {
-      void handleSubmit(value);
+    if (hasSubmitted || playCount === 0 || value.trim() === '' || value.trim() !== english.trim()) {
+      return;
     }
+    const hasNextItem = !!onNext && (upcomingItems === undefined || upcomingItems.length > 0);
+    if (!hasNextItem) {
+      handleSubmit(value);
+      return;
+    }
+    void recordAttempt(value, compareWords(value, english));
+    playOnNextItemRef.current = true;
+    handleNext();
   };
-
-  // After an exact match, move to the next item on its own, so there is no
-  // Next click. Retry or navigation clears the feedback and cancels this.
-  const handleNextRef = useRef(handleNext);
-  handleNextRef.current = handleNext;
-  useEffect(() => {
-    if (!hasSubmitted || !feedback?.isExactMatch || !onNext) return undefined;
-    const timer = setTimeout(() => handleNextRef.current(), AUTO_ADVANCE_DELAY_MS);
-    return () => clearTimeout(timer);
-  }, [hasSubmitted, feedback, onNext]);
 
   // Handle Enter key submission (Input specific)
   const handleKeyDown = (e: React.KeyboardEvent) => {
@@ -361,6 +394,19 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
     setFeedback(null);
     setHasSubmitted(false);
     setPlayCount(0);
+
+    // After an exact match, play the new item straight away. Setting the play
+    // count in the same update keeps the answer box enabled and focused.
+    if (playOnNextItemRef.current && !isInitialMountRef.current) {
+      playOnNextItemRef.current = false;
+      setIsPlaying(true);
+      setPlayCount(1);
+      playCurrentItem()
+        .catch(err => console.error('[VocabTyping] Auto-play error:', err))
+        .finally(() => setIsPlaying(false));
+      return undefined;
+    }
+    playOnNextItemRef.current = false;
 
     // Skip auto-play on initial mount (browser blocks it)
     if (isInitialMountRef.current) {
@@ -471,7 +517,7 @@ const VocabTypingInterface: React.FC<VocabTypingInterfaceProps> = ({
               value={userInput}
               onChange={(e) => handleInputChange(e.target.value)}
               onKeyDown={handleKeyDown}
-              disabled={isPlaying || playCount === 0}
+              disabled={playCount === 0}
               autoComplete="off"
               spellCheck={false}
             />

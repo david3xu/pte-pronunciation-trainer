@@ -469,6 +469,10 @@ export const AppContent: React.FC = () => {
                         onComplete={handleItemComplete}
                         currentIndex={progress.currentIndex}
                         totalItems={vocabulary.filteredDataset.length}
+                        upcomingItems={vocabulary.filteredDataset.slice(
+                          progress.currentIndex + 1,
+                          progress.currentIndex + 4,
+                        )}
                       />
                     )}
                   </Suspense>
